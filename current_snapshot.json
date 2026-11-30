@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T04:07:34.412072+09:00",
+  "timestamp": "2026-11-30T10:29:21.596258+09:00",
   "sentiment": {
     "cnn_fng": 24.8857142857143,
     "cnn_components": {
@@ -14,9 +14,40 @@
     "put_call_ratio": null,
     "aaii_bull_bear_spread": null,
     "news_sentiment": {
-      "greed_count": 0,
+      "greed_count": 8,
       "fear_count": 0,
-      "greed_articles": [],
+      "greed_articles": [
+        {
+          "title": "블룸버그도 놀란 코스피 폭등락…닷컴버블 붕괴 때보다 큰 수익률 변동폭 - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16aWZ3V3dhYTlDSm5pOXRYVGpSV1hfM2Q3dm42QjZCOWZtOTMxM0pfX2M3UldKejNLVFIyOW9MYXVwdF85YzNIOW1oYU1QRnRvcUE?oc=5",
+          "pub_date": "Mon, 30 Nov 2026 01:01:05 GMT",
+          "source": "매일경제 마켓"
+        },
+        {
+          "title": "블룸버그, 코스피 폭등락 조명…\"닷컴버블 붕괴보다 변동성 커\" - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UeFExdjVXT2JheGo4UWIta01WSEN5MElWYlVfV2tnWDVRNExzV3otUlZEclFTUDVaX3VRd2RVSDd2NFN5X0VJYWNJMWRDZDNqLU9JWXNFdUNvNlhLY0FRetIBYEFVX3lxTE5UeFExdjVXT2JheGo4UWIta01WSEN5MElWYlVfV2tnWDVRNExzV3otUlZEclFTUDVaX3VRd2RVSDd2NFN5X0VJYWNJMWRDZDNqLU9JWXNFdUNvNlhLY0FReg?oc=5",
+          "pub_date": "Sun, 29 Nov 2026 23:37:03 GMT",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "블룸버그 “코스피 급등락, 닷컴버블 붕괴 때보다 심해” - Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX3Z1Wl9ibVpvbEh3amduVWd5NENLUjNwalI5NEJNRzQ5Y2hkQ2prX0lfR195Yk1XR2lkQk5pODBaMDg0Z1pnaExmdzI0TzlyYk1MVWpmaUlzUnFnZFQyMWlmeEU1WnFDMm1LekFGTUxlaTYtd1RYT3FCZjhFVTZtOU9MSHhEWVh0SVdJR3JTc2pFSnBzTW9QdnQ5ZE1NUdIBsgFBVV95cUxOTXZnaFpzTTE2NlA4YXBLWjhHRjdaazlubTBwYnlmZTBPOXA5TzE3NDdwbDhIc00tbFBnSDBORkw1QWVYWWZGS0trOE1nd0VJZnMwOXNFa09UYkVVRkxNaGhXdFNORkRFa2tqckt4aWtzSC0tZUY1Nk9zYWwweE9kbEpQZVpCR1F3MThzM3RZU3l6T1dQZS1fVllFTjdqSFpPQnhSS2FsejRHTzRlM1NSNjd3?oc=5",
+          "pub_date": "Mon, 30 Nov 2026 00:05:00 GMT",
+          "source": "Chosunbiz"
+        },
+        {
+          "title": "블룸버그, 코스피 폭등락 조명…\"닷컴버블 붕괴보다 변동성 커\" - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94TWJHQ3NRQmJZZlV3R1NaSHB5QTZyRWFwTGM1QXBCM09hZ3otX2g3cXN0OTkzblRiMEZjZTJZZktDczRfRDEtRnRFY3Awa2V0cUE?oc=5",
+          "pub_date": "Sun, 29 Nov 2026 23:37:03 GMT",
+          "source": "매일경제 마켓"
+        },
+        {
+          "title": "외신도 주목한 ‘롤러코스피’…닷컴버블보다 변동성 커 - 시사저널",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlUVRPM2o5M3BNMWthbjlFeWdMYWxmZlBNc19VcFZqSGJ4UGZGdld3TDhJN0tWbEZwVkoyQnRGQmVTZjhqelRScmNUWXFsbjdSdjIwYS0zTjM0LU5sM0NtSlpPZ3NIMEFxZTNGek0yY9IBc0FVX3lxTE5paFZsdnBVUk1VQlJTcDlDUEhLWmUxZnpKUVR6OFk1WnFSQ1plOC1iMTRCZWpIWmt1blBoODc5WVk5dEE5RVFlY1hlZndSOUJpQk5fUm9mSktoT25sZWljQWs0eVJ3UE1fX0hBSWFiVTNxX0k?oc=5",
+          "pub_date": "Mon, 30 Nov 2026 00:58:11 GMT",
+          "source": "시사저널"
+        }
+      ],
       "fear_articles": []
     }
   },
@@ -43,18 +74,18 @@
       "sma_200": 25172.96
     },
     "kospi": {
-      "current": 4915.68,
+      "current": 5109.87,
       "high_52w": 9385.59,
-      "drop_pct": -47.63,
-      "intraday_low_drop_pct": -50.11,
-      "sma_200": 6516.85
+      "drop_pct": -45.56,
+      "intraday_low_drop_pct": -46.59,
+      "sma_200": 6515.96
     },
     "kosdaq": {
-      "current": 708.99,
+      "current": 728.94,
       "high_52w": 1229.42,
-      "drop_pct": -42.33,
-      "intraday_low_drop_pct": -45.95,
-      "sma_200": 939.88
+      "drop_pct": -40.71,
+      "intraday_low_drop_pct": -41.76,
+      "sma_200": 937.81
     },
     "sp500": {
       "current": 7297.49,
@@ -144,11 +175,11 @@
   "sell_signals": {
     "leading_stock_rising_3d": false,
     "leading_detail": {
-      "samsung_3d_up": false,
+      "samsung_3d_up": true,
       "samsung_retail_buying": false,
       "samsung_at_60d_high": false,
       "samsung_ok": false,
-      "hynix_3d_up": false,
+      "hynix_3d_up": true,
       "hynix_retail_buying": false,
       "hynix_at_60d_high": false,
       "hynix_ok": false,
@@ -207,7 +238,7 @@
     "prompt_version": "v4-api-1.2.4"
   },
   "ytd_returns": {
-    "strategy_pct": 77.082,
+    "strategy_pct": 89.203,
     "daily_series": [
       {
         "date": "2026-01-02",
@@ -1144,6 +1175,10 @@
       {
         "date": "2026-11-27",
         "ret_pct": 77.082
+      },
+      {
+        "date": "2026-11-30",
+        "ret_pct": 89.203
       }
     ],
     "monthly_breakdown": [
@@ -1209,8 +1244,8 @@
       },
       {
         "month": "2026-11",
-        "return_pct": -98.11,
-        "end_ret_pct": 77.08,
+        "return_pct": -85.98,
+        "end_ret_pct": 89.2,
         "max_dd_pct": 90.58
       }
     ],
