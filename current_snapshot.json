@@ -1,56 +1,55 @@
 {
-  "timestamp": "2026-11-30T19:37:01.792689+09:00",
+  "timestamp": "2026-12-01T08:42:26.367201+09:00",
   "sentiment": {
-    "cnn_fng": 24.8857142857143,
+    "cnn_fng": 29.0857142857143,
     "cnn_components": {
-      "momentum": 8.2,
-      "strength": 28.8,
-      "breadth": 29.6,
-      "put_call": 19.0,
-      "junk_bond": 19.2,
+      "momentum": 10.6,
+      "strength": 29.2,
+      "breadth": 38.0,
+      "put_call": 33.2,
+      "junk_bond": 20.0,
       "volatility": 50.0,
-      "safe_haven": 19.4
+      "safe_haven": 22.6
     },
     "put_call_ratio": null,
     "aaii_bull_bear_spread": null,
     "news_sentiment": {
-      "greed_count": 3,
-      "fear_count": 1,
+      "greed_count": 4,
+      "fear_count": 0,
       "greed_articles": [
         {
-          "title": "증시 불확실성에…'빚투' 신용잔고 11개월만에 25조 하회 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yb2RiMUtXLVdnMjZhRVcyekl6eGk2NTJwMVZIQy11WVVYWV9XTXhhNXZQbkE2cmVRZWhYc1BxeEZVMkUzSXAwZm5ydjNheXI3Y21UTVoyQjBWMkZnbVphWtIBYEFVX3lxTE9yb2RiMUtXLVdnMjZhRVcyekl6eGk2NTJwMVZIQy11WVVYWV9XTXhhNXZQbkE2cmVRZWhYc1BxeEZVMkUzSXAwZm5ydjNheXI3Y21UTVoyQjBWMkZnbVphWg?oc=5",
-          "pub_date": "Mon, 30 Nov 2026 06:39:34 GMT",
-          "source": "연합뉴스"
+          "title": "모건스탠리 \"美증시 다음 상승장 시작…지금 저점 매수할 때\" - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IRjRtTDFYYU9KbWs1TlFXWXFOUEp0VW9WbmM3UVZDVjk2Mkt6aE1sREhLNmNqZmlxUHQxbjljMHpLbFh1Rm1rcWxJbUdqYnlzc3c?oc=5",
+          "pub_date": "Mon, 30 Nov 2026 22:59:50 GMT",
+          "source": "매일경제 마켓"
         },
         {
-          "title": "116% 폭등하더니 수직 추락한 코스피…\"닷컴버블 때보다 심하다\" 섬뜩한 경고 [지금이뉴스] - YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDbjNRQ3ZvYTNudGg4OHIwVmRPR3VTTE40UHNQT1daTzdpZG9VVEN6Q0VwX3lVQjlQUGxhRzdPMENLWWhlSUJKNkQ5S2ZPLWxrekVTTm5nUGFtS1QxX0E?oc=5",
-          "pub_date": "Mon, 30 Nov 2026 04:50:00 GMT",
-          "source": "YTN"
+          "title": "모건스탠리 \"美증시, 다음 상승장 시작…저점 매수할 때\" - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10MUZhbTdESDNqa0NFblJTZGhaVFlLTk9fTWxlYktkSmFCUkdPSGdkTkFpSjlESkZKN25KTk5fczFXOEF5ajhtZXczdkRLZHZ6OTZXdThqR1R6NDlhaWozWl9HenF3alE?oc=5",
+          "pub_date": "Mon, 30 Nov 2026 23:09:00 GMT",
+          "source": "연합뉴스TV"
         },
         {
-          "title": "블룸버그 \"올해 韓 코스피 변동성 극심…닷컴 버블 수준\" - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJNS00ZEFaVXpSV3V1cUpIMHdHdnNDVXBSRVo5ZzJQeUg4QzBESFM0cFRLU2Z5Zl8tMklmNzM4SWFwbm5jMlVuRXlXQ2Y3enpCaFAyMFhMZVZiMkQ0Y3BSdzBEbGhRVzh3QzBsMHJ30gFuQVVfeXFMUEk1LTRkQVpVelJXdXVxSkgwd0d2c0NVcFJFWjlnMlB5SDhDMERIUzRwVEtTZnlmXy0ySWY3MzhJYXBubmMyVW5FeVdDZjd6ekJoUDIwWExlVmIyRDRjcFJ3MERsaFFXOHdDMGwwcnc?oc=5",
-          "pub_date": "Mon, 30 Nov 2026 08:48:55 GMT",
-          "source": "머니투데이"
+          "title": "[1201개장체크] 美 증시, AI·반도체주 저가 매수세 유입 및 바닥론 부상 - 인포스탁데일리",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yU0t2MU5ZSzhTZXc2YXFmZldLR3ZYRWlKblNwenRfaEhGTVdEem1wekRoNkZpbTdvWGRQOVBsSmlvRF9RWUotWHdndEFMM0tXY0x1YlJsWEViZFRxR2xYTXZERzNXYlF3N1poc1VxaTlpT2o4QkE?oc=5",
+          "pub_date": "Mon, 30 Nov 2026 22:59:38 GMT",
+          "source": "인포스탁데일리"
+        },
+        {
+          "title": "[오늘의 증시]코스피, 상승세 이어갈까…美 반도체주 강세에도 단기 과열은 부담 - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZYXZ6R1laXzNpSHlGTTdselpkVUpIRTFaME5wT0RLTW5saE5DR0NBUGNCYkt3XzRKU2NMZnd1VjF2dFAta2RjRjR3bVRHZkRHTmgxT3l1bUNjQjMyd1hvRtIBeEFVX3lxTE5ETkxJakhsNDN1emJscUV4UEwxNkVkOGtxUXpxbE5YbzZwNVptVVI5bnNNSHpWVUZCV2c5bjRVNVpncUF6WUZfSTF0U2k5NUxVNlVEa0R1Z1J4Zzk4ZUQ4TmZ2Sk4tZUFfbm1IcUtPWUM3UGlhNE5xNw?oc=5",
+          "pub_date": "Mon, 30 Nov 2026 22:45:06 GMT",
+          "source": "뉴시스"
         }
       ],
-      "fear_articles": [
-        {
-          "title": "“주가 내려도 연 50% 수익” 삼전닉스 ELS…증시 급락에 원금 손실 위기 - 중앙일보",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xRWo5bUFwLVBXMTB2Mnk0WEVPYnJoazBLR2VfMlBlYXNnUENrbVZOYkVRQURYTWphcHJoX084Nm1RYjQ0RC1fYlhlTml4TjNTSEtvS0JR?oc=5",
-          "pub_date": "Mon, 30 Nov 2026 08:04:11 GMT",
-          "source": "중앙일보"
-        }
-      ]
+      "fear_articles": []
     }
   },
   "volatility": {
-    "vix": 23.53,
-    "vvix": 107.84,
-    "skew": 145.9,
-    "move": 95.3
+    "vix": 21.96,
+    "vvix": 100.91,
+    "skew": 148.46,
+    "move": 94.37
   },
   "korea_flow": {
     "foreign_inst_buy_krw": 0,
@@ -62,55 +61,55 @@
   },
   "indices": {
     "nasdaq": {
-      "current": 24129.5,
+      "current": 24479.21,
       "high_52w": 27722.75,
-      "drop_pct": -12.96,
-      "intraday_low_drop_pct": -14.54,
-      "sma_200": 25172.96
+      "drop_pct": -11.7,
+      "intraday_low_drop_pct": -12.57,
+      "sma_200": 25182.37
     },
     "kospi": {
-      "current": 5221.17,
+      "current": 4915.68,
       "high_52w": 9385.59,
-      "drop_pct": -44.37,
-      "intraday_low_drop_pct": -46.59,
-      "sma_200": 6516.51
+      "drop_pct": -47.63,
+      "intraday_low_drop_pct": -50.11,
+      "sma_200": 6516.85
     },
     "kosdaq": {
-      "current": 736.55,
+      "current": 708.99,
       "high_52w": 1229.42,
-      "drop_pct": -40.09,
-      "intraday_low_drop_pct": -41.76,
-      "sma_200": 937.84
+      "drop_pct": -42.33,
+      "intraday_low_drop_pct": -45.95,
+      "sma_200": 939.88
     },
     "sp500": {
-      "current": 7297.49,
+      "current": 7344.73,
       "high_52w": 7844.52,
-      "drop_pct": -6.97,
-      "intraday_low_drop_pct": -8.07,
-      "sma_200": 7354.27
+      "drop_pct": -6.37,
+      "intraday_low_drop_pct": -6.88,
+      "sma_200": 7356.83
     },
     "russell2k": {
-      "current": 2750.3,
+      "current": 2751.26,
       "high_52w": 3069.71,
-      "drop_pct": -10.41,
-      "intraday_low_drop_pct": -11.35,
-      "sma_200": 2813.81
+      "drop_pct": -10.37,
+      "intraday_low_drop_pct": -10.8,
+      "sma_200": 2814.49
     },
     "soxx": {
-      "current": 134.07,
+      "current": 137.91,
       "high_52w": 655.95,
-      "drop_pct": -79.56,
-      "intraday_low_drop_pct": -80.48,
-      "sma_200": 161.16
+      "drop_pct": -78.98,
+      "intraday_low_drop_pct": -79.23,
+      "sma_200": 161.27
     }
   },
   "sector_rs": {
-    "XLK": 0.91,
-    "SMH": 0.838,
-    "BOTZ": 0.892,
-    "IGV": 0.939,
-    "XLF": 1.04,
-    "XLE": 1.043
+    "XLK": 0.915,
+    "SMH": 0.854,
+    "BOTZ": 0.92,
+    "IGV": 0.964,
+    "XLF": 1.034,
+    "XLE": 1.002
   },
   "signals": {
     "cnn_under_10": true,
@@ -125,7 +124,7 @@
     "stage_key_raw": "reset",
     "today": {
       "cnn_under_10": false,
-      "vix_over_25": true,
+      "vix_over_25": false,
       "margin_call_trigger": false,
       "sell_leverage": false,
       "sell_leading": false,
@@ -148,19 +147,19 @@
     }
   },
   "leverage_profit": {
-    "tqqq_profit_pct": 11.1,
+    "tqqq_profit_pct": 14.56,
     "tqqq_avg_used": 43.97,
     "tqqq_avg_theoretical": 43.97,
     "tqqq_avg_manual": 59.31,
     "tqqq_avg_source": "theoretical_locked",
     "tqqq_avg_locked_date": "2026-04-24",
-    "soxl_profit_pct": -31.64,
+    "soxl_profit_pct": -25.98,
     "soxl_avg_used": 53.5,
     "soxl_avg_theoretical": 53.5,
     "soxl_avg_manual": 131.98,
     "soxl_avg_source": "theoretical_locked",
     "soxl_avg_locked_date": "2026-04-24",
-    "koru_profit_pct": -98.37,
+    "koru_profit_pct": -98.04,
     "koru_avg_used": 367.77,
     "koru_avg_theoretical": 367.77,
     "koru_avg_manual": 946497.0,
