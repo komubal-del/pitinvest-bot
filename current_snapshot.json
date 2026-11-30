@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T10:29:21.596258+09:00",
+  "timestamp": "2026-11-30T19:37:01.792689+09:00",
   "sentiment": {
     "cnn_fng": 24.8857142857143,
     "cnn_components": {
@@ -14,45 +14,40 @@
     "put_call_ratio": null,
     "aaii_bull_bear_spread": null,
     "news_sentiment": {
-      "greed_count": 8,
-      "fear_count": 0,
+      "greed_count": 3,
+      "fear_count": 1,
       "greed_articles": [
         {
-          "title": "블룸버그도 놀란 코스피 폭등락…닷컴버블 붕괴 때보다 큰 수익률 변동폭 - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16aWZ3V3dhYTlDSm5pOXRYVGpSV1hfM2Q3dm42QjZCOWZtOTMxM0pfX2M3UldKejNLVFIyOW9MYXVwdF85YzNIOW1oYU1QRnRvcUE?oc=5",
-          "pub_date": "Mon, 30 Nov 2026 01:01:05 GMT",
-          "source": "매일경제 마켓"
-        },
-        {
-          "title": "블룸버그, 코스피 폭등락 조명…\"닷컴버블 붕괴보다 변동성 커\" - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UeFExdjVXT2JheGo4UWIta01WSEN5MElWYlVfV2tnWDVRNExzV3otUlZEclFTUDVaX3VRd2RVSDd2NFN5X0VJYWNJMWRDZDNqLU9JWXNFdUNvNlhLY0FRetIBYEFVX3lxTE5UeFExdjVXT2JheGo4UWIta01WSEN5MElWYlVfV2tnWDVRNExzV3otUlZEclFTUDVaX3VRd2RVSDd2NFN5X0VJYWNJMWRDZDNqLU9JWXNFdUNvNlhLY0FReg?oc=5",
-          "pub_date": "Sun, 29 Nov 2026 23:37:03 GMT",
+          "title": "증시 불확실성에…'빚투' 신용잔고 11개월만에 25조 하회 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yb2RiMUtXLVdnMjZhRVcyekl6eGk2NTJwMVZIQy11WVVYWV9XTXhhNXZQbkE2cmVRZWhYc1BxeEZVMkUzSXAwZm5ydjNheXI3Y21UTVoyQjBWMkZnbVphWtIBYEFVX3lxTE9yb2RiMUtXLVdnMjZhRVcyekl6eGk2NTJwMVZIQy11WVVYWV9XTXhhNXZQbkE2cmVRZWhYc1BxeEZVMkUzSXAwZm5ydjNheXI3Y21UTVoyQjBWMkZnbVphWg?oc=5",
+          "pub_date": "Mon, 30 Nov 2026 06:39:34 GMT",
           "source": "연합뉴스"
         },
         {
-          "title": "블룸버그 “코스피 급등락, 닷컴버블 붕괴 때보다 심해” - Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX3Z1Wl9ibVpvbEh3amduVWd5NENLUjNwalI5NEJNRzQ5Y2hkQ2prX0lfR195Yk1XR2lkQk5pODBaMDg0Z1pnaExmdzI0TzlyYk1MVWpmaUlzUnFnZFQyMWlmeEU1WnFDMm1LekFGTUxlaTYtd1RYT3FCZjhFVTZtOU9MSHhEWVh0SVdJR3JTc2pFSnBzTW9QdnQ5ZE1NUdIBsgFBVV95cUxOTXZnaFpzTTE2NlA4YXBLWjhHRjdaazlubTBwYnlmZTBPOXA5TzE3NDdwbDhIc00tbFBnSDBORkw1QWVYWWZGS0trOE1nd0VJZnMwOXNFa09UYkVVRkxNaGhXdFNORkRFa2tqckt4aWtzSC0tZUY1Nk9zYWwweE9kbEpQZVpCR1F3MThzM3RZU3l6T1dQZS1fVllFTjdqSFpPQnhSS2FsejRHTzRlM1NSNjd3?oc=5",
-          "pub_date": "Mon, 30 Nov 2026 00:05:00 GMT",
-          "source": "Chosunbiz"
+          "title": "116% 폭등하더니 수직 추락한 코스피…\"닷컴버블 때보다 심하다\" 섬뜩한 경고 [지금이뉴스] - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDbjNRQ3ZvYTNudGg4OHIwVmRPR3VTTE40UHNQT1daTzdpZG9VVEN6Q0VwX3lVQjlQUGxhRzdPMENLWWhlSUJKNkQ5S2ZPLWxrekVTTm5nUGFtS1QxX0E?oc=5",
+          "pub_date": "Mon, 30 Nov 2026 04:50:00 GMT",
+          "source": "YTN"
         },
         {
-          "title": "블룸버그, 코스피 폭등락 조명…\"닷컴버블 붕괴보다 변동성 커\" - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94TWJHQ3NRQmJZZlV3R1NaSHB5QTZyRWFwTGM1QXBCM09hZ3otX2g3cXN0OTkzblRiMEZjZTJZZktDczRfRDEtRnRFY3Awa2V0cUE?oc=5",
-          "pub_date": "Sun, 29 Nov 2026 23:37:03 GMT",
-          "source": "매일경제 마켓"
-        },
-        {
-          "title": "외신도 주목한 ‘롤러코스피’…닷컴버블보다 변동성 커 - 시사저널",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlUVRPM2o5M3BNMWthbjlFeWdMYWxmZlBNc19VcFZqSGJ4UGZGdld3TDhJN0tWbEZwVkoyQnRGQmVTZjhqelRScmNUWXFsbjdSdjIwYS0zTjM0LU5sM0NtSlpPZ3NIMEFxZTNGek0yY9IBc0FVX3lxTE5paFZsdnBVUk1VQlJTcDlDUEhLWmUxZnpKUVR6OFk1WnFSQ1plOC1iMTRCZWpIWmt1blBoODc5WVk5dEE5RVFlY1hlZndSOUJpQk5fUm9mSktoT25sZWljQWs0eVJ3UE1fX0hBSWFiVTNxX0k?oc=5",
-          "pub_date": "Mon, 30 Nov 2026 00:58:11 GMT",
-          "source": "시사저널"
+          "title": "블룸버그 \"올해 韓 코스피 변동성 극심…닷컴 버블 수준\" - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJNS00ZEFaVXpSV3V1cUpIMHdHdnNDVXBSRVo5ZzJQeUg4QzBESFM0cFRLU2Z5Zl8tMklmNzM4SWFwbm5jMlVuRXlXQ2Y3enpCaFAyMFhMZVZiMkQ0Y3BSdzBEbGhRVzh3QzBsMHJ30gFuQVVfeXFMUEk1LTRkQVpVelJXdXVxSkgwd0d2c0NVcFJFWjlnMlB5SDhDMERIUzRwVEtTZnlmXy0ySWY3MzhJYXBubmMyVW5FeVdDZjd6ekJoUDIwWExlVmIyRDRjcFJ3MERsaFFXOHdDMGwwcnc?oc=5",
+          "pub_date": "Mon, 30 Nov 2026 08:48:55 GMT",
+          "source": "머니투데이"
         }
       ],
-      "fear_articles": []
+      "fear_articles": [
+        {
+          "title": "“주가 내려도 연 50% 수익” 삼전닉스 ELS…증시 급락에 원금 손실 위기 - 중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xRWo5bUFwLVBXMTB2Mnk0WEVPYnJoazBLR2VfMlBlYXNnUENrbVZOYkVRQURYTWphcHJoX084Nm1RYjQ0RC1fYlhlTml4TjNTSEtvS0JR?oc=5",
+          "pub_date": "Mon, 30 Nov 2026 08:04:11 GMT",
+          "source": "중앙일보"
+        }
+      ]
     }
   },
   "volatility": {
-    "vix": 23.81,
+    "vix": 23.53,
     "vvix": 107.84,
     "skew": 145.9,
     "move": 95.3
@@ -74,18 +69,18 @@
       "sma_200": 25172.96
     },
     "kospi": {
-      "current": 5109.87,
+      "current": 5221.17,
       "high_52w": 9385.59,
-      "drop_pct": -45.56,
+      "drop_pct": -44.37,
       "intraday_low_drop_pct": -46.59,
-      "sma_200": 6515.96
+      "sma_200": 6516.51
     },
     "kosdaq": {
-      "current": 728.94,
+      "current": 736.55,
       "high_52w": 1229.42,
-      "drop_pct": -40.71,
+      "drop_pct": -40.09,
       "intraday_low_drop_pct": -41.76,
-      "sma_200": 937.81
+      "sma_200": 937.84
     },
     "sp500": {
       "current": 7297.49,
