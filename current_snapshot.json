@@ -1,52 +1,47 @@
 {
-  "timestamp": "2026-12-01T08:42:26.367201+09:00",
+  "timestamp": "2026-12-01T21:13:07.355945+09:00",
   "sentiment": {
-    "cnn_fng": 29.0857142857143,
+    "cnn_fng": 28.8285714285714,
     "cnn_components": {
       "momentum": 10.6,
       "strength": 29.2,
       "breadth": 38.0,
       "put_call": 33.2,
-      "junk_bond": 20.0,
+      "junk_bond": 19.8,
       "volatility": 50.0,
       "safe_haven": 22.6
     },
     "put_call_ratio": null,
     "aaii_bull_bear_spread": null,
     "news_sentiment": {
-      "greed_count": 4,
-      "fear_count": 0,
+      "greed_count": 1,
+      "fear_count": 2,
       "greed_articles": [
         {
-          "title": "모건스탠리 \"美증시 다음 상승장 시작…지금 저점 매수할 때\" - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IRjRtTDFYYU9KbWs1TlFXWXFOUEp0VW9WbmM3UVZDVjk2Mkt6aE1sREhLNmNqZmlxUHQxbjljMHpLbFh1Rm1rcWxJbUdqYnlzc3c?oc=5",
-          "pub_date": "Mon, 30 Nov 2026 22:59:50 GMT",
-          "source": "매일경제 마켓"
-        },
-        {
-          "title": "모건스탠리 \"美증시, 다음 상승장 시작…저점 매수할 때\" - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10MUZhbTdESDNqa0NFblJTZGhaVFlLTk9fTWxlYktkSmFCUkdPSGdkTkFpSjlESkZKN25KTk5fczFXOEF5ajhtZXczdkRLZHZ6OTZXdThqR1R6NDlhaWozWl9HenF3alE?oc=5",
-          "pub_date": "Mon, 30 Nov 2026 23:09:00 GMT",
-          "source": "연합뉴스TV"
-        },
-        {
-          "title": "[1201개장체크] 美 증시, AI·반도체주 저가 매수세 유입 및 바닥론 부상 - 인포스탁데일리",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yU0t2MU5ZSzhTZXc2YXFmZldLR3ZYRWlKblNwenRfaEhGTVdEem1wekRoNkZpbTdvWGRQOVBsSmlvRF9RWUotWHdndEFMM0tXY0x1YlJsWEViZFRxR2xYTXZERzNXYlF3N1poc1VxaTlpT2o4QkE?oc=5",
-          "pub_date": "Mon, 30 Nov 2026 22:59:38 GMT",
-          "source": "인포스탁데일리"
-        },
-        {
-          "title": "[오늘의 증시]코스피, 상승세 이어갈까…美 반도체주 강세에도 단기 과열은 부담 - 뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZYXZ6R1laXzNpSHlGTTdselpkVUpIRTFaME5wT0RLTW5saE5DR0NBUGNCYkt3XzRKU2NMZnd1VjF2dFAta2RjRjR3bVRHZkRHTmgxT3l1bUNjQjMyd1hvRtIBeEFVX3lxTE5ETkxJakhsNDN1emJscUV4UEwxNkVkOGtxUXpxbE5YbzZwNVptVVI5bnNNSHpWVUZCV2c5bjRVNVpncUF6WUZfSTF0U2k5NUxVNlVEa0R1Z1J4Zzk4ZUQ4TmZ2Sk4tZUFfbm1IcUtPWUM3UGlhNE5xNw?oc=5",
-          "pub_date": "Mon, 30 Nov 2026 22:45:06 GMT",
-          "source": "뉴시스"
+          "title": "롤러코스피에 ‘빚투’ 줄고, 증시 대기자금 늘고 - 국제신문",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaXptNDBRamE1dUt3M3BfTUFReVpXTy1nUGJwYnVzTTFEcHAyMDJQZ1B2bDJOellKc3M1LUhYZHBJN0ltVEZISk9tak0xZ183ajBpUnhuZWJjR2RVeWlFLXhGVzE2RVkyRzRwdzVadmpkTkI1SkZ3Y09SWnpOUnFiNTlsZzZPUnpJMHlDUGpB?oc=5",
+          "pub_date": "Tue, 01 Dec 2026 10:20:00 GMT",
+          "source": "국제신문"
         }
       ],
-      "fear_articles": []
+      "fear_articles": [
+        {
+          "title": "증시 급락에 투자금 묶인 개미들, 생활비 부족에 신용대출 늘려 - 아시아투데이",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16SXJzT21ad2JlUm1tTWxpUEQ4WXZjUEEyUm40YjN4aXhQOHlwNlcxRVRVRGdzMHEta3VYV0FaSzc4LUZOMGhIMUpmdnpZRzM2Zm5TLUJMamZMZVZIMTdMNGJ3T3NZbnphWGhDOUh3?oc=5",
+          "pub_date": "Tue, 01 Dec 2026 09:00:00 GMT",
+          "source": "아시아투데이"
+        },
+        {
+          "title": "‘전강후약’ 코스피, 상승폭 축소 5280선 마감…코스닥은 하락 전환 - 글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTjRBd0R5Z1E1bUNqbmxKNEFjZjB4NW1mWHBjTVkzNjZ0ZW5BTlZqc2FSUmY2aDNBQnV1bjlQanpXc1llVDVEWnpISnRKZ1VMMGVyRDBCTzNoUkhZZDd4TjN1NFhkUWhtclZDLU5ubDBwZjE5QmR6UXFOYVdoc0JmRUd3MXZSc0Zs?oc=5",
+          "pub_date": "Tue, 01 Dec 2026 07:06:05 GMT",
+          "source": "글로벌이코노믹"
+        }
+      ]
     }
   },
   "volatility": {
-    "vix": 21.96,
+    "vix": 20.48,
     "vvix": 100.91,
     "skew": 148.46,
     "move": 94.37
@@ -68,18 +63,18 @@
       "sma_200": 25182.37
     },
     "kospi": {
-      "current": 4915.68,
+      "current": 5284.58,
       "high_52w": 9385.59,
-      "drop_pct": -47.63,
-      "intraday_low_drop_pct": -50.11,
-      "sma_200": 6516.85
+      "drop_pct": -43.69,
+      "intraday_low_drop_pct": -44.38,
+      "sma_200": 6516.08
     },
     "kosdaq": {
-      "current": 708.99,
+      "current": 731.72,
       "high_52w": 1229.42,
-      "drop_pct": -42.33,
-      "intraday_low_drop_pct": -45.95,
-      "sma_200": 939.88
+      "drop_pct": -40.48,
+      "intraday_low_drop_pct": -40.55,
+      "sma_200": 935.76
     },
     "sp500": {
       "current": 7344.73,
@@ -232,7 +227,7 @@
     "prompt_version": "v4-api-1.2.4"
   },
   "ytd_returns": {
-    "strategy_pct": 89.203,
+    "strategy_pct": 100.744,
     "daily_series": [
       {
         "date": "2026-01-02",
@@ -1173,6 +1168,10 @@
       {
         "date": "2026-11-30",
         "ret_pct": 89.203
+      },
+      {
+        "date": "2026-12-01",
+        "ret_pct": 100.744
       }
     ],
     "monthly_breakdown": [
@@ -1241,6 +1240,12 @@
         "return_pct": -85.98,
         "end_ret_pct": 89.2,
         "max_dd_pct": 90.58
+      },
+      {
+        "month": "2026-12",
+        "return_pct": 11.54,
+        "end_ret_pct": 100.74,
+        "max_dd_pct": 0.0
       }
     ],
     "calc_note": "1/1 시작: 코어 60% / 위성 40% · 매수/매도 신호 발동 시 위성 ±33.33%p (균등). 일반 매도자금은 코어 균등 매수. 매도3종 충족 → 위성 전량 코어 매수. 매수3종 다 발동 → 카운터 리셋.",
