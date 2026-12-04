@@ -1,43 +1,61 @@
 {
-  "timestamp": "2026-12-03T22:15:37.081190+09:00",
+  "timestamp": "2026-12-04T17:19:36.819091+09:00",
   "sentiment": {
-    "cnn_fng": 33.8571428571429,
+    "cnn_fng": 47.1142857142857,
     "cnn_components": {
-      "momentum": 12.2,
-      "strength": 30.2,
-      "breadth": 49.0,
-      "put_call": 35.4,
-      "junk_bond": 3.6,
+      "momentum": 13.0,
+      "strength": 31.4,
+      "breadth": 52.6,
+      "put_call": 68.0,
+      "junk_bond": 30.8,
       "volatility": 50.0,
-      "safe_haven": 26.8
+      "safe_haven": 84.0
     },
     "put_call_ratio": null,
     "aaii_bull_bear_spread": null,
     "news_sentiment": {
       "greed_count": 0,
-      "fear_count": 2,
+      "fear_count": 66,
       "greed_articles": [],
       "fear_articles": [
         {
-          "title": "‘상장 철회’까지…증시 급락에 IPO도 ‘꽁꽁’ - KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1cXlFMi1JQTN3X1BNcUVSby1JRE9JTVh2RUdMZTRsWWd0alMtbUM5bzZFdnVtU2QzT3VGNUROSTctcFR0YU42UW9zV0xOZmZJczEtMFdBVnBtZWc?oc=5",
-          "pub_date": "Thu, 03 Dec 2026 00:16:00 GMT",
-          "source": "KBS 뉴스"
+          "title": "'검은 금요일' 코스피, 5% 급락…7거래일만에 상승세 꺾여(종합) - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrOU9vVXJkbVBDNWRiRUZQek1zX2Q0dVdYOUE0ZjJWaVQ2QWg1bEprVkxaRm51X0lsWTM0SWp5dlVVUXBzVTl6YVhDd01zWjBfV2V4aC1VWm82NFXSAWBBVV95cUxQU1pCZkR4TEJfT1VMV3NnQ1JodjdKWHpncmpWdkpscTFSSVNsdjJiQjBtNDJZNnpVWk5zSXFrU0xYUlhySURGdE1JMTdDUXRVTXd5U1lZSDh4Q2RTelY2OFk?oc=5",
+          "pub_date": "Fri, 04 Dec 2026 07:25:04 GMT",
+          "source": "연합뉴스"
         },
         {
-          "title": "미국 증시 개장 전: 스노우플레이크·Five Below 급등, C3.ai·American Eagle 급락 By Investing.com - Investing.com 한국어",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FSTV5N2hKM2tIbFZidlF2Q1l3VmloMi1kQUd5dEJrNTk4dS1BOF96VUlWVTlzWTk1X0k0NWRZdW1BelZjdFYtOTNfYTlxSG1sbEtkSnc4ZmRfdmRYbTdSNWIyLXRLNWFOSjJJQ284cjg?oc=5",
-          "pub_date": "Thu, 03 Dec 2026 12:40:00 GMT",
-          "source": "Investing.com 한국어"
+          "title": "코스피 1% 넘게 급락 전환…나스닥 선물도 음전(상보) - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xNlo0bVhmRFN5Z3hvR0hkUUUyek5zOU1qX1dTMEdKelc0emUwY2o5RlRrdzlCZGplWVE1ckVBUklFbFVMNVY5c1ZQYVdFZXVUUF90bmVvTFYtNElCOVkwekgxQUpoQzRrWUVIbjVJSHk?oc=5",
+          "pub_date": "Fri, 04 Dec 2026 03:00:00 GMT",
+          "source": "연합인포맥스"
+        },
+        {
+          "title": "[속보] 코스닥 이어 코스피도 매도 사이드카…4%대 급락 - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fOW9WS041Rm42TkZVcHdUdC1oQkF3REIyRENRQVpkd21fVXpTQm91eXhTYndmcGcwVDUwbzhQM1VXRVBDNV9odmhFeW1jN1lGOGtBYmJveGJQOTMwa1g0R3Zjb0YydTQ?oc=5",
+          "pub_date": "Fri, 04 Dec 2026 05:44:00 GMT",
+          "source": "연합뉴스TV"
+        },
+        {
+          "title": "코스피, 7거래일만에 상승세 꺾여...5% 급락 마감 - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DTk0wb3MyamN6TjkxRmN6NHJWZUVONjhoOXFieXdjV0F0TnNOQUxJdmNQMUIwZ1VqcWRmeVdaNnNoNnYyUUFBVGMzV1lEbmQyUkNybjNvX05ONEVfdFE?oc=5",
+          "pub_date": "Fri, 04 Dec 2026 07:17:00 GMT",
+          "source": "YTN"
+        },
+        {
+          "title": "[장마감시황]오픈AI 쇼크에 코스피·코스닥 5% 급락…사이드카 연쇄 발동 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vR1d5bmVLU3ZrRUU1R3l2bjBhT1BZU0xPellqYlJvNS02QTNvaFVrdHB6Y0xhRVU4TzlwYXMwWTlqZlFmQTQzY3ZzaHVUandhaF96VE9fOXF3UQ?oc=5",
+          "pub_date": "Fri, 04 Dec 2026 07:31:15 GMT",
+          "source": "한국경제"
         }
       ]
     }
   },
   "volatility": {
-    "vix": 21.5,
-    "vvix": 86.95,
-    "skew": 152.8,
-    "move": 89.43
+    "vix": 18.46,
+    "vvix": 88.18,
+    "skew": 155.07,
+    "move": 92.72
   },
   "korea_flow": {
     "foreign_inst_buy_krw": 0,
@@ -49,55 +67,55 @@
   },
   "indices": {
     "nasdaq": {
-      "current": 24689.01,
+      "current": 24773.02,
       "high_52w": 27722.75,
-      "drop_pct": -10.94,
-      "intraday_low_drop_pct": -11.44,
-      "sma_200": 25204.19
+      "drop_pct": -10.64,
+      "intraday_low_drop_pct": -11.6,
+      "sma_200": 25214.29
     },
     "kospi": {
-      "current": 5518.27,
+      "current": 5241.55,
       "high_52w": 9385.59,
-      "drop_pct": -41.2,
-      "intraday_low_drop_pct": -42.98,
-      "sma_200": 6519.15
+      "drop_pct": -44.15,
+      "intraday_low_drop_pct": -44.31,
+      "sma_200": 6518.87
     },
     "kosdaq": {
-      "current": 756.13,
+      "current": 711.39,
       "high_52w": 1229.42,
-      "drop_pct": -38.5,
-      "intraday_low_drop_pct": -40.27,
-      "sma_200": 932.25
+      "drop_pct": -42.14,
+      "intraday_low_drop_pct": -42.37,
+      "sma_200": 930.17
     },
     "sp500": {
-      "current": 7401.26,
+      "current": 7405.98,
       "high_52w": 7844.52,
-      "drop_pct": -5.65,
-      "intraday_low_drop_pct": -5.9,
-      "sma_200": 7362.46
+      "drop_pct": -5.59,
+      "intraday_low_drop_pct": -6.36,
+      "sma_200": 7365.08
     },
     "russell2k": {
-      "current": 2781.24,
+      "current": 2778.7,
       "high_52w": 3069.71,
-      "drop_pct": -9.4,
-      "intraday_low_drop_pct": -9.92,
-      "sma_200": 2815.76
+      "drop_pct": -9.48,
+      "intraday_low_drop_pct": -10.41,
+      "sma_200": 2816.36
     },
     "soxx": {
-      "current": 141.16,
+      "current": 147.3,
       "high_52w": 655.95,
-      "drop_pct": -78.48,
-      "intraday_low_drop_pct": -78.79,
-      "sma_200": 161.52
+      "drop_pct": -77.54,
+      "intraday_low_drop_pct": -78.38,
+      "sma_200": 161.66
     }
   },
   "sector_rs": {
-    "XLK": 0.922,
+    "XLK": 0.928,
     "SMH": 0.86,
     "BOTZ": 0.909,
-    "IGV": 0.98,
-    "XLF": 1.023,
-    "XLE": 1.034
+    "IGV": 1.016,
+    "XLF": 1.016,
+    "XLE": 1.025
   },
   "signals": {
     "cnn_under_10": true,
@@ -135,19 +153,19 @@
     }
   },
   "leverage_profit": {
-    "tqqq_profit_pct": 18.88,
+    "tqqq_profit_pct": 22.06,
     "tqqq_avg_used": 43.97,
     "tqqq_avg_theoretical": 43.97,
     "tqqq_avg_manual": 59.31,
     "tqqq_avg_source": "theoretical_locked",
     "tqqq_avg_locked_date": "2026-04-24",
-    "soxl_profit_pct": -21.31,
+    "soxl_profit_pct": -10.99,
     "soxl_avg_used": 53.5,
     "soxl_avg_theoretical": 53.5,
     "soxl_avg_manual": 131.98,
     "soxl_avg_source": "theoretical_locked",
     "soxl_avg_locked_date": "2026-04-24",
-    "koru_profit_pct": -97.89,
+    "koru_profit_pct": -97.6,
     "koru_avg_used": 367.77,
     "koru_avg_theoretical": 367.77,
     "koru_avg_manual": 946497.0,
@@ -157,11 +175,11 @@
   "sell_signals": {
     "leading_stock_rising_3d": false,
     "leading_detail": {
-      "samsung_3d_up": true,
+      "samsung_3d_up": false,
       "samsung_retail_buying": false,
       "samsung_at_60d_high": false,
       "samsung_ok": false,
-      "hynix_3d_up": true,
+      "hynix_3d_up": false,
       "hynix_retail_buying": false,
       "hynix_at_60d_high": false,
       "hynix_ok": false,
@@ -220,7 +238,7 @@
     "prompt_version": "v4-api-1.2.4"
   },
   "ytd_returns": {
-    "strategy_pct": 112.034,
+    "strategy_pct": 107.738,
     "daily_series": [
       {
         "date": "2026-01-02",
@@ -1169,6 +1187,10 @@
       {
         "date": "2026-12-02",
         "ret_pct": 112.034
+      },
+      {
+        "date": "2026-12-03",
+        "ret_pct": 107.738
       }
     ],
     "monthly_breakdown": [
@@ -1240,9 +1262,9 @@
       },
       {
         "month": "2026-12",
-        "return_pct": 22.83,
-        "end_ret_pct": 112.03,
-        "max_dd_pct": 0.0
+        "return_pct": 18.53,
+        "end_ret_pct": 107.74,
+        "max_dd_pct": 4.3
       }
     ],
     "calc_note": "1/1 시작: 코어 60% / 위성 40% · 매수/매도 신호 발동 시 위성 ±33.33%p (균등). 일반 매도자금은 코어 균등 매수. 매도3종 충족 → 위성 전량 코어 매수. 매수3종 다 발동 → 카운터 리셋.",
