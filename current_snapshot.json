@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T11:41:49.343929+09:00",
+  "timestamp": "2026-12-07T21:07:41.179722+09:00",
   "sentiment": {
     "cnn_fng": 39.8285714285714,
     "cnn_components": {
@@ -14,64 +14,52 @@
     "put_call_ratio": null,
     "aaii_bull_bear_spread": null,
     "news_sentiment": {
-      "greed_count": 3,
-      "fear_count": 23,
+      "greed_count": 1,
+      "fear_count": 13,
       "greed_articles": [
         {
           "title": "코스피, 1.9% 오른 5341.38 출발...증권가는 AI 거품 논란에 신중론 - 조선일보",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLXR6MWdnU3hnOFpZSEdSZU1VZzh0MkZUVWZxR0NCU0xUTU1zNVhPSldQa3FiYlY1aDB6QjgtWm81aTYwMS1QVUQ4bmdQaURSQUpYVF8yMFVCUjBQNjJWX1dFMlFnWmpaVmZmNjhSSXlXbExLOF9kNmNVRkNoM3hlTg?oc=5",
-          "pub_date": "Mon, 07 Dec 2026 00:04:00 GMT",
+          "pub_date": "Mon, 07 Dec 2026 00:54:26 GMT",
           "source": "조선일보"
-        },
-        {
-          "title": "“개미들 고점 매수 물량 쌓였다”…신영證 “코스피 반등해도 6000선 부담” - 디지털데일리",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vTVJTOWFPSW42VmhCN1lVZFRHODEzYzdwbWx1ZkJtMUtjbEQ5LTZjand5eDd4YzhsSi1Wd05yMmdTcHE0c0tmTm9sZzZzTV9jTmwydnN1VUh2d3c1TS10anNR?oc=5",
-          "pub_date": "Mon, 07 Dec 2026 02:01:34 GMT",
-          "source": "디지털데일리"
-        },
-        {
-          "title": "\"美증시, 밸류에이션 잣대 마비…월가 '이익 버블' 논란\" - KB Think",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqRUVLVHNGZW5qS1RpajhFLVE2amhfT1c2UDVtdEkzNG1IdGVUU0VfWmkyaGlHUVNPckRKQkQ5WHdMTHlsZXdxNUFlRWdCWWsxTEVQVG1CS2N6am8yRzBQZGxwUGtYZGhoMklTV1djaWctdw?oc=5",
-          "pub_date": "Mon, 07 Dec 2026 02:00:53 GMT",
-          "source": "KB Think"
         }
       ],
       "fear_articles": [
         {
-          "title": "[e마켓오프닝] 코스피 1.9% 올라 5341 출발···급락 뒤 반등 - 시사저널e",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE14QWhzUzFVdFZ6SGVSYUJsZ3luTGM1amRzTndzakRta3NBRktPSm82b1RUelFNRWNjQjZGcGpmbkduOE5VOE1yRGxWMDlBczRZelcyQzQtN0R5QjJ2ZGRBeUQ4eTI0Vk1WWkRTcmNMR0ViQQ?oc=5",
-          "pub_date": "Mon, 07 Dec 2026 00:21:45 GMT",
-          "source": "시사저널e"
+          "title": "(설명) 동아일보(온라인),\"증시 폭락에 고용·산재보험, 두달간 상반기 이익 83% 날렸다.\" 기사 등 관련 - 대한민국 정책브리핑",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sX0xyWFZ4TlNmVEEzZTRGVzZNbExHc0dRMlMyN21qay1nZnlXUnczcG9wUXdVN0hEWm9VRXhNTUR2Tm1DeHdhSS1PTmcyZ04yRFZfanVkUWttcFZ5UENDbGcyOFFDRnlFTHd4QlJiOA?oc=5",
+          "pub_date": "Mon, 07 Dec 2026 10:15:01 GMT",
+          "source": "대한민국 정책브리핑"
         },
         {
-          "title": "코스피, 상승 출발했지만…다시 하락 전환 - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aUVhqYzQ0VUZ6R3JfNmhyb0Z5TjJ1SDZWNkFMc0daWFphX2JQczlER3VxZklVeF9uUUFfcTU5WWJpRVBYY1U0b1h3c3ZYTTNaZXhfdmJXN1Q5ZmdOQkQtdG9rMy1pd1E?oc=5",
-          "pub_date": "Mon, 07 Dec 2026 01:19:00 GMT",
-          "source": "연합뉴스TV"
+          "title": "코스피 7월 폭락 맞힌 남자 “내년 이 신호 뜨면 탈출해라” - 중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lVVFoWlZtY2NTRWV0UU9pcnNUWE92M3dTUGJxQ3JNSFBLWUVTSXczT1AyZGpWcmszcjRaRnc3UlQtd2VxYjExS3Z1V1NTaHZDYUNoMk9R?oc=5",
+          "pub_date": "Mon, 07 Dec 2026 02:45:38 GMT",
+          "source": "중앙일보"
         },
         {
-          "title": "급락했던 코스피 반등 출발…외국인 1700억원대 순매도 - 강원도민일보",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lLTJISlcyNWN6bmYxZHZwdkx4Zm9VQ3A1blJ0Z3pleFExLUp5ZmNtY0NwOFNyWGZ0OWlrRm9FakZXUkVoOWZib2drUGI0SjZhMmk5dnhmMms1enZUNm5WRkduV2FSNmM?oc=5",
-          "pub_date": "Mon, 07 Dec 2026 00:48:48 GMT",
-          "source": "강원도민일보"
+          "title": "대만 증시 5%대 급락, AI 서버 물량 재점검, 외인 순매도·환율 부담 - 네이버페이 머니스토리",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VQW83Yi1yTldQUjNHMjZ4RS1xYzhuZHBtazk5V3AyQ3RWbHV5WXllTkV5YUlJN05YU08teFFBTkdhSlRyY3B3cE9fZ0ZHc2NuNEpDcGNRRGR5dw?oc=5",
+          "pub_date": "Mon, 07 Dec 2026 09:50:55 GMT",
+          "source": "네이버페이 머니스토리"
         },
         {
-          "title": "코스피, 소폭 상승에도 美 AI 급락에 경계감 … 삼성전자·SK하이닉스는 '뒷걸음' - 뉴데일리 경제",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kb3EtbEdqeDhzay1VRHRPRDZ1WU5qa0ZkSXVVZE1HTWRKVHJzX2pEVVBrX0prZFlEY3dRY1dQWEtXeU1tY1dJYV9YMUlmM09MOXNJSEU5UHIwLVVsbEo3UVBjZWo5Smt1N25QVktpWXBCNXloSHZVZThCc9IBgAFBVV95cUxQMlZiaU0wM1k1VkI1YUZDY2kzQVFLZ2J6czVBRExFdkp2QWRmeEotRzhhcHBjMjBzWlI4aHNJMHJyRmpYOVpBYjBDQ19UY2ppdDQ1VmhWY1l6NThWRHp5dGNrcThDZ29WdVdDZHlTb1hCVEZ1VnkyS25BbkRSU0tsLQ?oc=5",
-          "pub_date": "Mon, 07 Dec 2026 00:31:00 GMT",
-          "source": "뉴데일리 경제"
+          "title": "대만 증시 5% 급락…엔비디아발 반도체 공급망 불안 확산 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BMjIteE1FRW5pYURlS2dyLU5kV3JzNVZMVUlaRFJBNDFGb2NlY1dNQWI0T3lFRTNDMVhFSW03RUFnUzFZUWl1VDJJSVAwdEM5Mmk1Ymt5OXpSSXPSAWBBVV95cUxQQlR1alNyQmpxZ1JwbTJLUnhVamNVbGttdnlWelhpUF9LY0lDZC1mTkRMNFpXdU1teVNKSWF6REFJUEJvalQ3NTE4c1F6U0RJMDN5YV9qSHQzanM4RVc1NWo?oc=5",
+          "pub_date": "Mon, 07 Dec 2026 06:48:30 GMT",
+          "source": "연합뉴스"
         },
         {
-          "title": "코스피, 상승 출발 후 하락 전환…5200선 등락 - 뉴스토마토",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3WU96dFZGbllCbzRtMUdvYUZzMlpNU2MxWGU0RHZmaVpoSTk1SnZiVUZ0MU01bFJ1TmxLTEdIX21mTTFuM2sxWkZKRU1oVFkycHNCTXgzajI3d0s4RzdzTg?oc=5",
-          "pub_date": "Mon, 07 Dec 2026 00:50:58 GMT",
-          "source": "뉴스토마토"
+          "title": "코스피 급락에도 산타랠리에 거는 기대…\"최근 6년 12월 상승 확률 70% 육박\" - 전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04cnctVTBJajR0QVpDZWFvRWtRamV2cUpoS012YzEtNHZaVFBGSTYtek44Nkt2dmlucFVVcG1SQ0k2bnp5WmxLajFTcDFOUQ?oc=5",
+          "pub_date": "Mon, 07 Dec 2026 08:06:23 GMT",
+          "source": "전자신문"
         }
       ]
     }
   },
   "volatility": {
-    "vix": 21.67,
+    "vix": 21.86,
     "vvix": 101.44,
     "skew": 152.23,
     "move": 90.43
@@ -93,18 +81,18 @@
       "sma_200": 25221.81
     },
     "kospi": {
-      "current": 5284.23,
+      "current": 5223.94,
       "high_52w": 9385.59,
-      "drop_pct": -43.7,
+      "drop_pct": -44.34,
       "intraday_low_drop_pct": -45.36,
-      "sma_200": 6518.78
+      "sma_200": 6518.48
     },
     "kosdaq": {
-      "current": 714.48,
+      "current": 707.27,
       "high_52w": 1229.42,
-      "drop_pct": -41.88,
+      "drop_pct": -42.47,
       "intraday_low_drop_pct": -43.1,
-      "sma_200": 928.17
+      "sma_200": 928.13
     },
     "sp500": {
       "current": 7297.07,
