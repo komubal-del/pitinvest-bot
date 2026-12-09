@@ -1,59 +1,53 @@
 {
-  "timestamp": "2026-12-09T09:20:23.494621+09:00",
+  "timestamp": "2026-12-09T20:44:12.039685+09:00",
   "sentiment": {
-    "cnn_fng": 30.6857142857143,
+    "cnn_fng": 30.6285714285714,
     "cnn_components": {
       "momentum": 7.6,
       "strength": 30.8,
       "breadth": 59.2,
       "put_call": 27.4,
-      "junk_bond": 18.0,
+      "junk_bond": 17.6,
       "volatility": 50.0,
       "safe_haven": 21.8
     },
     "put_call_ratio": null,
     "aaii_bull_bear_spread": null,
     "news_sentiment": {
-      "greed_count": 3,
-      "fear_count": 2,
+      "greed_count": 1,
+      "fear_count": 3,
       "greed_articles": [
         {
-          "title": "[해외시황] 뉴욕증시, 소프트웨어·사이버 보안株 저가 매수세에 '반등'…나스닥 0.84%↑ - 프라임경제",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtNDloandacFA0dzlOa1ExYl9XREE0MVF3YlNnMjVOcWkzb2ZUYk1wM0RXeFFHNXlpSGlWSzJETHJNM2x1NG5jaTFYTWVLcVUtcTJmMjE5LXZVY0V5eEl2OQ?oc=5",
-          "pub_date": "Tue, 08 Dec 2026 23:34:36 GMT",
-          "source": "프라임경제"
-        },
-        {
-          "title": "[개장] 뉴욕증시, FOMC 앞두고 기술주 저가 매수에 상승..사이버 보안주 급등 By 알파경제 alphabiz - Investing.com 한국어",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12Ujk4YTYzTGZBUk0tbWx4MFRGMll0N0gtMWVVeFphWVFqUXA5VVBUcklsWkNLRmtnT3NVMnBKY0ZSUEltZndvM0lWUGhpU3JSLWxFRnNWdHRXUkd0VzI0cVJpVjN2dXhLRlNqWWM3NVo?oc=5",
-          "pub_date": "Tue, 08 Dec 2026 23:03:00 GMT",
-          "source": "Investing.com 한국어"
-        },
-        {
-          "title": "코스피, 기관 저가 매수세에 5320선 상승 마감...생산 재개 LG엔솔 7%대 급등도 - 한국증권신문",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9saC14eHZlMERxZWVOM0hfNEFDMGVJWVZ6cDlrMFAweGZyVDQ5TU83dUc2OFUtZzlVMkpTM1dsUlYzMkxLTGtHT21rUVNHb1RkeXhkNzJCaC00RG9jS2FrbWFlSTUxYnZRSFFpSg?oc=5",
-          "pub_date": "Tue, 08 Dec 2026 17:26:15 GMT",
-          "source": "한국증권신문"
+          "title": "코스피 빚투 줄고 코스닥 늘고…‘소보로’ 신용융자 확대 - 브릿지경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YRkU1d0FaeGxLcGtxdmZGbWxxeXM3VHJId0lKUDdKWHR4UkRwT1BZek1DaG1mc0NYTy1KOEtwdDhvd2U1RWJ5NXdsem1ILUxibjdkX0ttbmZGdw?oc=5",
+          "pub_date": "Wed, 09 Dec 2026 03:59:00 GMT",
+          "source": "브릿지경제"
         }
       ],
       "fear_articles": [
         {
-          "title": "코스피 1만2500 간다더니 7200…급락 뒤 전망 낮춘 글로벌 IB들 - 뉴시안",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KZ3Z0VDN5dnFCY0JZMWJiTjZhbmV0X01TcV9Ra1VoVjNPQTZQcEN5ZEs3SDRhN3ozX1lYUXhFU01lQUpMZG5McU92R3NteDBiU1drTm5VTFVxVGtucWJFTVdPUy05SjFPNEgyVw?oc=5",
-          "pub_date": "Wed, 09 Dec 2026 00:04:04 GMT",
-          "source": "뉴시안"
+          "title": "코스피, 美 FOMC 경계감에 1%대 내려…코스닥도 하락 전환 - 더나은미래",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WUVJ1LVBiVmFUYXBvc0dIdWs0MERMa2lrUXF6cGdyTHBSMVlCWTZaVC1Hejh5dDg2ekRJQVJ3VlNnbkREdDlVWlZvUkpfdEY0d3c?oc=5",
+          "pub_date": "Wed, 09 Dec 2026 08:31:00 GMT",
+          "source": "더나은미래"
         },
         {
-          "title": "[밤 사이 해외뉴스] \"5% 폭락 다음 날 6% 급등\"…증시 흔드는 '보이지 않는 손' - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xX3FRNm9XdkVwNm15VUdxQV9xdERMYXBjY1g4SXNHYmRPOFY3QUk2NlRjN0w0dlVLaDV1clhFNkptemN5aHJ5VGdra2JzbnF0UlBYeWtzdE1kUQ?oc=5",
-          "pub_date": "Tue, 08 Dec 2026 23:02:48 GMT",
-          "source": "한국경제"
+          "title": "반도체 약세에 亞 증시 하락…日 키옥시아 5% 급락[Asia마감] - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PeF8tWW80UXdtclU4WFNKQVFHYnNhanpwbV83WndmdEFGelVvbE1qTnRscHBEVkNPNEJvWnp3bUZjdTdJbEJqRU9UcVdPSm9qRkltM0szZHVwUlR3dU85NC1hbmprV3Rx0gFuQVVfeXFMTmwyMElUQmJGaWNOX1JCUU5TRTBubllOZWNqWFdLOXpQMEs4bkNvUWVWanU1TF9ubXU3bE1Zc2ljOHRlMkdtVVlSWnM4MUV5czdEZHFrMnhVemF4WmhlU202bnRNT2Uta2xqN215VkE?oc=5",
+          "pub_date": "Wed, 09 Dec 2026 08:20:10 GMT",
+          "source": "머니투데이"
+        },
+        {
+          "title": "[마켓펄스] 외인 4거래일 연속 투매에 코스피 5200선 ‘털썩’ - 투데이신문",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tZWoxMExaVktaZGtJMmNIT0hGVkM5RGZFVXNlTDNwaE10SjlwRFJuUnNxVUJ6TzF0Wjc0b2h1eURGRGpoU1hWMks5UmMtbHNaUWdadnlDemZMSkpabGk1WGhlcEdjRnpuei130gFvQVVfeXFMUGROTjdKVzFVcXlGN2VHOUlNSFVzWG1nMXViYXlWUHdMTFlGSGdYbVU0dWktSVp5ejYxZXA4WlZOdmxkYzJYbWNtVU9nMTNfVm0yS0RLRzNXT3dPbkdOMThYT1ljUmRsbzJINmM4eHNJ?oc=5",
+          "pub_date": "Wed, 09 Dec 2026 07:18:58 GMT",
+          "source": "투데이신문"
         }
       ]
     }
   },
   "volatility": {
-    "vix": 21.83,
+    "vix": 22.58,
     "vvix": 100.78,
     "skew": 145.27,
     "move": 93.51
@@ -75,18 +69,18 @@
       "sma_200": 25233.5
     },
     "kospi": {
-      "current": 5223.94,
+      "current": 5260.88,
       "high_52w": 9385.59,
-      "drop_pct": -44.34,
-      "intraday_low_drop_pct": -45.36,
-      "sma_200": 6518.48
+      "drop_pct": -43.95,
+      "intraday_low_drop_pct": -44.3,
+      "sma_200": 6517.05
     },
     "kosdaq": {
-      "current": 707.27,
+      "current": 724.63,
       "high_52w": 1229.42,
-      "drop_pct": -42.47,
-      "intraday_low_drop_pct": -43.1,
-      "sma_200": 928.13
+      "drop_pct": -41.06,
+      "intraday_low_drop_pct": -41.8,
+      "sma_200": 924.2
     },
     "sp500": {
       "current": 7257.08,
@@ -239,7 +233,7 @@
     "prompt_version": "v4-api-1.2.4"
   },
   "ytd_returns": {
-    "strategy_pct": 91.954,
+    "strategy_pct": 94.549,
     "daily_series": [
       {
         "date": "2026-01-02",
@@ -1204,6 +1198,10 @@
       {
         "date": "2026-12-08",
         "ret_pct": 91.954
+      },
+      {
+        "date": "2026-12-09",
+        "ret_pct": 94.549
       }
     ],
     "monthly_breakdown": [
@@ -1275,8 +1273,8 @@
       },
       {
         "month": "2026-12",
-        "return_pct": 2.75,
-        "end_ret_pct": 91.95,
+        "return_pct": 5.35,
+        "end_ret_pct": 94.55,
         "max_dd_pct": 27.88
       }
     ],
