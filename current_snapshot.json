@@ -1,92 +1,61 @@
 {
-  "timestamp": "2026-12-14T18:33:49.620004+09:00",
+  "timestamp": "2026-12-15T16:04:33.903086+09:00",
   "sentiment": {
-    "cnn_fng": 24.4571428571429,
+    "cnn_fng": 23.9428571428571,
     "cnn_components": {
-      "momentum": 2.4,
-      "strength": 32.2,
-      "breadth": 53.4,
-      "put_call": 17.4,
-      "junk_bond": 9.6,
+      "momentum": 1.4,
+      "strength": 33.8,
+      "breadth": 49.4,
+      "put_call": 19.2,
+      "junk_bond": 5.4,
       "volatility": 50.0,
-      "safe_haven": 6.2
+      "safe_haven": 8.4
     },
     "put_call_ratio": null,
     "aaii_bull_bear_spread": null,
     "news_sentiment": {
-      "greed_count": 6,
-      "fear_count": 20,
-      "greed_articles": [
+      "greed_count": 0,
+      "fear_count": 16,
+      "greed_articles": [],
+      "fear_articles": [
         {
-          "title": "코스피 '6월 고점' 짚어내더니…'5천피'서 포착한 새 신호 [분석+] - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tU3NTazhyaU1wbDhqY0Z6MlY2VXVYUWtuY1VkeVh4ZnBCNkU1Y2ZHNWFXdGozY0pVanNOT3FvcFNueTNEY0l0RVo0cjJRUHdiNHIwdkpMeEEzUQ?oc=5",
-          "pub_date": "Mon, 14 Dec 2026 02:21:45 GMT",
+          "title": "코스피, 4%대 하락에 5000선 아래로...삼성전자 3%, SK하이닉스 5.5% 급락 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN1pPQ1AzSEpPWkhrRGF3QWh5YkY4OE9VdkVTY3duUDJMbExKYlJrOUNldzgtMzRMRmh2OUJwc1FTTGl3amNXLUk2TloxbTItMXNIaTQ4bnRwOWNuakVCLVpKMnZkVEtBUnFZVm90SXM2dTFfX3BYMHRFdzd5VFVjdg?oc=5",
+          "pub_date": "Tue, 15 Dec 2026 04:26:00 GMT",
+          "source": "조선일보"
+        },
+        {
+          "title": "[증시 레이더] 코스피 2.36% 급락⋯금융주 추락에 5천선 턱걸이 - 포커스온경제",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EUG5JVzY0ck5vYi1sZGozYkM0cDBmWFhhOGJyLUdia0gybmhENVN4Q3FBQlBuUVI5MWluRzVLVkhuYlFhSUFVZ1RMeEs2X0FhR2JhWEsxU094Z2NwRm5r?oc=5",
+          "pub_date": "Tue, 15 Dec 2026 06:54:09 GMT",
+          "source": "포커스온경제"
+        },
+        {
+          "title": "[오후 시황] 외국인 2조 매도에 코스피 3%대 급락… 하나금융지주 9%↓ - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzTG5TM25fVmpSMEpzWnpzS3ZlNU1SMy1KX2pGelZkZENHRXAxbTVBdXBMcnJzYzRJa0x6S0tJVS00cGdydXRUc3ZrYU9tM2NydE1oMWZveGpEUQ?oc=5",
+          "pub_date": "Tue, 15 Dec 2026 05:17:04 GMT",
           "source": "한국경제"
         },
         {
-          "title": "코스피 중·소형주, 하락장서 버티고 반등장도 대형주 앞질러…반도체 쏠림 완화 - 이투데이",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sSVg5ZnA4S2ktQmQ0cVpXMDlQZDZhdzZXVXFiTFRFSzVBbDR6RWNpNnZ1UkZ6Q2IzRzdSTS1ZZUFscmJTRUZJaHFEUTdKcklXS0xfSg?oc=5",
-          "pub_date": "Mon, 14 Dec 2026 08:00:00 GMT",
-          "source": "이투데이"
+          "title": "코스피, 4%대 하락에 5000선 아래로...삼성전자 3%, SK하이닉스 5.5% 급락 - Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSWtsMWxxUDI0TzJVRzJlNU1pS2FBdjl1ang1OFhHYlYxSWJGYm9KQzRXaGFpWERjamNnQk1LYTlqbm1KWjU2ZU0zaWVHeGxNN3BETXQ2YjdaLXgtX2ljMjhlOVc1bGE1MnduVGVoNW54MnlWM2FHZHVrdzdDTGY5Z2tfcXZqNWk2QjVFUWRlZ1ZJNzF4cTZVME9Jb2HSAZwBQVVfeXFMTklrbDFscVAyNE8yVUcyZTVNaUthQXY5dWp4NThYR2JWMUliRmJvSkM0V2hhaVhEY2pjZ0JNS2E5am5tSlo1NmVNM2llR3hsTTdwRE10NmI3Wi14LV9pYzI4ZTlXNWxhNTJ3blRlaDVueDJ5VjNhR2R1a3c3Q0xmOWdrX3F2ajVpNkI1RVFkZWdWSTcxeHE2VTBPSW9h?oc=5",
+          "pub_date": "Tue, 15 Dec 2026 04:26:00 GMT",
+          "source": "Chosunbiz"
         },
         {
-          "title": "“6월이 코스피 고점” 적중하더니 “지금이 바닥일수도”…이유는 ‘이 숫자’ [내가샀다] - 서울신문",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qTVNHVTJBMDhScUN1dVc5QnBFOE9Xdm5ZTjRIX05BbVhoSGkyd1JiSDd0T2R4QTh0ZDlUbXZVUXpMQU4tS2I3WmpBeVQ4MEZpTDF4ekVLWktnZ1NSS19zSzVGc3dwS3BDSkpZTzZPZlAwcnRyQlRLR0pGaGpYdw?oc=5",
-          "pub_date": "Mon, 14 Dec 2026 08:18:44 GMT",
-          "source": "서울신문"
-        },
-        {
-          "title": "‘코스피 6월이 고점’ 맞힌 그 연구원 이번엔 “금리차 제로 근접, 증시 호재 가능성” - 문화일보",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qa1oxZ0RJOERqcFVJTnJobzNxRXoyU3c0TmszWVdDajVZSUtvR05vMm9mY3A1UGU2RTRNdHhnVEtYc3c4UHJpajJDS1o5a3Q3?oc=5",
-          "pub_date": "Mon, 14 Dec 2026 07:08:31 GMT",
-          "source": "문화일보"
-        },
-        {
-          "title": "[마감시황] 코스피,저가 매수세에 1.32% 반등...코스닥 3.71% 상승 - 한양경제",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuOEVxREtxWG1HeHlYZHppVnlRR3lYTXJUdWVfR0s3SmVhZHNINzI5a2R2NjFFcmJ0bVRqOEZoU2tnNU8xUlNPckdDeGRzLVhoeTNMWUU3X0hXMUVvc2M3YTdyTjFxTkI5WnI2SlpmRUZEZw?oc=5",
-          "pub_date": "Mon, 14 Dec 2026 09:08:59 GMT",
-          "source": "한양경제"
-        }
-      ],
-      "fear_articles": [
-        {
-          "title": "코스피, 지난주 급락 딛고 반등…5,100선 마감 - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94dGpvQnJMLV96YlNGcEJ1WGUwYmNqUlI1VDFMeWJPLWRCa1F4T3hlclpkNjhSd25WNFdYZ2Zlc2xKLWR6eTRlS0t0MzdMQ19mU3ptbm9ZcGRUQ2tpcWEyblVsQ0JjYlk?oc=5",
-          "pub_date": "Mon, 14 Dec 2026 07:59:00 GMT",
+          "title": "코스피, 외국인 ’팔자’에 급락…5,000선 하회 - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxQl9KZ2JPbVpyTFlzMWxDV0xoYndJX0Z3Nmg0RHlhanBDSTU2RFNZNlVob2VWU0lZQzNiblRGbG02RkRuZDN2bWVaUzlVVTVUbms4el9aRlVVdVllRlRmU1FHcUNvVms?oc=5",
+          "pub_date": "Tue, 15 Dec 2026 02:57:00 GMT",
           "source": "연합뉴스TV"
-        },
-        {
-          "title": "[e마켓클로징] 유가 급락에 반등한 코스피···코스닥도 3.7%↑ | - 시사저널e",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HRHVGSEcwNVhWbDJSczM5RWd1ZmdsZlhPYkdJRnQ1UFFieTVxN3oyQkZfTVZCZnl5eFB5c0M0elJyNzNGUVphN3JIRTZfMXpFeldLejNqQmh4bUJfMTZHMDY3a0g2Smxva0M3bG1QRzdWenpEVkE?oc=5",
-          "pub_date": "Mon, 14 Dec 2026 07:53:20 GMT",
-          "source": "시사저널e"
-        },
-        {
-          "title": "국제유가 급락, 미국 반도체주 급등에 5100선 회복한 코스피...이번 주 오라클, 마이크론 실적 발표가 분수령 - JTBC",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BeGNSWXhVWl9KbFdRMmVwdldORUdUVk05V0l6Q0loUG1lUkJ4QkVvN05lOVhUcHk3aVlVaWx0VGpfZVhWTGNDdnhZSnBtanZIY1Ywbg?oc=5",
-          "pub_date": "Mon, 14 Dec 2026 07:25:00 GMT",
-          "source": "JTBC"
-        },
-        {
-          "title": "코스피, 급락 딛고 1%대 반등…5,100선 회복 - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwSWxPcGdlaXRWOU5iaXU1R2lYR0pKelU2TFlVaTAyYjVZdE9nNmEtenJoRllBVnd3U0lyX3JRbXFFa2htNnkwWHFKMFJ0YzRzQ1M0NzFDVnpRaGFvSkVGSUN4ZENHZkk?oc=5",
-          "pub_date": "Mon, 14 Dec 2026 03:35:00 GMT",
-          "source": "연합뉴스TV"
-        },
-        {
-          "title": "코스피, 저가매수에 급락 딛고 1.3% 반등…코스닥 3.7%↑(종합) - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NY2FRZ0tDTnRuYWFuYms2VkhrS0pGT01BcTRMOEFCLXFXSGVBZWtsVlZKajRLcjgtRU9HTnpISldVUXFtOENzUXZOcHFVeDNRZHc?oc=5",
-          "pub_date": "Mon, 14 Dec 2026 07:09:41 GMT",
-          "source": "매일경제 마켓"
         }
       ]
     }
   },
   "volatility": {
-    "vix": 22.76,
-    "vvix": 106.25,
-    "skew": 140.92,
-    "move": 87.59
+    "vix": 24.61,
+    "vvix": 105.09,
+    "skew": 143.61,
+    "move": 92.36
   },
   "korea_flow": {
     "foreign_inst_buy_krw": 0,
@@ -98,55 +67,55 @@
   },
   "indices": {
     "nasdaq": {
-      "current": 23587.96,
+      "current": 23308.75,
       "high_52w": 27722.75,
-      "drop_pct": -14.91,
-      "intraday_low_drop_pct": -16.03,
-      "sma_200": 25243.96
+      "drop_pct": -15.92,
+      "intraday_low_drop_pct": -15.93,
+      "sma_200": 25247.16
     },
     "kospi": {
-      "current": 5131.24,
+      "current": 5010.04,
       "high_52w": 9385.59,
-      "drop_pct": -45.33,
-      "intraday_low_drop_pct": -45.49,
-      "sma_200": 6509.82
+      "drop_pct": -46.62,
+      "intraday_low_drop_pct": -47.79,
+      "sma_200": 6505.63
     },
     "kosdaq": {
-      "current": 734.17,
+      "current": 740.52,
       "high_52w": 1229.42,
-      "drop_pct": -40.28,
-      "intraday_low_drop_pct": -41.37,
-      "sma_200": 917.97
+      "drop_pct": -39.77,
+      "intraday_low_drop_pct": -41.76,
+      "sma_200": 915.91
     },
     "sp500": {
-      "current": 7066.17,
+      "current": 6984.58,
       "high_52w": 7844.52,
-      "drop_pct": -9.92,
-      "intraday_low_drop_pct": -10.39,
-      "sma_200": 7374.05
+      "drop_pct": -10.96,
+      "intraday_low_drop_pct": -10.97,
+      "sma_200": 7374.58
     },
     "russell2k": {
-      "current": 2646.16,
+      "current": 2620.58,
       "high_52w": 3069.71,
-      "drop_pct": -13.8,
-      "intraday_low_drop_pct": -14.12,
-      "sma_200": 2817.89
+      "drop_pct": -14.63,
+      "intraday_low_drop_pct": -14.64,
+      "sma_200": 2817.83
     },
     "soxx": {
-      "current": 133.75,
+      "current": 129.36,
       "high_52w": 655.95,
-      "drop_pct": -79.61,
-      "intraday_low_drop_pct": -80.37,
-      "sma_200": 162.06
+      "drop_pct": -80.28,
+      "intraday_low_drop_pct": -80.3,
+      "sma_200": 162.12
     }
   },
   "sector_rs": {
-    "XLK": 0.912,
-    "SMH": 0.849,
-    "BOTZ": 0.917,
-    "IGV": 0.98,
-    "XLF": 1.028,
-    "XLE": 0.987
+    "XLK": 0.904,
+    "SMH": 0.829,
+    "BOTZ": 0.92,
+    "IGV": 0.985,
+    "XLF": 1.026,
+    "XLE": 0.963
   },
   "signals": {
     "cnn_under_10": true,
@@ -184,19 +153,19 @@
     }
   },
   "leverage_profit": {
-    "tqqq_profit_pct": 4.43,
+    "tqqq_profit_pct": 0.2,
     "tqqq_avg_used": 43.97,
     "tqqq_avg_theoretical": 43.97,
     "tqqq_avg_manual": 59.31,
     "tqqq_avg_source": "theoretical_locked",
     "tqqq_avg_locked_date": "2026-04-24",
-    "soxl_profit_pct": -36.95,
+    "soxl_profit_pct": -42.6,
     "soxl_avg_used": 53.5,
     "soxl_avg_theoretical": 53.5,
     "soxl_avg_manual": 131.98,
     "soxl_avg_source": "theoretical_locked",
     "soxl_avg_locked_date": "2026-04-24",
-    "koru_profit_pct": -98.19,
+    "koru_profit_pct": -98.3,
     "koru_avg_used": 367.77,
     "koru_avg_theoretical": 367.77,
     "koru_avg_manual": 946497.0,
