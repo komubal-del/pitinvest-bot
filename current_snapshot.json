@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T11:34:41.930275+09:00",
+  "timestamp": "2026-12-17T17:54:06.510879+09:00",
   "sentiment": {
     "cnn_fng": 22.5714285714286,
     "cnn_components": {
@@ -14,28 +14,14 @@
     "put_call_ratio": null,
     "aaii_bull_bear_spread": null,
     "news_sentiment": {
-      "greed_count": 1,
-      "fear_count": 1,
-      "greed_articles": [
-        {
-          "title": "“AI 거품보다 무서운 건 신용시장 균열…내년 증시 키워드는 상반기 유가·하반기 금리” - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QYXlKcFl6RUg2SGk5NU1ydUlUYTJTbnpBQnhUUThIV0dRamliZ1lmUUt0QWRDUjBEX3JJSFBCY1RUVlJ0LWdVSDRKaTVuRlJqMDNHUFBJaWJaZw?oc=5",
-          "pub_date": "Thu, 17 Dec 2026 02:00:04 GMT",
-          "source": "한국경제"
-        }
-      ],
-      "fear_articles": [
-        {
-          "title": "메리츠證 \"코스피 급락은 글로벌 반도체주 재평가 여파\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1cUFrTVFXOHFzWnQ3NTNPTEpiWHFVUVpGV3dNSW94YnJIbXVvZmwtUWxhbmdFREcwbWdpWjFoLUp0dk9zUFZLbGt5Q1ZEamVtQU13YnFUWWU1MVdMVG5kWmlrMkwyQ040Q2YwSm95bWQ?oc=5",
-          "pub_date": "Thu, 17 Dec 2026 00:49:17 GMT",
-          "source": "연합인포맥스"
-        }
-      ]
+      "greed_count": 0,
+      "fear_count": 0,
+      "greed_articles": [],
+      "fear_articles": []
     }
   },
   "volatility": {
-    "vix": 23.77,
+    "vix": 22.49,
     "vvix": 99.89,
     "skew": 139.52,
     "move": 86.56
@@ -57,16 +43,16 @@
       "sma_200": 25253.61
     },
     "kospi": {
-      "current": 5139.7,
+      "current": 5153.66,
       "high_52w": 9385.59,
-      "drop_pct": -45.24,
+      "drop_pct": -45.09,
       "intraday_low_drop_pct": -45.63,
-      "sma_200": 6496.26
+      "sma_200": 6496.33
     },
     "kosdaq": {
-      "current": 741.8,
+      "current": 743.46,
       "high_52w": 1229.42,
-      "drop_pct": -39.66,
+      "drop_pct": -39.53,
       "intraday_low_drop_pct": -40.2,
       "sma_200": 911.64
     },
