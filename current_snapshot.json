@@ -1,15 +1,15 @@
 {
-  "timestamp": "2026-12-18T05:00:09.373400+09:00",
+  "timestamp": "2026-12-18T08:30:49.054896+09:00",
   "sentiment": {
-    "cnn_fng": 31.8285714285714,
+    "cnn_fng": 32.0285714285714,
     "cnn_components": {
-      "momentum": 9.4,
+      "momentum": 10.0,
       "strength": 36.4,
-      "breadth": 38.4,
-      "put_call": 19.8,
-      "junk_bond": 14.4,
+      "breadth": 38.6,
+      "put_call": 16.8,
+      "junk_bond": 15.8,
       "volatility": 50.0,
-      "safe_haven": 54.0
+      "safe_haven": 56.4
     },
     "put_call_ratio": null,
     "aaii_bull_bear_spread": null,
@@ -25,19 +25,19 @@
           "source": "조선일보"
         },
         {
-          "title": "코스피 23% 폭락할 때 수익률 243% 대박…대학생 투자왕 비결은[부꾸미] - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBadFZBYkpIQ3hha094OUliLW00VEFKd1JBclRzQk04Smp1WUU0eFlTNW1rNUNyMmtUTC12NmFVQV9uUFhPaHpBZ0dsVmgxSi0wY1BmcTJLc1R1dFdPeldKekFBRENQYlFL0gFuQVVfeXFMUHRHODgwU3kwQXpUOEY0Z1o5Y1oxOVJ1Y2lscWZjTWpBSWRGSVZ4TkZDdGpkUE84dEltYTNUVVh5dGZEVno4RXdRS0NZWjlpZ2plamlGb285ZHpVVV8wTWNsRGo1ZUdrSDlIaXJldmc?oc=5",
-          "pub_date": "Thu, 17 Dec 2026 18:30:00 GMT",
-          "source": "머니투데이"
+          "title": "美 증시 일제↑, 엔비디아 12% 폭등에 나스닥 4.1% 급등 … 마이크론은 실적 발표 후 시간 외 급락 - 뉴데일리 경제",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBITG1ua2NjQUI3bm5NMFhUeFZ4MkJVU2ROaDVXa0tQVDNvUG5ZUVVHUklfVEN6Z3ZRN1dEZEMybTJjWXJKSWJDeVNyM1pSSUdmMklFV1hfOVhDYldVOU8wU0VwN3RhNllfZzQzQUxJRmRNbTJacUFxN25FTdIBgAFBVV95cUxORk1kTVBxUTJQQ3pyVzRyVUJmNjZHalh4cGl6VjFGZjlwZXp4d2x0SkhCZ0VPaGtRMDlOMy02dWVjZVM1Z1U1Sy1MVjVRTmJCNXIzMXJnZERFV3hvX2RLT2E2VnVUNWRDRk9sY0xpY1loZjFGOGU3V0JmRk53dFBrRQ?oc=5",
+          "pub_date": "Thu, 17 Dec 2026 21:39:57 GMT",
+          "source": "뉴데일리 경제"
         }
       ]
     }
   },
   "volatility": {
-    "vix": 20.31,
-    "vvix": 91.7,
-    "skew": 139.52,
-    "move": 86.61
+    "vix": 20.38,
+    "vvix": 92.99,
+    "skew": 141.01,
+    "move": 87.84
   },
   "korea_flow": {
     "foreign_inst_buy_krw": 0,
@@ -49,11 +49,11 @@
   },
   "indices": {
     "nasdaq": {
-      "current": 24412.66,
+      "current": 24420.18,
       "high_52w": 27722.75,
-      "drop_pct": -11.94,
+      "drop_pct": -11.91,
       "intraday_low_drop_pct": -13.93,
-      "sma_200": 25261.64
+      "sma_200": 25261.67
     },
     "kospi": {
       "current": 5039.69,
@@ -70,34 +70,34 @@
       "sma_200": 913.75
     },
     "sp500": {
-      "current": 7189.97,
+      "current": 7196.6,
       "high_52w": 7844.52,
-      "drop_pct": -8.34,
+      "drop_pct": -8.26,
       "intraday_low_drop_pct": -10.06,
-      "sma_200": 7377.03
+      "sma_200": 7377.06
     },
     "russell2k": {
-      "current": 2666.21,
+      "current": 2667.86,
       "high_52w": 3069.71,
-      "drop_pct": -13.14,
+      "drop_pct": -13.09,
       "intraday_low_drop_pct": -14.65,
-      "sma_200": 2817.62
+      "sma_200": 2817.63
     },
     "soxx": {
-      "current": 147.41,
+      "current": 148.78,
       "high_52w": 655.95,
-      "drop_pct": -77.53,
+      "drop_pct": -77.32,
       "intraday_low_drop_pct": -78.41,
-      "sma_200": 162.22
+      "sma_200": 162.23
     }
   },
   "sector_rs": {
-    "XLK": 0.931,
-    "SMH": 0.878,
-    "BOTZ": 0.933,
-    "IGV": 1.013,
+    "XLK": 0.926,
+    "SMH": 0.866,
+    "BOTZ": 0.934,
+    "IGV": 1.027,
     "XLF": 1.032,
-    "XLE": 0.971
+    "XLE": 0.972
   },
   "signals": {
     "cnn_under_10": true,
@@ -135,19 +135,19 @@
     }
   },
   "leverage_profit": {
-    "tqqq_profit_pct": 16.43,
+    "tqqq_profit_pct": 17.15,
     "tqqq_avg_used": 43.97,
     "tqqq_avg_theoretical": 43.97,
     "tqqq_avg_manual": 59.31,
     "tqqq_avg_source": "theoretical_locked",
     "tqqq_avg_locked_date": "2026-04-24",
-    "soxl_profit_pct": -16.98,
+    "soxl_profit_pct": -15.7,
     "soxl_avg_used": 53.5,
     "soxl_avg_theoretical": 53.5,
     "soxl_avg_manual": 131.98,
     "soxl_avg_source": "theoretical_locked",
     "soxl_avg_locked_date": "2026-04-24",
-    "koru_profit_pct": -98.12,
+    "koru_profit_pct": -98.09,
     "koru_avg_used": 367.77,
     "koru_avg_theoretical": 367.77,
     "koru_avg_manual": 946497.0,
@@ -220,7 +220,7 @@
     "prompt_version": "v4-api-1.2.4"
   },
   "ytd_returns": {
-    "strategy_pct": 94.366,
+    "strategy_pct": 99.306,
     "daily_series": [
       {
         "date": "2026-01-02",
@@ -1216,7 +1216,7 @@
       },
       {
         "date": "2026-12-18",
-        "ret_pct": 94.366
+        "ret_pct": 99.306
       }
     ],
     "monthly_breakdown": [
@@ -1288,8 +1288,8 @@
       },
       {
         "month": "2026-12",
-        "return_pct": 5.16,
-        "end_ret_pct": 94.37,
+        "return_pct": 10.1,
+        "end_ret_pct": 99.31,
         "max_dd_pct": 804.44
       }
     ],
