@@ -1,37 +1,43 @@
 {
-  "timestamp": "2026-12-18T00:44:44.303244+09:00",
+  "timestamp": "2026-12-18T05:00:09.373400+09:00",
   "sentiment": {
-    "cnn_fng": 30.5714285714286,
+    "cnn_fng": 31.8285714285714,
     "cnn_components": {
-      "momentum": 6.8,
+      "momentum": 9.4,
       "strength": 36.4,
-      "breadth": 37.6,
-      "put_call": 26.6,
-      "junk_bond": 13.0,
+      "breadth": 38.4,
+      "put_call": 19.8,
+      "junk_bond": 14.4,
       "volatility": 50.0,
-      "safe_haven": 43.4
+      "safe_haven": 54.0
     },
     "put_call_ratio": null,
     "aaii_bull_bear_spread": null,
     "news_sentiment": {
       "greed_count": 0,
-      "fear_count": 1,
+      "fear_count": 2,
       "greed_articles": [],
       "fear_articles": [
         {
-          "title": "개미는 오락가락, 외국인은 매도세… 연말 증시 ‘수급 공백’ 우려 - Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbjF4UmJWUVEyc0RtR3k1VHhNVllXSTZ6WW9yWkdFS0VWT3duZkluMThlNml3YjZKd2plZ3NDd0FxZTBJYVN0eHBCOVczQkZfMWljanRjeFpqNzdHbkhfdXA0OHdUNmVvOUlEX0FrTEZZbzJKaGJQMVI1XzdRLUdNQkZUZ3VuYjl20gGcAUFVX3lxTE1URWdlak9oUHYxMVY4Z0p5UC1yTFEyOW1HdXk1Qmc1WEFJLTdZRUo4X05DMV9IbUFCSURtWlFJRmVCcWJsbngyWHFDNndTcWpvWk16cm1iQUFzZ0NNMklrYnloM3dod3AwdGNveEFTd2J0VGpaUklveGJOck5GSldFTmFYaUJUdGZobTBFd29OSUFzNTRPb01JZGZHSQ?oc=5",
+          "title": "개미는 오락가락, 외국인은 매도세… 연말 증시 ‘수급 공백’ 우려 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMk9TX2ZQNHYxWVczUmQyT0lldXRXa2JwanVLVmRlSEhTZzFkT0htb3BMNlJTbTBtS1Q4bjlFdi1NNm1WNE5sckRFMjk4dlRtYXV6NWtOeXM5YVBXTzhVTWxsU2FxbjdRYUNDbWI1WFE2VndiYjYxY241WllPWnF2Rg?oc=5",
           "pub_date": "Thu, 17 Dec 2026 15:35:00 GMT",
-          "source": "Chosunbiz"
+          "source": "조선일보"
+        },
+        {
+          "title": "코스피 23% 폭락할 때 수익률 243% 대박…대학생 투자왕 비결은[부꾸미] - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBadFZBYkpIQ3hha094OUliLW00VEFKd1JBclRzQk04Smp1WUU0eFlTNW1rNUNyMmtUTC12NmFVQV9uUFhPaHpBZ0dsVmgxSi0wY1BmcTJLc1R1dFdPeldKekFBRENQYlFL0gFuQVVfeXFMUHRHODgwU3kwQXpUOEY0Z1o5Y1oxOVJ1Y2lscWZjTWpBSWRGSVZ4TkZDdGpkUE84dEltYTNUVVh5dGZEVno4RXdRS0NZWjlpZ2plamlGb285ZHpVVV8wTWNsRGo1ZUdrSDlIaXJldmc?oc=5",
+          "pub_date": "Thu, 17 Dec 2026 18:30:00 GMT",
+          "source": "머니투데이"
         }
       ]
     }
   },
   "volatility": {
-    "vix": 21.25,
-    "vvix": 92.83,
+    "vix": 20.31,
+    "vvix": 91.7,
     "skew": 139.52,
-    "move": 86.58
+    "move": 86.61
   },
   "korea_flow": {
     "foreign_inst_buy_krw": 0,
@@ -43,11 +49,11 @@
   },
   "indices": {
     "nasdaq": {
-      "current": 24136.42,
+      "current": 24412.66,
       "high_52w": 27722.75,
-      "drop_pct": -12.94,
+      "drop_pct": -11.94,
       "intraday_low_drop_pct": -13.93,
-      "sma_200": 25260.26
+      "sma_200": 25261.64
     },
     "kospi": {
       "current": 5039.69,
@@ -64,34 +70,34 @@
       "sma_200": 913.75
     },
     "sp500": {
-      "current": 7129.42,
+      "current": 7189.97,
       "high_52w": 7844.52,
-      "drop_pct": -9.12,
+      "drop_pct": -8.34,
       "intraday_low_drop_pct": -10.06,
-      "sma_200": 7376.73
+      "sma_200": 7377.03
     },
     "russell2k": {
-      "current": 2649.92,
+      "current": 2666.21,
       "high_52w": 3069.71,
-      "drop_pct": -13.68,
+      "drop_pct": -13.14,
       "intraday_low_drop_pct": -14.65,
-      "sma_200": 2817.54
+      "sma_200": 2817.62
     },
     "soxx": {
-      "current": 144.85,
+      "current": 147.41,
       "high_52w": 655.95,
-      "drop_pct": -77.92,
+      "drop_pct": -77.53,
       "intraday_low_drop_pct": -78.41,
-      "sma_200": 162.21
+      "sma_200": 162.22
     }
   },
   "sector_rs": {
-    "XLK": 0.925,
-    "SMH": 0.871,
-    "BOTZ": 0.931,
-    "IGV": 1.009,
-    "XLF": 1.034,
-    "XLE": 0.976
+    "XLK": 0.931,
+    "SMH": 0.878,
+    "BOTZ": 0.933,
+    "IGV": 1.013,
+    "XLF": 1.032,
+    "XLE": 0.971
   },
   "signals": {
     "cnn_under_10": true,
@@ -129,19 +135,19 @@
     }
   },
   "leverage_profit": {
-    "tqqq_profit_pct": 12.95,
+    "tqqq_profit_pct": 16.43,
     "tqqq_avg_used": 43.97,
     "tqqq_avg_theoretical": 43.97,
     "tqqq_avg_manual": 59.31,
     "tqqq_avg_source": "theoretical_locked",
     "tqqq_avg_locked_date": "2026-04-24",
-    "soxl_profit_pct": -20.73,
+    "soxl_profit_pct": -16.98,
     "soxl_avg_used": 53.5,
     "soxl_avg_theoretical": 53.5,
     "soxl_avg_manual": 131.98,
     "soxl_avg_source": "theoretical_locked",
     "soxl_avg_locked_date": "2026-04-24",
-    "koru_profit_pct": -98.21,
+    "koru_profit_pct": -98.12,
     "koru_avg_used": 367.77,
     "koru_avg_theoretical": 367.77,
     "koru_avg_manual": 946497.0,
@@ -214,7 +220,7 @@
     "prompt_version": "v4-api-1.2.4"
   },
   "ytd_returns": {
-    "strategy_pct": 83.163,
+    "strategy_pct": 94.366,
     "daily_series": [
       {
         "date": "2026-01-02",
@@ -1207,6 +1213,10 @@
       {
         "date": "2026-12-17",
         "ret_pct": 83.163
+      },
+      {
+        "date": "2026-12-18",
+        "ret_pct": 94.366
       }
     ],
     "monthly_breakdown": [
@@ -1278,8 +1288,8 @@
       },
       {
         "month": "2026-12",
-        "return_pct": -6.04,
-        "end_ret_pct": 83.16,
+        "return_pct": 5.16,
+        "end_ret_pct": 94.37,
         "max_dd_pct": 804.44
       }
     ],
