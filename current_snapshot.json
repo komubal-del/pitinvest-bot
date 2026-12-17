@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T07:15:18.773999+09:00",
+  "timestamp": "2026-12-17T11:34:41.930275+09:00",
   "sentiment": {
     "cnn_fng": 22.5714285714286,
     "cnn_components": {
@@ -14,35 +14,30 @@
     "put_call_ratio": null,
     "aaii_bull_bear_spread": null,
     "news_sentiment": {
-      "greed_count": 3,
-      "fear_count": 0,
+      "greed_count": 1,
+      "fear_count": 1,
       "greed_articles": [
         {
-          "title": "뉴욕 증시, 기술주 저가 매수 속 혼조 출발뉴욕 증시, 기술주 저가 매수 속 혼조 출발...마이크론 6% 넘게 급등 - YTN",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yM2JXTmdNMGM4Mkh4MzlPMl9HcVNKLVJqMFZXNl9mS0U4Sm5aRFZHNUozejVCQldJb2dYNU55ZHlTYUI4NmJNb2tKSTFfNnd1LW1uYUpObjAxMWhTbE1KUzVsb3ZScV94NldPaC15RkFuTVVVRGc?oc=5",
-          "pub_date": "Wed, 16 Dec 2026 16:18:00 GMT",
-          "source": "YTN"
-        },
-        {
-          "title": "[N2 모닝 경제 브리핑-12월 17일] 美 증시, 저가 매수세에 일제히 반등…반도체株 강세 - 뉴스투데이",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9saDljR1prX1hUWlhwcTE4RXdSWDIzU0ZDWU5ha29hMGt3OXRpdlRNWVQ4akJla1B5Z09ucnRQcndJY3I1Q0xRZlpqYTV1OW54emtyaktlbUVlUGxSWUE?oc=5",
-          "pub_date": "Wed, 16 Dec 2026 21:43:00 GMT",
-          "source": "뉴스투데이"
-        },
-        {
-          "title": "증시 대기자금 40조 빠졌다…‘빚투’도 13조 감소 [증시 유동성 경고등③] - 이투데이",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5VkVNdTlGTUZaWl9LOXRlYjFpVnpIV0tybmh5NjJ0ZWNDa2xRWm40NzFwcVdEdS1qM0lmSC1HUDE5T2VjSW0xSnpOZWRWVFZYWFAxNA?oc=5",
-          "pub_date": "Wed, 16 Dec 2026 20:00:00 GMT",
-          "source": "이투데이"
+          "title": "“AI 거품보다 무서운 건 신용시장 균열…내년 증시 키워드는 상반기 유가·하반기 금리” - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QYXlKcFl6RUg2SGk5NU1ydUlUYTJTbnpBQnhUUThIV0dRamliZ1lmUUt0QWRDUjBEX3JJSFBCY1RUVlJ0LWdVSDRKaTVuRlJqMDNHUFBJaWJaZw?oc=5",
+          "pub_date": "Thu, 17 Dec 2026 02:00:04 GMT",
+          "source": "한국경제"
         }
       ],
-      "fear_articles": []
+      "fear_articles": [
+        {
+          "title": "메리츠證 \"코스피 급락은 글로벌 반도체주 재평가 여파\" - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1cUFrTVFXOHFzWnQ3NTNPTEpiWHFVUVpGV3dNSW94YnJIbXVvZmwtUWxhbmdFREcwbWdpWjFoLUp0dk9zUFZLbGt5Q1ZEamVtQU13YnFUWWU1MVdMVG5kWmlrMkwyQ040Q2YwSm95bWQ?oc=5",
+          "pub_date": "Thu, 17 Dec 2026 00:49:17 GMT",
+          "source": "연합인포맥스"
+        }
+      ]
     }
   },
   "volatility": {
     "vix": 23.77,
     "vvix": 99.89,
-    "skew": 135.63,
+    "skew": 139.52,
     "move": 86.56
   },
   "korea_flow": {
@@ -62,18 +57,18 @@
       "sma_200": 25253.61
     },
     "kospi": {
-      "current": 5010.04,
+      "current": 5139.7,
       "high_52w": 9385.59,
-      "drop_pct": -46.62,
-      "intraday_low_drop_pct": -47.79,
-      "sma_200": 6505.63
+      "drop_pct": -45.24,
+      "intraday_low_drop_pct": -45.63,
+      "sma_200": 6496.26
     },
     "kosdaq": {
-      "current": 740.52,
+      "current": 741.8,
       "high_52w": 1229.42,
-      "drop_pct": -39.77,
-      "intraday_low_drop_pct": -41.76,
-      "sma_200": 915.91
+      "drop_pct": -39.66,
+      "intraday_low_drop_pct": -40.2,
+      "sma_200": 911.64
     },
     "sp500": {
       "current": 6974.08,
@@ -226,7 +221,7 @@
     "prompt_version": "v4-api-1.2.4"
   },
   "ytd_returns": {
-    "strategy_pct": 72.21,
+    "strategy_pct": 83.163,
     "daily_series": [
       {
         "date": "2026-01-02",
@@ -1215,6 +1210,10 @@
       {
         "date": "2026-12-16",
         "ret_pct": 72.21
+      },
+      {
+        "date": "2026-12-17",
+        "ret_pct": 83.163
       }
     ],
     "monthly_breakdown": [
@@ -1286,8 +1285,8 @@
       },
       {
         "month": "2026-12",
-        "return_pct": -16.99,
-        "end_ret_pct": 72.21,
+        "return_pct": -6.04,
+        "end_ret_pct": 83.16,
         "max_dd_pct": 804.44
       }
     ],
