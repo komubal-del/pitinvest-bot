@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T01:14:56.097384+09:00",
+  "timestamp": "2026-12-21T05:12:10.147011+09:00",
   "sentiment": {
     "cnn_fng": 40.4285714285714,
     "cnn_components": {
@@ -14,9 +14,16 @@
     "put_call_ratio": null,
     "aaii_bull_bear_spread": null,
     "news_sentiment": {
-      "greed_count": 0,
+      "greed_count": 1,
       "fear_count": 0,
-      "greed_articles": [],
+      "greed_articles": [
+        {
+          "title": "'간밤 미국 증시 어땠어?'라는 질문에 대한 답변. 주요 지수의 마감 결과를 요약하고, 그날 미국 증시를 움직인 이슈를 버블 차트로 보여 준다. 사잔=씽크풀 - 전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiwApBVV95cUxOZDBTdEIzbkh5NEpvUFpBcVlvUTNIaW5VTFlDVjU4a21OVmtXNHNVYmE4U1NxS3llaXlKUFdsUEFmU2o3aFVrSlhKWGhINGRsVEc3elRoM2pHZE9EeFYtQ2psNlljNVBRZklGMHlqSVdNZUVMWTZKT2JuWjkzRUZNVjNrZzRJQnowNDNlNkVOLUpDLWlGMVJLNlZOVnhETGszQ2czaXVGazJIdDBtNU1KMmpGX2VGT1UwWDNhNEJUalBuU1I1OFVCOUp3WGwtT25VdmpYVk1PWHlkREJnbU9WVThqZEhQNEMyQ05oMkRiamlTRGZxUnpwTGIwVWtaZGFvNHlub1I2ZWd5eUdpSEtvbGRxLUpBTVdKX0tMTm9qNVE1Y2xEd294OFhXZHNEVnlYNW81UDQ5ZTVyWlhjSTAtSXNJSzRoazhDaE5xTU9uVENJb2NSbFBUMkI0aVdBMnhpeG9LR0tSSHd6SF82a3ZIZnQySmsyUjZtRkh2TUZ2ME11cmNsS3ZBemEtOGR5UXhXX3Y3ajRZVnE0SzE5X01sQkVMd2VZempxUEJnTjZVbWRQQVpmOExSRGpKUWNpTElSTWo2WG5LcEplc250aFNWN0lqalJXejB1R1c4UHFDblBUVGQ2M3cxZ3BmUnVlUUpvUmktQlN2ZTM2VHBpVEZEQlFjcWdEazkydjlWWFVyeEtvT0RPZnV2eV9IRkIxLW1yM2NxblRNenRoU2hfWGNQQmdnYnc4cVJjdVk4TW1odWdKQ1NfaW9OZHh5YWhNMUprbTE5Vm9rb1R1Skl3X054alJKMy1xTWpoTGlaSllDOVZNekJYREw4bWktcDY4OThiMm8yRWhQX1MzdF9ETG16ZG9pYlhYeUVRTXBzczN4LTdMeW9sLTQtcFhXM1lweGFnOWFUd0lGTFdVeVd6S3Y2M25wb01xUzJkWUxHRmZ5NmhhblFkenhlakNnRnJPWS01dmZlZFZqQ0RsWnh3VzJmQWZoQnA4Q1FTeHplWTRON0dNUHR4SG1OWmlHSlczaU5PNDRrZ3BkeHpvQlV1andNMEdaOW1pc0xydC10cTUycFdnVHJjZFpVNl9VcklBM3JpdmR6YkJwVjJMaEVvUnFwa0t2TUYxRF9Pb09PU09JVllRLUJlWFlGZkNmZGQ1YkdiUDdsbmgtNFRzZUZ2cncwZHZzVVIyZUtMc0FsQzdjME1aSzlwV1dqV3lTS0lQWllMcmwwX21Md1Y2N1BQNUp2OXBEcy1JanF4blFlMk5jOG93Qk1kTS1XYUN1SzZDMkFNS01qR2s1WEFobEZiNHpxM1V5Q29TMzM1ZlZYbDlKbEJUOEF1TmRhVmpJYzRjSUtZZEhrWUx2OWJMTndjUFZpN2VhRDdfVG11ekZ1cVBxSjhLQ2pMd0RNMlNqVDJEQng4dXBTS3k2a0hQRDEzNnU0d3lmbkh0RUtYTHFTbXI5SldJWk5DZGZvVzFXUFZFUUt4WWRRWGpHajJvbHpPLTdvbWxIUFlNWHpCcEtaQkhhRVJJZzZ6QkE3TlAwN2lPZDVrMVQydGtzMmFaYmJmSU54NElMN2pBeGxvZjZRT1VySUkzNE9lVlJPSnltV2VTZXNmYkZ3R2lqYkFnU2NyMFNjNEV4SXYydGt1Q1FkNXlrbFRvcG9pcTdrbFFWX0kzVTNIM3ZQWmdHTTFpR2NNREZnWE1vZmtCenJaX0lLVFhZcUo4UHNOa2FpUW81SUVBcmNETjJBWnpQcmZ0NGM1NmFhN0VzVEhSX21tc2wyYUpEdTk?oc=5",
+          "pub_date": "Sun, 20 Dec 2026 18:04:37 GMT",
+          "source": "전자신문"
+        }
+      ],
       "fear_articles": []
     }
   },
@@ -207,7 +214,7 @@
     "prompt_version": "v4-api-1.2.4"
   },
   "ytd_returns": {
-    "strategy_pct": 100.92,
+    "strategy_pct": 99.897,
     "daily_series": [
       {
         "date": "2026-01-02",
@@ -1204,6 +1211,10 @@
       {
         "date": "2026-12-18",
         "ret_pct": 100.92
+      },
+      {
+        "date": "2026-12-21",
+        "ret_pct": 99.897
       }
     ],
     "monthly_breakdown": [
@@ -1275,8 +1286,8 @@
       },
       {
         "month": "2026-12",
-        "return_pct": 11.72,
-        "end_ret_pct": 100.92,
+        "return_pct": 10.69,
+        "end_ret_pct": 99.9,
         "max_dd_pct": 804.44
       }
     ],
