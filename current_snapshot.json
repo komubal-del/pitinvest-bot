@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-21T11:41:22.174220+09:00",
+  "timestamp": "2026-12-21T18:41:49.811042+09:00",
   "sentiment": {
-    "cnn_fng": 40.4285714285714,
+    "cnn_fng": 38.5714285714286,
     "cnn_components": {
       "momentum": 14.0,
       "strength": 41.8,
@@ -14,52 +14,21 @@
     "put_call_ratio": null,
     "aaii_bull_bear_spread": null,
     "news_sentiment": {
-      "greed_count": 2,
-      "fear_count": 4,
-      "greed_articles": [
-        {
-          "title": "BofA \"美 증시, 저가 매수 유입에도 내년 초까지 부진 전망…경고 신호 포착\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mVDZaS3JQd2lxc2gtTUZuS1lianhqQzZSemVjbzdzMF9KajRoUlNKY0NvZ2RUdm9GMXcxTF9Hamg3Y1E4UnlvSl9KYWp1UHdiTzJNMTZKUGJmRDBWa1dUT3lvY01xaXNhQ0xkNG1mSWI?oc=5",
-          "pub_date": "Mon, 21 Dec 2026 01:37:19 GMT",
-          "source": "연합인포맥스"
-        },
-        {
-          "title": "[1221개장체크] 美 증시, AI 관련주 및 대형 기술주 저가 매수세 유입 By 인포스탁데일리 - Investing.com 한국어",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55eFNuSy1tWmg2SjJZMHcxU2ZCcUo0eVlfMTgwZU5PZ01Ibkp0Q1dPbWlKU21ybmJLVkpacWYzQ21wemRZUUlBS3RTYjV2emI1dTQ5NGdmaWlTNEF4WlJ1YkdIamhLT1ZDX3NoSll2ZHI?oc=5",
-          "pub_date": "Sun, 20 Dec 2026 23:46:00 GMT",
-          "source": "Investing.com 한국어"
-        }
-      ],
+      "greed_count": 0,
+      "fear_count": 1,
+      "greed_articles": [],
       "fear_articles": [
         {
-          "title": "코스피, 마이크론 급락에 5100선 약반등 … 삼전닉스 0~1% - 뉴데일리 경제",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oUEZ1SjFkUDl3Y1RDNHRoY1lrVXJUWDFZOS1BVjJRNHZCNFkwRVZTOGN1SGhIcGh6d0xpTUdURWJrdWYtQTNYNjBCeklxamJTWEMxLU1zMm1zSGFMV0FQam9GdmFxMDJfN3YyRXdjQmZCdGUzQ3FQNkFhQdIBgAFBVV95cUxQMU9sMkZLUGZJYUQwNVlIeGg0QVNaLXY1Vm9FaTBGTUgzLVhEclNLcDhFXzgtN3BQbzNTU01TSDRRR3FHQzVKcWJhWVVHZTlCREUwcGthNHY2eGx0RHk1bGJHTVZaajJESDZfc0pxVFh2V1RpbTFFMkJ6aFJGemszZg?oc=5",
-          "pub_date": "Mon, 21 Dec 2026 00:46:12 GMT",
-          "source": "뉴데일리 경제"
-        },
-        {
-          "title": "월가 전략가의 경고…\"AI 투자 둔화에 내년 美증시 30% 폭락\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBySFI2akhSNTUxdWlJV2ZkQ0gxNnctbVAwbFBkZlVLSER6cGVzbnROTlpaQW9HZm92dlRZT0VHaDJ0cWFlVjJldC0yaVMzRUJMLTRzT3haQ184M3ZobHR2emtTSlZkVzl5eG9zN055eTLSAXRBVV95cUxPNXkyNlZJbWhhSkVjYzN1VjVBSTB4bUg3Q2FWNjZLNEdjemNHMnlyVWVtdUxHdml6UHFqUzloY2FuMnhpNk8wUzU5NW9obVNqUmY3UnRjb1JfMmg2eHZPQzNucEY0Y2dNNDIzZjVWNDNVTUJqdQ?oc=5",
-          "pub_date": "Sun, 20 Dec 2026 23:00:26 GMT",
-          "source": "연합인포맥스"
-        },
-        {
-          "title": "美월가의 中증시 낙관론 빗나가…MSCI 중국지수 23% 급락 - 더구루",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVX1NmMENqX1NWQllrbWNBMWg3V3hEemF6djdNMEVadnRleUs0RXBpMGFDdHpGcG1GUEpha1BCSnZIWmMyOUlEanltdENndzE1Y0V1QUVRS0NKVHpwV0E?oc=5",
-          "pub_date": "Mon, 21 Dec 2026 02:08:14 GMT",
-          "source": "더구루"
-        },
-        {
-          "title": "코스피, 외국인 매도세에 반등 제한…美 물가·연말 수급이 변수 - 산경투데이",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxc19DWGl4NE02VmxqN0lOMXhadmFRZ3JmeW0zUzhaUHFSUGJ2REJQMlRPWTJfLXpmNEp5WHVwalFyTUQzN3dNcE8wN1RYVnhaR1BXSllaeDdYNmt2Q1Z2azQ0YUE3Z1IzWVV6M2pXRjTSAXRBVV95cUxNWFZpcnBsZVNvRGNMR0JOWlRaUF8wMUg0cndCUUo2UENSRGI4NmFwZVFVV255eG81MVI3V3UyMFJ2ZGNlUFY4Y0lYWEJFNUMtdEEyblctZ0E2aTdUM3plcWFXdU13Wkp5OC1HbWJsdG90ZWVMTw?oc=5",
-          "pub_date": "Sun, 20 Dec 2026 21:30:28 GMT",
-          "source": "산경투데이"
+          "title": "외인 매도세 잦아들고 기관 '폭풍 매수'…코스피 3% 가까이 상승 - www.hidomin.com",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PSFRIOXlwRG5WVm1val8tUlNVN2NCX0lhbU90N2tJSzRSRzFjQTV2M0JrOGYzM1ZnODFzYkZ0TTJETFJBOUdmRGZGWXl3N2JBNEdId0VvMDRQMkxYdFV4U1QtNzBIOE5reGc?oc=5",
+          "pub_date": "Mon, 21 Dec 2026 07:37:43 GMT",
+          "source": "www.hidomin.com"
         }
       ]
     }
   },
   "volatility": {
-    "vix": 17.39,
+    "vix": 17.77,
     "vvix": 87.58,
     "skew": 147.39,
     "move": 87.04
@@ -81,18 +50,18 @@
       "sma_200": 25272.37
     },
     "kospi": {
-      "current": 5203.83,
+      "current": 5290.34,
       "high_52w": 9385.59,
-      "drop_pct": -44.56,
+      "drop_pct": -43.63,
       "intraday_low_drop_pct": -45.06,
-      "sma_200": 6485.35
+      "sma_200": 6485.78
     },
     "kosdaq": {
-      "current": 757.86,
+      "current": 759.19,
       "high_52w": 1229.42,
-      "drop_pct": -38.36,
+      "drop_pct": -38.25,
       "intraday_low_drop_pct": -38.59,
-      "sma_200": 907.26
+      "sma_200": 907.27
     },
     "sp500": {
       "current": 7301.33,
@@ -186,7 +155,7 @@
       "samsung_retail_buying": false,
       "samsung_at_60d_high": false,
       "samsung_ok": false,
-      "hynix_3d_up": false,
+      "hynix_3d_up": true,
       "hynix_retail_buying": false,
       "hynix_at_60d_high": false,
       "hynix_ok": false,
