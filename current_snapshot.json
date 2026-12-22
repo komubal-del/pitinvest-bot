@@ -1,74 +1,37 @@
 {
-  "timestamp": "2026-12-22T17:43:34.431912+09:00",
+  "timestamp": "2026-12-23T01:11:25.802835+09:00",
   "sentiment": {
-    "cnn_fng": 54.2571428571429,
+    "cnn_fng": 44.4571428571429,
     "cnn_components": {
-      "momentum": 15.6,
-      "strength": 42.8,
-      "breadth": 45.2,
-      "put_call": 43.6,
-      "junk_bond": 1.0,
+      "momentum": 14.2,
+      "strength": 44.6,
+      "breadth": 49.4,
+      "put_call": 59.8,
+      "junk_bond": 11.6,
       "volatility": 50.0,
-      "safe_haven": 82.8
+      "safe_haven": 81.6
     },
     "put_call_ratio": null,
     "aaii_bull_bear_spread": null,
     "news_sentiment": {
-      "greed_count": 2,
-      "fear_count": 17,
-      "greed_articles": [
-        {
-          "title": "AI 거품 우려에…인도 증시로 외국인 투자자 '머니무브' - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EUjhvcXB2dWl4WkpxY2NLN1R2ejJJakZFeHI2aUV6RVlDWldsZ1NraWdjNUJRSGVISGVpN1JPVENWcllucDUtUkpTc0o5WXotVDBxV3RyTVFFdw?oc=5",
-          "pub_date": "Tue, 22 Dec 2026 08:34:17 GMT",
-          "source": "한국경제"
-        },
-        {
-          "title": "[2026 증시 결산④] 휴머노이드 열풍에도 고점 밑도는 로봇주···수익화 성과가 관건 - 시사저널e",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xbnVTZWR5N2pHWFlZUml2U1ViZjh2RjNfY3Nja25hWHRqaHdCSEo1VTZHU3VhZzJCSnhaR1hxR1haR01wcno4LTRnWTBYdnVUVXMyY2JxR0Y3c0dGU0hUMTZmM1c5M0hybHZ1UGsyajZWQdIBdkFVX3lxTE12RjhyenNOd1dvaVJvVWlIbG5GbjRScTVQMlRCUEFSMVVXazNvVmJITkVHLVd6Q2I5U0hNZllPNFNzRmFmcDgzTloySmhDYWVMeXF0NmxGcDFFYjRhOHlJUnl0ZGNGOGRfcXk4cEktQTZKUVljVlE?oc=5",
-          "pub_date": "Tue, 22 Dec 2026 02:40:50 GMT",
-          "source": "시사저널e"
-        }
-      ],
+      "greed_count": 0,
+      "fear_count": 1,
+      "greed_articles": [],
       "fear_articles": [
         {
-          "title": "美 수출규제 우려에 반도체株 급락…코스피 5200선 내줬다 - 더팩트",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zalhXMWtPdklPOGdyWF9NUEYzTHJSYXRzRl9JTEZXUE1KQ1pSQU9MZ3RtS3d1OUNzc2U4cnpzb2F5dHJMTnBsRlh1MDEyTXptdUEySVlQZDZQQdIBVEFVX3lxTFAwd2xXaC1wYl9oWkw0TlJoOXhnaHUtNS14S0pmSDd1MkVma1FIQ2h0Mnh4MjRzNTd2R1RrenNIdTZfanFaWWo4SWZpc1lfMTBMVmV0Yg?oc=5",
-          "pub_date": "Tue, 22 Dec 2026 07:07:14 GMT",
-          "source": "더팩트"
-        },
-        {
-          "title": "[일본 증시] 닛케이 0.69% 하락...반도체 매도세에 4일 만에 반락 - 뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NSTdQU0YzNENIc1NNQXhremVjS3pta2tZekYxaWR1eE9BdTJRMk5KR0ZwX3ZTM1ZyVnB4NGFUV2VZaXJPU3pmZlU3aXNsSUpTRzBCbWhPTTdlV3NW?oc=5",
-          "pub_date": "Tue, 22 Dec 2026 07:08:00 GMT",
-          "source": "뉴스핌"
-        },
-        {
-          "title": "코스피 2.21% 급락…美 반도체 수출 통제 여파에 5200선 붕괴 - 전남일보|진일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44ZUNjaEtfTXpYUkR0TktoWV9zeW5zYUNjLTJGRnBIaFRwSmM4bWVrUFluSWRXcWtBUmZUS0JwY1IwbEVXTUdnUHp1SW5DNVoya2NwdS1JY3FJVENYbGFhN0djRm5TaWl6V1N4RTZjOA?oc=5",
-          "pub_date": "Tue, 22 Dec 2026 06:41:08 GMT",
-          "source": "전남일보|진일보"
-        },
-        {
-          "title": "코스피, 하루 만에 5200선 붕괴…美 반도체 규제에 외국인 1.1조 투매 - 더나은미래",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SU256bk9mWGE5S1ZoNUlBQVMwVmxfVHl5NFRPd0N2TUw5dVBjazJHQlpRbnFyS1RFbmdXOFowZW5CWWNlTF9pVkNhWW1vVlpmLXc?oc=5",
-          "pub_date": "Tue, 22 Dec 2026 08:35:00 GMT",
-          "source": "더나은미래"
-        },
-        {
-          "title": "[마감시황] 반도체주 급락에 밀린 코스피...2.21% 하락 5173.41에 마감 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uY2FxRWQ5SFZDcS1sbEtvTXlIcUVJV0YxUWtpOUZNUnhjUVNXWEZJRG9vclR5RHRmTWRGNGE5MXhTTlIwSjFQUzFpWU9wMlBmVTZBSEw0aW52QQ?oc=5",
-          "pub_date": "Tue, 22 Dec 2026 07:08:05 GMT",
-          "source": "한국경제"
+          "title": "매도세 잦아든 증시…연말 수급 장세 속 순환매 주목 - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QNEdpVzg2M0pvTUZLSlRvMjAwanhGMFcyNUl2elZ3U3BXYXlRbzAzY0NPQ0M2aXNqYVdJdER0NFVVYTV0NHEyT21Rc2hyN0w4Unh0cDNnd04tWWJpS2hpT9IBeEFVX3lxTE1ZNUl5YlF4eFVlMThpOGtMbnpGMDZpNjRGYlBfbHVqeGVDRllQMWVnZkJveFEycVQxdG5hNTNrSXNXVkNfVW1JN09YTndvaklFZEJQaWhkc0t4dTZpaHZ5cXo1N1FocHltTGRJWTk3MnlFUkZxT3RFTg?oc=5",
+          "pub_date": "Tue, 22 Dec 2026 15:00:00 GMT",
+          "source": "뉴시스"
         }
       ]
     }
   },
   "volatility": {
-    "vix": 17.57,
-    "vvix": 87.38,
+    "vix": 17.58,
+    "vvix": 89.69,
     "skew": 150.7,
-    "move": 86.93
+    "move": 86.89
   },
   "korea_flow": {
     "foreign_inst_buy_krw": 0,
@@ -80,55 +43,55 @@
   },
   "indices": {
     "nasdaq": {
-      "current": 25017.28,
+      "current": 24656.07,
       "high_52w": 27722.75,
-      "drop_pct": -9.76,
-      "intraday_low_drop_pct": -10.25,
-      "sma_200": 25285.52
+      "drop_pct": -11.06,
+      "intraday_low_drop_pct": -11.07,
+      "sma_200": 25295.32
     },
     "kospi": {
-      "current": 5173.41,
+      "current": 5290.34,
       "high_52w": 9385.59,
-      "drop_pct": -44.88,
-      "intraday_low_drop_pct": -45.1,
-      "sma_200": 6482.69
+      "drop_pct": -43.63,
+      "intraday_low_drop_pct": -45.06,
+      "sma_200": 6485.78
     },
     "kosdaq": {
-      "current": 744.27,
+      "current": 759.19,
       "high_52w": 1229.42,
-      "drop_pct": -39.46,
-      "intraday_low_drop_pct": -39.7,
-      "sma_200": 905.3
+      "drop_pct": -38.25,
+      "intraday_low_drop_pct": -38.59,
+      "sma_200": 907.27
     },
     "sp500": {
-      "current": 7349.16,
+      "current": 7300.34,
       "high_52w": 7844.52,
-      "drop_pct": -6.31,
-      "intraday_low_drop_pct": -6.73,
-      "sma_200": 7382.46
+      "drop_pct": -6.94,
+      "intraday_low_drop_pct": -7.06,
+      "sma_200": 7384.98
     },
     "russell2k": {
-      "current": 2695.66,
+      "current": 2681.23,
       "high_52w": 3069.71,
-      "drop_pct": -12.19,
-      "intraday_low_drop_pct": -12.59,
-      "sma_200": 2818.99
+      "drop_pct": -12.66,
+      "intraday_low_drop_pct": -12.77,
+      "sma_200": 2819.63
     },
     "soxx": {
-      "current": 147.52,
+      "current": 139.18,
       "high_52w": 655.95,
-      "drop_pct": -77.51,
-      "intraday_low_drop_pct": -78.03,
-      "sma_200": 162.61
+      "drop_pct": -78.78,
+      "intraday_low_drop_pct": -78.95,
+      "sma_200": 162.75
     }
   },
   "sector_rs": {
-    "XLK": null,
-    "SMH": 0.81,
-    "BOTZ": 0.925,
-    "IGV": 1.033,
-    "XLF": null,
-    "XLE": null
+    "XLK": 0.887,
+    "SMH": 0.771,
+    "BOTZ": 0.919,
+    "IGV": 1.025,
+    "XLF": 1.072,
+    "XLE": 1.067
   },
   "signals": {
     "cnn_under_10": true,
@@ -166,19 +129,19 @@
     }
   },
   "leverage_profit": {
-    "tqqq_profit_pct": 23.24,
+    "tqqq_profit_pct": 16.7,
     "tqqq_avg_used": 43.97,
     "tqqq_avg_theoretical": 43.97,
     "tqqq_avg_manual": 59.31,
     "tqqq_avg_source": "theoretical_locked",
     "tqqq_avg_locked_date": "2026-04-24",
-    "soxl_profit_pct": -17.31,
+    "soxl_profit_pct": -31.22,
     "soxl_avg_used": 53.5,
     "soxl_avg_theoretical": 53.5,
     "soxl_avg_manual": 131.98,
     "soxl_avg_source": "theoretical_locked",
     "soxl_avg_locked_date": "2026-04-24",
-    "koru_profit_pct": -98.16,
+    "koru_profit_pct": -98.31,
     "koru_avg_used": 367.77,
     "koru_avg_theoretical": 367.77,
     "koru_avg_manual": 946497.0,
@@ -251,7 +214,7 @@
     "prompt_version": "v4-api-1.2.4"
   },
   "ytd_returns": {
-    "strategy_pct": 878.698,
+    "strategy_pct": 100.982,
     "daily_series": [
       {
         "date": "2026-01-02",
@@ -1255,7 +1218,7 @@
       },
       {
         "date": "2026-12-22",
-        "ret_pct": 878.698
+        "ret_pct": 100.982
       }
     ],
     "monthly_breakdown": [
@@ -1327,8 +1290,8 @@
       },
       {
         "month": "2026-12",
-        "return_pct": 789.5,
-        "end_ret_pct": 878.7,
+        "return_pct": 11.78,
+        "end_ret_pct": 100.98,
         "max_dd_pct": 804.44
       }
     ],
