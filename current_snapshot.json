@@ -1,30 +1,56 @@
 {
-  "timestamp": "2026-12-22T04:28:31.085704+09:00",
+  "timestamp": "2026-12-22T10:53:04.702691+09:00",
   "sentiment": {
-    "cnn_fng": 39.8285714285714,
+    "cnn_fng": 40.1428571428571,
     "cnn_components": {
-      "momentum": 14.8,
+      "momentum": 15.6,
       "strength": 42.8,
       "breadth": 45.2,
-      "put_call": 44.4,
+      "put_call": 43.6,
       "junk_bond": 1.0,
       "volatility": 50.0,
-      "safe_haven": 80.8
+      "safe_haven": 82.8
     },
     "put_call_ratio": null,
     "aaii_bull_bear_spread": null,
     "news_sentiment": {
-      "greed_count": 0,
-      "fear_count": 0,
-      "greed_articles": [],
-      "fear_articles": []
+      "greed_count": 1,
+      "fear_count": 3,
+      "greed_articles": [
+        {
+          "title": "내년 신흥국 증시, 다시 전고점 찍을까…JP모건이 찍은 '이 국가들' - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6cE1IdEtjWDh4MlMxSWs5SzNIUHFVVV9UaDlSZWF3WWtubVNpY1c4b1ZuaFdiOUlfdTFYVGJSR1A3S1JZeXNOOXMxSXkzZVU5Y1FnSVpTcjRKZw?oc=5",
+          "pub_date": "Tue, 22 Dec 2026 01:00:05 GMT",
+          "source": "한국경제"
+        }
+      ],
+      "fear_articles": [
+        {
+          "title": "연말 매도세 걷히는 코스닥 '산타랠리' 기대 - 세이프타임즈",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oTXpleTBoRVpFbG15S3o3YTdsX2tMMEZQMkJWUmlEXzc2Z19XVFE0VXlnRlNvOXFpNWJqLTU0cmNEWmRFWjloSU9JRmE0NUo0V2dtOFN3TmczcTBEdlltLUk4QUtXWXdzS2FFTFQ2UdIBc0FVX3lxTE00UkhBY0w2X2VLWGYwMnlXNjJnenpSNWp2czNReVFhbnU2MWNUeFotOGczTG52VXpSWGlVaG1pdjFhZUZCNGtFc1BsUnMwOU9KcWQ4RlRYS24zTWVKS2RZdVJGa2ZHczVWcHNlQUE0U21lZzA?oc=5",
+          "pub_date": "Tue, 22 Dec 2026 01:00:53 GMT",
+          "source": "세이프타임즈"
+        },
+        {
+          "title": "[개장시황] 코스피, 기관 매도에 5280선 약세…코스닥도 하락 전환 - 브릿지경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04djZqNG9JNjZMcVc5RlhMUkJqYUF2dWxXSkoxTVpHUlNWUFd4SFhRc1VhcmlSeGVYSG5tVmFSUklSbGl2TkI4TWlzMUtSQkZ1cV83MGlmYVU1UQ?oc=5",
+          "pub_date": "Tue, 22 Dec 2026 00:05:00 GMT",
+          "source": "브릿지경제"
+        },
+        {
+          "title": "[2026 증시 실록] 6월호 국내편 | 7,400대 폭락부터 사상 첫 9,000까지…결국 보합으로 끝난 6월 - https://www.theconnectmoney.com/",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qVVdJd3ZyNUJjSjNjVVVjRjZycFVBek52emRXZ3dqRk5QaG44eks3c1dnTmRUTTJiN0UxeVBfWFpIT1RpV2hza1NqXzVpdzVwN005dWhfLVlFQ1VmZW1lVA?oc=5",
+          "pub_date": "Mon, 21 Dec 2026 23:16:00 GMT",
+          "source": "https://www.theconnectmoney.com/"
+        }
+      ]
     }
   },
   "volatility": {
-    "vix": 17.16,
-    "vvix": 88.55,
-    "skew": 147.39,
-    "move": 86.95
+    "vix": 17.0,
+    "vvix": 87.38,
+    "skew": 150.7,
+    "move": 86.93
   },
   "korea_flow": {
     "foreign_inst_buy_krw": 0,
@@ -36,55 +62,55 @@
   },
   "indices": {
     "nasdaq": {
-      "current": 24949.78,
+      "current": 25017.28,
       "high_52w": 27722.75,
-      "drop_pct": -10.0,
+      "drop_pct": -9.76,
       "intraday_low_drop_pct": -10.25,
-      "sma_200": 25285.18
+      "sma_200": 25285.52
     },
     "kospi": {
-      "current": 5150.48,
+      "current": 5212.88,
       "high_52w": 9385.59,
-      "drop_pct": -45.12,
-      "intraday_low_drop_pct": -45.51,
-      "sma_200": 6490.55
+      "drop_pct": -44.46,
+      "intraday_low_drop_pct": -44.77,
+      "sma_200": 6485.39
     },
     "kosdaq": {
-      "current": 746.92,
+      "current": 750.81,
       "high_52w": 1229.42,
-      "drop_pct": -39.25,
-      "intraday_low_drop_pct": -39.64,
-      "sma_200": 909.44
+      "drop_pct": -38.93,
+      "intraday_low_drop_pct": -39.31,
+      "sma_200": 907.23
     },
     "sp500": {
-      "current": 7334.86,
+      "current": 7349.16,
       "high_52w": 7844.52,
-      "drop_pct": -6.5,
+      "drop_pct": -6.31,
       "intraday_low_drop_pct": -6.73,
-      "sma_200": 7382.39
+      "sma_200": 7382.46
     },
     "russell2k": {
-      "current": 2693.2,
+      "current": 2695.66,
       "high_52w": 3069.71,
-      "drop_pct": -12.27,
+      "drop_pct": -12.19,
       "intraday_low_drop_pct": -12.59,
-      "sma_200": 2818.98
+      "sma_200": 2818.99
     },
     "soxx": {
-      "current": 145.44,
+      "current": 148.74,
       "high_52w": 655.95,
-      "drop_pct": -77.83,
-      "intraday_low_drop_pct": -78.03,
-      "sma_200": 162.6
+      "drop_pct": -77.32,
+      "intraday_low_drop_pct": -78.17,
+      "sma_200": 162.41
     }
   },
   "sector_rs": {
-    "XLK": 0.909,
-    "SMH": 0.816,
-    "BOTZ": 0.931,
-    "IGV": 1.035,
-    "XLF": 1.037,
-    "XLE": 1.024
+    "XLK": null,
+    "SMH": null,
+    "BOTZ": null,
+    "IGV": null,
+    "XLF": null,
+    "XLE": null
   },
   "signals": {
     "cnn_under_10": true,
@@ -122,19 +148,19 @@
     }
   },
   "leverage_profit": {
-    "tqqq_profit_pct": 22.2,
+    "tqqq_profit_pct": null,
     "tqqq_avg_used": 43.97,
     "tqqq_avg_theoretical": 43.97,
     "tqqq_avg_manual": 59.31,
     "tqqq_avg_source": "theoretical_locked",
     "tqqq_avg_locked_date": "2026-04-24",
-    "soxl_profit_pct": -20.75,
+    "soxl_profit_pct": null,
     "soxl_avg_used": 53.5,
     "soxl_avg_theoretical": 53.5,
     "soxl_avg_manual": 131.98,
     "soxl_avg_source": "theoretical_locked",
     "soxl_avg_locked_date": "2026-04-24",
-    "koru_profit_pct": -98.18,
+    "koru_profit_pct": null,
     "koru_avg_used": 367.77,
     "koru_avg_theoretical": 367.77,
     "koru_avg_manual": 946497.0,
@@ -148,7 +174,7 @@
       "samsung_retail_buying": false,
       "samsung_at_60d_high": false,
       "samsung_ok": false,
-      "hynix_3d_up": true,
+      "hynix_3d_up": false,
       "hynix_retail_buying": false,
       "hynix_at_60d_high": false,
       "hynix_ok": false,
@@ -207,7 +233,7 @@
     "prompt_version": "v4-api-1.2.4"
   },
   "ytd_returns": {
-    "strategy_pct": 99.897,
+    "strategy_pct": 98.819,
     "daily_series": [
       {
         "date": "2026-01-02",
@@ -1208,6 +1234,10 @@
       {
         "date": "2026-12-21",
         "ret_pct": 99.897
+      },
+      {
+        "date": "2026-12-22",
+        "ret_pct": 98.819
       }
     ],
     "monthly_breakdown": [
@@ -1279,8 +1309,8 @@
       },
       {
         "month": "2026-12",
-        "return_pct": 10.69,
-        "end_ret_pct": 99.9,
+        "return_pct": 9.62,
+        "end_ret_pct": 98.82,
         "max_dd_pct": 804.44
       }
     ],
