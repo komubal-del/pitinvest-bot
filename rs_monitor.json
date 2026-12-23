@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T06:35:27.562887+09:00",
+  "timestamp": "2026-12-23T10:46:06.126299+09:00",
   "benchmark": "SPY",
   "lookback_days": 30,
   "recovery_start": {
@@ -16,7 +16,7 @@
     {
       "ticker": "XLC",
       "name": "Communication",
-      "rs_roc": 0.1183,
+      "rs_roc": 0.1054,
       "rs_line": [
         {
           "date": "2026-12-15",
@@ -37,384 +37,31 @@
         {
           "date": "2026-12-21",
           "value": 1.0043
-        },
-        {
-          "date": "2026-12-22",
-          "value": 1.0168
         }
       ],
       "tier2": [
         {
           "ticker": "META",
-          "rs_roc": 0.1789,
-          "price": 732.04
+          "rs_roc": 0.1903,
+          "price": 722.49
         },
         {
           "ticker": "GOOG",
-          "rs_roc": 0.033,
-          "price": 286.02
+          "rs_roc": 0.0121,
+          "price": 285.87
         },
         {
           "ticker": "NFLX",
-          "rs_roc": 0.0208,
-          "price": 63.2
+          "rs_roc": -0.0002,
+          "price": 63.07
         }
       ],
       "rank": 1
     },
     {
-      "ticker": "XLE",
-      "name": "Energy",
-      "rs_roc": 0.0248,
-      "rs_line": [
-        {
-          "date": "2026-12-15",
-          "value": 1.0
-        },
-        {
-          "date": "2026-12-16",
-          "value": 0.9931
-        },
-        {
-          "date": "2026-12-17",
-          "value": 0.9866
-        },
-        {
-          "date": "2026-12-18",
-          "value": 0.998
-        },
-        {
-          "date": "2026-12-21",
-          "value": 1.0007
-        },
-        {
-          "date": "2026-12-22",
-          "value": 1.0194
-        }
-      ],
-      "tier2": [
-        {
-          "ticker": "XOM",
-          "rs_roc": -0.0051,
-          "price": 158.67
-        },
-        {
-          "ticker": "CVX",
-          "rs_roc": 0.0207,
-          "price": 208.29
-        },
-        {
-          "ticker": "COP",
-          "rs_roc": 0.0388,
-          "price": 135.24
-        },
-        {
-          "ticker": "EOG",
-          "rs_roc": 0.0187,
-          "price": 146.38
-        }
-      ],
-      "rank": 2
-    },
-    {
-      "ticker": "XLI",
-      "name": "Industrials",
-      "rs_roc": 0.0179,
-      "rs_line": [
-        {
-          "date": "2026-12-15",
-          "value": 1.0
-        },
-        {
-          "date": "2026-12-16",
-          "value": 0.9949
-        },
-        {
-          "date": "2026-12-17",
-          "value": 0.9843
-        },
-        {
-          "date": "2026-12-18",
-          "value": 0.987
-        },
-        {
-          "date": "2026-12-21",
-          "value": 0.986
-        },
-        {
-          "date": "2026-12-22",
-          "value": 0.988
-        }
-      ],
-      "tier2": [
-        {
-          "ticker": "GE",
-          "rs_roc": 0.071,
-          "price": 347.91
-        },
-        {
-          "ticker": "CAT",
-          "rs_roc": -0.0094,
-          "price": 574.32
-        },
-        {
-          "ticker": "RTX",
-          "rs_roc": 0.0883,
-          "price": 206.84
-        },
-        {
-          "ticker": "BA",
-          "rs_roc": -0.0351,
-          "price": 161.02
-        }
-      ],
-      "rank": 3
-    },
-    {
-      "ticker": "BOTZ",
-      "name": "AI/Robotics",
-      "rs_roc": 0.0145,
-      "rs_line": [
-        {
-          "date": "2026-12-15",
-          "value": 1.0
-        },
-        {
-          "date": "2026-12-16",
-          "value": 1.0046
-        },
-        {
-          "date": "2026-12-17",
-          "value": 1.0104
-        },
-        {
-          "date": "2026-12-18",
-          "value": 1.0021
-        },
-        {
-          "date": "2026-12-21",
-          "value": 1.0145
-        },
-        {
-          "date": "2026-12-22",
-          "value": 1.0084
-        }
-      ],
-      "tier2": [
-        {
-          "ticker": "NVDA",
-          "rs_roc": -0.2199,
-          "price": 134.93
-        },
-        {
-          "ticker": "ABBV",
-          "rs_roc": 0.0149,
-          "price": 288.17
-        },
-        {
-          "ticker": "ISRG",
-          "rs_roc": -0.0318,
-          "price": 431.72
-        },
-        {
-          "ticker": "KEYS",
-          "rs_roc": 0.1263,
-          "price": 315.08
-        }
-      ],
-      "rank": 4
-    },
-    {
-      "ticker": "XLY",
-      "name": "Consumer Disc",
-      "rs_roc": 0.0079,
-      "rs_line": [
-        {
-          "date": "2026-12-15",
-          "value": 1.0
-        },
-        {
-          "date": "2026-12-16",
-          "value": 0.9862
-        },
-        {
-          "date": "2026-12-17",
-          "value": 0.9718
-        },
-        {
-          "date": "2026-12-18",
-          "value": 0.98
-        },
-        {
-          "date": "2026-12-21",
-          "value": 0.9735
-        },
-        {
-          "date": "2026-12-22",
-          "value": 0.9817
-        }
-      ],
-      "tier2": [
-        {
-          "ticker": "AMZN",
-          "rs_roc": 0.0558,
-          "price": 272.83
-        },
-        {
-          "ticker": "TSLA",
-          "rs_roc": 0.0715,
-          "price": 392.16
-        },
-        {
-          "ticker": "HD",
-          "rs_roc": -0.0342,
-          "price": 330.44
-        },
-        {
-          "ticker": "MCD",
-          "rs_roc": 0.042,
-          "price": 283.91
-        },
-        {
-          "ticker": "NKE",
-          "rs_roc": -0.1551,
-          "price": 32.62
-        }
-      ],
-      "rank": 5
-    },
-    {
-      "ticker": "MAGS",
-      "name": "Magnificent 7",
-      "rs_roc": 0.003,
-      "rs_line": [
-        {
-          "date": "2026-12-15",
-          "value": 1.0
-        },
-        {
-          "date": "2026-12-16",
-          "value": 0.9955
-        },
-        {
-          "date": "2026-12-17",
-          "value": 1.0047
-        },
-        {
-          "date": "2026-12-18",
-          "value": 1.0184
-        },
-        {
-          "date": "2026-12-21",
-          "value": 1.0236
-        },
-        {
-          "date": "2026-12-22",
-          "value": 1.0273
-        }
-      ],
-      "tier2": [
-        {
-          "ticker": "AAPL",
-          "rs_roc": 0.006,
-          "price": 341.54
-        },
-        {
-          "ticker": "MSFT",
-          "rs_roc": -0.1305,
-          "price": 458.91
-        },
-        {
-          "ticker": "NVDA",
-          "rs_roc": -0.2199,
-          "price": 134.93
-        },
-        {
-          "ticker": "GOOG",
-          "rs_roc": 0.033,
-          "price": 286.02
-        },
-        {
-          "ticker": "META",
-          "rs_roc": 0.1789,
-          "price": 732.04
-        },
-        {
-          "ticker": "AMZN",
-          "rs_roc": 0.0558,
-          "price": 272.83
-        },
-        {
-          "ticker": "TSLA",
-          "rs_roc": 0.0715,
-          "price": 392.16
-        }
-      ],
-      "rank": 6
-    },
-    {
-      "ticker": "XLK",
-      "name": "Tech broad",
-      "rs_roc": -0.0042,
-      "rs_line": [
-        {
-          "date": "2026-12-15",
-          "value": 1.0
-        },
-        {
-          "date": "2026-12-16",
-          "value": 1.0187
-        },
-        {
-          "date": "2026-12-17",
-          "value": 1.0424
-        },
-        {
-          "date": "2026-12-18",
-          "value": 1.048
-        },
-        {
-          "date": "2026-12-21",
-          "value": 1.0441
-        },
-        {
-          "date": "2026-12-22",
-          "value": 1.0241
-        }
-      ],
-      "tier2": [
-        {
-          "ticker": "AAPL",
-          "rs_roc": 0.006,
-          "price": 341.54
-        },
-        {
-          "ticker": "MSFT",
-          "rs_roc": -0.1305,
-          "price": 458.91
-        },
-        {
-          "ticker": "NVDA",
-          "rs_roc": -0.2199,
-          "price": 134.93
-        },
-        {
-          "ticker": "AVGO",
-          "rs_roc": 0.2575,
-          "price": 388.94
-        },
-        {
-          "ticker": "ORCL",
-          "rs_roc": 0.018,
-          "price": 118.06
-        }
-      ],
-      "rank": 7
-    },
-    {
       "ticker": "SOXX",
       "name": "반도체",
-      "rs_roc": -0.0104,
+      "rs_roc": 0.0861,
       "rs_line": [
         {
           "date": "2026-12-15",
@@ -435,45 +82,41 @@
         {
           "date": "2026-12-21",
           "value": 1.0815
-        },
-        {
-          "date": "2026-12-22",
-          "value": 1.0348
         }
       ],
       "tier2": [
         {
           "ticker": "NVDA",
-          "rs_roc": -0.2199,
-          "price": 134.93
+          "rs_roc": -0.2382,
+          "price": 141.44
         },
         {
           "ticker": "AVGO",
-          "rs_roc": 0.2575,
-          "price": 388.94
+          "rs_roc": 0.3684,
+          "price": 399.79
         },
         {
           "ticker": "AMD",
-          "rs_roc": -0.034,
-          "price": 475.64
+          "rs_roc": 0.1303,
+          "price": 504.94
         },
         {
           "ticker": "TSM",
-          "rs_roc": -0.0775,
-          "price": 347.09
+          "rs_roc": -0.0414,
+          "price": 358.04
         },
         {
           "ticker": "INTC",
-          "rs_roc": -0.0106,
-          "price": 56.87
+          "rs_roc": 0.0574,
+          "price": 59.2
         }
       ],
-      "rank": 8
+      "rank": 2
     },
     {
-      "ticker": "XLF",
-      "name": "Financials",
-      "rs_roc": -0.0159,
+      "ticker": "XLI",
+      "name": "Industrials",
+      "rs_roc": 0.0304,
       "rs_line": [
         {
           "date": "2026-12-15",
@@ -481,53 +124,324 @@
         },
         {
           "date": "2026-12-16",
-          "value": 0.9959
+          "value": 0.9949
         },
         {
           "date": "2026-12-17",
-          "value": 0.9836
-        },
-        {
-          "date": "2026-12-18",
           "value": 0.9843
         },
         {
-          "date": "2026-12-21",
-          "value": 0.9795
+          "date": "2026-12-18",
+          "value": 0.987
         },
         {
-          "date": "2026-12-22",
-          "value": 0.9886
+          "date": "2026-12-21",
+          "value": 0.986
         }
       ],
       "tier2": [
         {
-          "ticker": "JPM",
-          "rs_roc": -0.0715,
-          "price": 307.5
+          "ticker": "GE",
+          "rs_roc": 0.086,
+          "price": 349.22
         },
         {
-          "ticker": "BRK-B",
-          "rs_roc": 0.0489,
-          "price": 584.17
+          "ticker": "CAT",
+          "rs_roc": 0.0463,
+          "price": 581.44
         },
         {
-          "ticker": "BAC",
-          "rs_roc": -0.0492,
-          "price": 46.53
+          "ticker": "RTX",
+          "rs_roc": 0.0894,
+          "price": 205.41
         },
         {
-          "ticker": "WFC",
-          "rs_roc": -0.054,
-          "price": 78.3
+          "ticker": "BA",
+          "rs_roc": -0.0656,
+          "price": 161.18
         }
       ],
-      "rank": 9
+      "rank": 3
+    },
+    {
+      "ticker": "XLK",
+      "name": "Tech broad",
+      "rs_roc": 0.0287,
+      "rs_line": [
+        {
+          "date": "2026-12-15",
+          "value": 1.0
+        },
+        {
+          "date": "2026-12-16",
+          "value": 1.0187
+        },
+        {
+          "date": "2026-12-17",
+          "value": 1.0424
+        },
+        {
+          "date": "2026-12-18",
+          "value": 1.048
+        },
+        {
+          "date": "2026-12-21",
+          "value": 1.0441
+        }
+      ],
+      "tier2": [
+        {
+          "ticker": "AAPL",
+          "rs_roc": 0.0042,
+          "price": 342.01
+        },
+        {
+          "ticker": "MSFT",
+          "rs_roc": -0.1309,
+          "price": 458.76
+        },
+        {
+          "ticker": "NVDA",
+          "rs_roc": -0.2382,
+          "price": 141.44
+        },
+        {
+          "ticker": "AVGO",
+          "rs_roc": 0.3684,
+          "price": 399.79
+        },
+        {
+          "ticker": "ORCL",
+          "rs_roc": 0.0475,
+          "price": 120.98
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "ticker": "BOTZ",
+      "name": "AI/Robotics",
+      "rs_roc": 0.0237,
+      "rs_line": [
+        {
+          "date": "2026-12-15",
+          "value": 1.0
+        },
+        {
+          "date": "2026-12-16",
+          "value": 1.0046
+        },
+        {
+          "date": "2026-12-17",
+          "value": 1.0104
+        },
+        {
+          "date": "2026-12-18",
+          "value": 1.0021
+        },
+        {
+          "date": "2026-12-21",
+          "value": 1.0145
+        }
+      ],
+      "tier2": [
+        {
+          "ticker": "NVDA",
+          "rs_roc": -0.2382,
+          "price": 141.44
+        },
+        {
+          "ticker": "ABBV",
+          "rs_roc": -0.0085,
+          "price": 287.33
+        },
+        {
+          "ticker": "ISRG",
+          "rs_roc": -0.0456,
+          "price": 429.9
+        },
+        {
+          "ticker": "KEYS",
+          "rs_roc": 0.2158,
+          "price": 329.13
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "ticker": "XLY",
+      "name": "Consumer Disc",
+      "rs_roc": 0.0049,
+      "rs_line": [
+        {
+          "date": "2026-12-15",
+          "value": 1.0
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0.9862
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0.9718
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0.98
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0.9735
+        }
+      ],
+      "tier2": [
+        {
+          "ticker": "AMZN",
+          "rs_roc": 0.0452,
+          "price": 269.62
+        },
+        {
+          "ticker": "TSLA",
+          "rs_roc": 0.0987,
+          "price": 391.54
+        },
+        {
+          "ticker": "HD",
+          "rs_roc": -0.0414,
+          "price": 327.56
+        },
+        {
+          "ticker": "MCD",
+          "rs_roc": 0.0235,
+          "price": 281.54
+        },
+        {
+          "ticker": "NKE",
+          "rs_roc": -0.1563,
+          "price": 32.39
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "ticker": "MAGS",
+      "name": "Magnificent 7",
+      "rs_roc": -0.0012,
+      "rs_line": [
+        {
+          "date": "2026-12-15",
+          "value": 1.0
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0.9955
+        },
+        {
+          "date": "2026-12-17",
+          "value": 1.0047
+        },
+        {
+          "date": "2026-12-18",
+          "value": 1.0184
+        },
+        {
+          "date": "2026-12-21",
+          "value": 1.0236
+        }
+      ],
+      "tier2": [
+        {
+          "ticker": "AAPL",
+          "rs_roc": 0.0042,
+          "price": 342.01
+        },
+        {
+          "ticker": "MSFT",
+          "rs_roc": -0.1309,
+          "price": 458.76
+        },
+        {
+          "ticker": "NVDA",
+          "rs_roc": -0.2382,
+          "price": 141.44
+        },
+        {
+          "ticker": "GOOG",
+          "rs_roc": 0.0121,
+          "price": 285.87
+        },
+        {
+          "ticker": "META",
+          "rs_roc": 0.1903,
+          "price": 722.49
+        },
+        {
+          "ticker": "AMZN",
+          "rs_roc": 0.0452,
+          "price": 269.62
+        },
+        {
+          "ticker": "TSLA",
+          "rs_roc": 0.0987,
+          "price": 391.54
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "ticker": "XLE",
+      "name": "Energy",
+      "rs_roc": -0.0122,
+      "rs_line": [
+        {
+          "date": "2026-12-15",
+          "value": 1.0
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0.9931
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0.9866
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0.998
+        },
+        {
+          "date": "2026-12-21",
+          "value": 1.0007
+        }
+      ],
+      "tier2": [
+        {
+          "ticker": "XOM",
+          "rs_roc": -0.0552,
+          "price": 155.9
+        },
+        {
+          "ticker": "CVX",
+          "rs_roc": -0.0341,
+          "price": 204.29
+        },
+        {
+          "ticker": "COP",
+          "rs_roc": -0.0236,
+          "price": 132.37
+        },
+        {
+          "ticker": "EOG",
+          "rs_roc": -0.0191,
+          "price": 143.57
+        }
+      ],
+      "rank": 8
     },
     {
       "ticker": "XLV",
       "name": "Healthcare",
-      "rs_roc": -0.0208,
+      "rs_roc": -0.0315,
       "rs_line": [
         {
           "date": "2026-12-15",
@@ -548,32 +462,78 @@
         {
           "date": "2026-12-21",
           "value": 0.953
-        },
-        {
-          "date": "2026-12-22",
-          "value": 0.9592
         }
       ],
       "tier2": [
         {
           "ticker": "LLY",
-          "rs_roc": -0.0331,
-          "price": 1321.72
+          "rs_roc": -0.0241,
+          "price": 1314.47
         },
         {
           "ticker": "UNH",
-          "rs_roc": -0.1061,
-          "price": 344.11
+          "rs_roc": -0.1106,
+          "price": 348.73
         },
         {
           "ticker": "JNJ",
-          "rs_roc": -0.0685,
-          "price": 254.42
+          "rs_roc": -0.0741,
+          "price": 254.43
         },
         {
           "ticker": "MRK",
-          "rs_roc": -0.0544,
-          "price": 136.19
+          "rs_roc": -0.0678,
+          "price": 136.08
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "ticker": "XLF",
+      "name": "Financials",
+      "rs_roc": -0.0337,
+      "rs_line": [
+        {
+          "date": "2026-12-15",
+          "value": 1.0
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0.9959
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0.9836
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0.9843
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0.9795
+        }
+      ],
+      "tier2": [
+        {
+          "ticker": "JPM",
+          "rs_roc": -0.0806,
+          "price": 305.93
+        },
+        {
+          "ticker": "BRK-B",
+          "rs_roc": 0.0173,
+          "price": 577.74
+        },
+        {
+          "ticker": "BAC",
+          "rs_roc": -0.046,
+          "price": 46.9
+        },
+        {
+          "ticker": "WFC",
+          "rs_roc": -0.0629,
+          "price": 78.25
         }
       ],
       "rank": 10
@@ -581,7 +541,7 @@
     {
       "ticker": "EWY",
       "name": "한국",
-      "rs_roc": -0.0942,
+      "rs_roc": -0.0652,
       "rs_line": [
         {
           "date": "2026-12-15",
@@ -602,41 +562,37 @@
         {
           "date": "2026-12-21",
           "value": 1.0052
-        },
-        {
-          "date": "2026-12-22",
-          "value": 0.9868
         }
       ],
       "tier2": [
         {
           "ticker": "005930.KS",
-          "rs_roc": -0.0709,
-          "price": 178900.0,
+          "rs_roc": -0.1095,
+          "price": 182500.0,
           "name": "삼성전자"
         },
         {
           "ticker": "000660.KS",
-          "rs_roc": 0.0074,
-          "price": 1182000.0,
+          "rs_roc": -0.0641,
+          "price": 1189000.0,
           "name": "SK하이닉스"
         },
         {
           "ticker": "005380.KS",
-          "rs_roc": 0.1869,
-          "price": 316000.0,
+          "rs_roc": 0.1638,
+          "price": 315500.0,
           "name": "현대차"
         },
         {
           "ticker": "373220.KS",
-          "rs_roc": 0.0954,
-          "price": 350500.0,
+          "rs_roc": 0.0442,
+          "price": 348500.0,
           "name": "LG에너지솔루션"
         },
         {
           "ticker": "035420.KS",
-          "rs_roc": -0.1662,
-          "price": 155800.0,
+          "rs_roc": -0.1878,
+          "price": 157000.0,
           "name": "네이버"
         }
       ],
@@ -646,8 +602,8 @@
   "macro": {
     "usdkrw": {
       "ticker": "KRW=X",
-      "value": 1336.71,
-      "change_30d_pct": -0.53
+      "value": 1337.78,
+      "change_30d_pct": -0.31
     },
     "us10y": {
       "ticker": "^TNX",
