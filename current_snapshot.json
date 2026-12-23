@@ -1,49 +1,30 @@
 {
-  "timestamp": "2026-12-23T16:54:01.305117+09:00",
+  "timestamp": "2026-12-24T00:41:37.346966+09:00",
   "sentiment": {
-    "cnn_fng": 44.0285714285714,
+    "cnn_fng": 49.6857142857143,
     "cnn_components": {
-      "momentum": 14.2,
-      "strength": 43.8,
-      "breadth": 49.4,
-      "put_call": 56.2,
-      "junk_bond": 11.8,
+      "momentum": 14.4,
+      "strength": 46.8,
+      "breadth": 54.2,
+      "put_call": 85.0,
+      "junk_bond": 11.2,
       "volatility": 50.0,
-      "safe_haven": 82.8
+      "safe_haven": 86.2
     },
     "put_call_ratio": null,
     "aaii_bull_bear_spread": null,
     "news_sentiment": {
       "greed_count": 0,
-      "fear_count": 3,
+      "fear_count": 0,
       "greed_articles": [],
-      "fear_articles": [
-        {
-          "title": "코스피, 전날 급락 딛고 '5220선 회복'…코스닥 0.50%↓ - 프라임경제",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsN2RfOUlhTnlhcGI1aVJsTVlBbU55U0tQcGpXT183LWdCZWl2Y1JiREk1dFdodGF6TUFNYmN3VkJsSDBjbWdVenhHQzI0R2tlN3hCS0gtdlN6VjllWS0yag?oc=5",
-          "pub_date": "Wed, 23 Dec 2026 07:19:58 GMT",
-          "source": "프라임경제"
-        },
-        {
-          "title": "코스피, 美 반도체주 급락에도 '상승'...외국인 14일 만에 '순매수' - 금융소비자뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WLUVJdjNzVVRkREk0dmlGU2cxeDlBay1ZMk01WG15YS1nQWVNb01abXFnX0pVLTRUREFkSlh0RWl4YU94TFpkM3Jmb0VkbmV5MWhDWWg5ZDFHNnBhVmt1T2Uzd3lEdHhubGc?oc=5",
-          "pub_date": "Wed, 23 Dec 2026 07:31:04 GMT",
-          "source": "금융소비자뉴스"
-        },
-        {
-          "title": "日 증시, 美 반도체주 급락에 하락 개장 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQbmR4Yjh0d29PdWNXUlZQZnh0V3NtRlBDdWJZZjRuV1lldzd1SDVOaGJ6VlhJeTE5dXV0Qncta3BfVEE0dkk5a1dFX3JUT1dTTjlCUTd4YzBqaGZBSHJlcGxReEpqblVJT0szYnJXdWw?oc=5",
-          "pub_date": "Wed, 23 Dec 2026 02:23:04 GMT",
-          "source": "연합인포맥스"
-        }
-      ]
+      "fear_articles": []
     }
   },
   "volatility": {
-    "vix": 17.0,
-    "vvix": 87.38,
+    "vix": 17.04,
+    "vvix": 86.95,
     "skew": 150.7,
-    "move": 86.93
+    "move": 84.32
   },
   "korea_flow": {
     "foreign_inst_buy_krw": 0,
@@ -55,55 +36,55 @@
   },
   "indices": {
     "nasdaq": {
-      "current": 25017.28,
+      "current": 24809.31,
       "high_52w": 27722.75,
-      "drop_pct": -9.76,
-      "intraday_low_drop_pct": -10.25,
-      "sma_200": 25285.52
+      "drop_pct": -10.51,
+      "intraday_low_drop_pct": -11.05,
+      "sma_200": 25296.09
     },
     "kospi": {
-      "current": 5223.44,
+      "current": 5290.34,
       "high_52w": 9385.59,
-      "drop_pct": -44.35,
-      "intraday_low_drop_pct": -44.84,
-      "sma_200": 6482.94
+      "drop_pct": -43.63,
+      "intraday_low_drop_pct": -45.06,
+      "sma_200": 6485.78
     },
     "kosdaq": {
-      "current": 740.53,
+      "current": 759.19,
       "high_52w": 1229.42,
-      "drop_pct": -39.77,
-      "intraday_low_drop_pct": -40.39,
-      "sma_200": 905.28
+      "drop_pct": -38.25,
+      "intraday_low_drop_pct": -38.59,
+      "sma_200": 907.27
     },
     "sp500": {
-      "current": 7349.16,
+      "current": 7324.53,
       "high_52w": 7844.52,
-      "drop_pct": -6.31,
-      "intraday_low_drop_pct": -6.73,
-      "sma_200": 7382.46
+      "drop_pct": -6.63,
+      "intraday_low_drop_pct": -6.92,
+      "sma_200": 7385.1
     },
     "russell2k": {
-      "current": 2695.66,
+      "current": 2670.16,
       "high_52w": 3069.71,
-      "drop_pct": -12.19,
-      "intraday_low_drop_pct": -12.59,
-      "sma_200": 2818.99
+      "drop_pct": -13.02,
+      "intraday_low_drop_pct": -13.03,
+      "sma_200": 2819.57
     },
     "soxx": {
-      "current": 147.52,
+      "current": 139.62,
       "high_52w": 655.95,
-      "drop_pct": -77.51,
-      "intraday_low_drop_pct": -78.03,
-      "sma_200": 162.61
+      "drop_pct": -78.71,
+      "intraday_low_drop_pct": -78.93,
+      "sma_200": 162.75
     }
   },
   "sector_rs": {
-    "XLK": null,
-    "SMH": null,
-    "BOTZ": null,
-    "IGV": null,
-    "XLF": null,
-    "XLE": null
+    "XLK": 0.886,
+    "SMH": 0.772,
+    "BOTZ": 0.92,
+    "IGV": 1.003,
+    "XLF": 1.069,
+    "XLE": 1.038
   },
   "signals": {
     "cnn_under_10": true,
@@ -141,19 +122,19 @@
     }
   },
   "leverage_profit": {
-    "tqqq_profit_pct": null,
+    "tqqq_profit_pct": 19.25,
     "tqqq_avg_used": 43.97,
     "tqqq_avg_theoretical": 43.97,
     "tqqq_avg_manual": 59.31,
     "tqqq_avg_source": "theoretical_locked",
     "tqqq_avg_locked_date": "2026-04-24",
-    "soxl_profit_pct": null,
+    "soxl_profit_pct": -30.35,
     "soxl_avg_used": 53.5,
     "soxl_avg_theoretical": 53.5,
     "soxl_avg_manual": 131.98,
     "soxl_avg_source": "theoretical_locked",
     "soxl_avg_locked_date": "2026-04-24",
-    "koru_profit_pct": null,
+    "koru_profit_pct": -98.26,
     "koru_avg_used": 367.77,
     "koru_avg_theoretical": 367.77,
     "koru_avg_manual": 946497.0,
