@@ -1,15 +1,15 @@
 {
-  "timestamp": "2026-12-24T16:31:40.509585+09:00",
+  "timestamp": "2026-12-25T00:07:28.814862+09:00",
   "sentiment": {
-    "cnn_fng": 48.6857142857143,
+    "cnn_fng": 54.0571428571429,
     "cnn_components": {
-      "momentum": 17.2,
-      "strength": 46.0,
-      "breadth": 57.4,
-      "put_call": 70.6,
-      "junk_bond": 11.8,
+      "momentum": 18.4,
+      "strength": 52.0,
+      "breadth": 63.4,
+      "put_call": 99.8,
+      "junk_bond": 13.2,
       "volatility": 50.0,
-      "safe_haven": 87.8
+      "safe_haven": 81.6
     },
     "put_call_ratio": null,
     "aaii_bull_bear_spread": null,
@@ -21,10 +21,10 @@
     }
   },
   "volatility": {
-    "vix": 15.68,
-    "vvix": 81.53,
+    "vix": 15.29,
+    "vvix": 78.14,
     "skew": 154.8,
-    "move": 85.05
+    "move": 83.68
   },
   "korea_flow": {
     "foreign_inst_buy_krw": 0,
@@ -36,55 +36,55 @@
   },
   "indices": {
     "nasdaq": {
-      "current": 25028.96,
+      "current": 25224.75,
       "high_52w": 27722.75,
-      "drop_pct": -9.72,
-      "intraday_low_drop_pct": -11.05,
-      "sma_200": 25307.43
+      "drop_pct": -9.01,
+      "intraday_low_drop_pct": -9.43,
+      "sma_200": 25319.97
     },
     "kospi": {
-      "current": 5246.43,
+      "current": 5223.44,
       "high_52w": 9385.59,
-      "drop_pct": -44.1,
-      "intraday_low_drop_pct": -44.27,
-      "sma_200": 6481.65
+      "drop_pct": -44.35,
+      "intraday_low_drop_pct": -44.84,
+      "sma_200": 6483.34
     },
     "kosdaq": {
-      "current": 737.23,
+      "current": 740.53,
       "high_52w": 1229.42,
-      "drop_pct": -40.03,
-      "intraday_low_drop_pct": -40.3,
-      "sma_200": 902.22
+      "drop_pct": -39.77,
+      "intraday_low_drop_pct": -40.39,
+      "sma_200": 904.11
     },
     "sp500": {
-      "current": 7378.44,
+      "current": 7427.72,
       "high_52w": 7844.52,
-      "drop_pct": -5.94,
-      "intraday_low_drop_pct": -6.92,
-      "sma_200": 7388.06
+      "drop_pct": -5.31,
+      "intraday_low_drop_pct": -5.74,
+      "sma_200": 7391.32
     },
     "russell2k": {
-      "current": 2688.78,
+      "current": 2701.06,
       "high_52w": 3069.71,
-      "drop_pct": -12.41,
-      "intraday_low_drop_pct": -13.03,
-      "sma_200": 2820.31
+      "drop_pct": -12.01,
+      "intraday_low_drop_pct": -12.26,
+      "sma_200": 2821.1
     },
     "soxx": {
-      "current": 143.13,
+      "current": 143.58,
       "high_52w": 655.95,
-      "drop_pct": -78.18,
-      "intraday_low_drop_pct": -78.93,
-      "sma_200": 162.91
+      "drop_pct": -78.11,
+      "intraday_low_drop_pct": -78.36,
+      "sma_200": 163.06
     }
   },
   "sector_rs": {
-    "XLK": 0.893,
-    "SMH": 0.785,
-    "BOTZ": 0.926,
-    "IGV": 1.006,
+    "XLK": 0.894,
+    "SMH": 0.783,
+    "BOTZ": 0.937,
+    "IGV": 1.012,
     "XLF": 1.064,
-    "XLE": 1.03
+    "XLE": 1.033
   },
   "signals": {
     "cnn_under_10": true,
@@ -122,19 +122,19 @@
     }
   },
   "leverage_profit": {
-    "tqqq_profit_pct": 22.17,
+    "tqqq_profit_pct": 24.99,
     "tqqq_avg_used": 43.97,
     "tqqq_avg_theoretical": 43.97,
     "tqqq_avg_manual": 59.31,
     "tqqq_avg_source": "theoretical_locked",
     "tqqq_avg_locked_date": "2026-04-24",
-    "soxl_profit_pct": -25.14,
+    "soxl_profit_pct": -24.52,
     "soxl_avg_used": 53.5,
     "soxl_avg_theoretical": 53.5,
     "soxl_avg_manual": 131.98,
     "soxl_avg_source": "theoretical_locked",
     "soxl_avg_locked_date": "2026-04-24",
-    "koru_profit_pct": -98.17,
+    "koru_profit_pct": -98.16,
     "koru_avg_used": 367.77,
     "koru_avg_theoretical": 367.77,
     "koru_avg_manual": 946497.0,
@@ -207,7 +207,7 @@
     "prompt_version": "v4-api-1.2.4"
   },
   "ytd_returns": {
-    "strategy_pct": 877.762,
+    "strategy_pct": 97.272,
     "daily_series": [
       {
         "date": "2026-01-02",
@@ -1219,7 +1219,7 @@
       },
       {
         "date": "2026-12-24",
-        "ret_pct": 877.762
+        "ret_pct": 97.272
       }
     ],
     "monthly_breakdown": [
@@ -1291,8 +1291,8 @@
       },
       {
         "month": "2026-12",
-        "return_pct": 788.56,
-        "end_ret_pct": 877.76,
+        "return_pct": 8.07,
+        "end_ret_pct": 97.27,
         "max_dd_pct": 804.44
       }
     ],
