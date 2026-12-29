@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T13:01:50.722200+09:00",
+  "timestamp": "2026-12-29T21:17:51.113896+09:00",
   "benchmark": "SPY",
   "lookback_days": 30,
   "recovery_start": {
@@ -743,32 +743,32 @@
       "tier2": [
         {
           "ticker": "005930.KS",
-          "rs_roc": -0.0577,
-          "price": 180900.0,
+          "rs_roc": -0.0567,
+          "price": 181100.0,
           "name": "삼성전자"
         },
         {
           "ticker": "000660.KS",
-          "rs_roc": 0.0732,
-          "price": 1172500.0,
+          "rs_roc": 0.059,
+          "price": 1157000.0,
           "name": "SK하이닉스"
         },
         {
           "ticker": "005380.KS",
-          "rs_roc": 0.2249,
-          "price": 317250.0,
+          "rs_roc": 0.2278,
+          "price": 318000.0,
           "name": "현대차"
         },
         {
           "ticker": "373220.KS",
-          "rs_roc": 0.1233,
-          "price": 349000.0,
+          "rs_roc": 0.141,
+          "price": 354500.0,
           "name": "LG에너지솔루션"
         },
         {
           "ticker": "035420.KS",
-          "rs_roc": -0.0668,
-          "price": 157400.0,
+          "rs_roc": -0.065,
+          "price": 157700.0,
           "name": "네이버"
         }
       ],
@@ -778,8 +778,8 @@
   "macro": {
     "usdkrw": {
       "ticker": "KRW=X",
-      "value": 1334.33,
-      "change_30d_pct": 0.08
+      "value": 1331.46,
+      "change_30d_pct": -0.13
     },
     "us10y": {
       "ticker": "^TNX",
