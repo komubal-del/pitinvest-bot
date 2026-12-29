@@ -1,55 +1,37 @@
 {
-  "timestamp": "2026-12-29T21:17:45.863440+09:00",
+  "timestamp": "2026-12-30T05:12:46.505515+09:00",
   "sentiment": {
-    "cnn_fng": 52.2,
+    "cnn_fng": 48.6,
     "cnn_components": {
-      "momentum": 18.4,
-      "strength": 51.8,
-      "breadth": 67.2,
-      "put_call": 91.2,
-      "junk_bond": 14.2,
+      "momentum": 17.4,
+      "strength": 52.2,
+      "breadth": 73.0,
+      "put_call": 81.4,
+      "junk_bond": 16.0,
       "volatility": 50.0,
-      "safe_haven": 72.6
+      "safe_haven": 50.2
     },
     "put_call_ratio": null,
     "aaii_bull_bear_spread": null,
     "news_sentiment": {
-      "greed_count": 4,
+      "greed_count": 1,
       "fear_count": 0,
       "greed_articles": [
         {
-          "title": "코스피, 저가 매수세에 1.93% 반등…코스닥 3.27% 급등 - 조세일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGclNmaW5hdk5tMHlyQWtnbl8ycGdIeEkwRTJRZWJlQTN5VENGaks3bHo2M1dkeFZHVG1BeG9TSVB3MWxNZWdXa0d1TnVpMWIwaW5EV2NSZUIzbmFUTEZsLUIxZkdIS2g0Yk9mclh1OA?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 07:15:01 GMT",
-          "source": "조세일보"
-        },
-        {
-          "title": "(마감시황) 코스피, 개인 저가 매수에 5,230선 회복…코스닥도 3%대 상승 - 뉴스투데이",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LUUNJRUJVQzRpeGNZTHBCLVhTVHl6MDNNUklxSWE1YU1DOEExcVJDLUhyNHE5alhBLTlTVXBfV1BlSDRBcGp6ekpaUmJleG5KLXNXRXFncEFnbVVVZXc?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 07:02:00 GMT",
-          "source": "뉴스투데이"
-        },
-        {
-          "title": "[1229마감체크] 코스피, 대내외 불확실성에도 저가 매수세 유입에 1.93% 상승... 5200선 회복 - 인포스탁데일리",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sc3lvWWRMYldBcUxhRmlwWFB2dmlnVGxaTnFrc0hrSHdtejVOV2dyakN1SGctdlhDZHd6NVIwejFJQVpZWnNpNkJTSEpzbGUxaGVwWHFTUHU5bEtlX0thVGV3S0RYV04wSXNpdGtGeVJCMXFzMFE?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 08:03:10 GMT",
-          "source": "인포스탁데일리"
-        },
-        {
-          "title": "코스피, 美 쿠바 공습에도 2% 반등…저가 매수에 5200선 회복 - 뉴스웍스",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vLThjQ1NBSHFrYm1VYzc5VG14OTJqRTR5am53dzZBOXA0RmpGd2hIeHR1YW9VMDFfZmtyVFBpNzBLT3pUNUp4OXMxdWZvMnpjTkJmYnJuWmh1azhoNmdXRmxlM0VocEIxMWZxdlg0b9IBc0FVX3lxTE5XSnpmMldEMkx2LXVZOEpkRDJRTUFKT0F0MnI3NUV4WnJPd1FYMGdHeUVMNk5kMDVhTkhyUzNKcTVnVnZ3M0FFM2xDb0ZqVXZTT2VXckhnVTFOYm83a2FVN25EYzNwX21vTUFsNi1EM0dMcE0?oc=5",
-          "pub_date": "Tue, 29 Dec 2026 07:14:28 GMT",
-          "source": "뉴스웍스"
+          "title": "고점에 83조 원 쏟아부은 개미들…코스피 어디까지 올라야 ‘본전’일까 - JTBC",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SeHdQQ0o1T3NremxfeXdpc3NONFNlR0dWT2VMSDJXVlRHMGNLX0RLam1wUDNSUGM2R2ZMbTl4SDBMd3hRUUwzdjZ2X3F6NmE1OXc?oc=5",
+          "pub_date": "Tue, 29 Dec 2026 17:36:09 GMT",
+          "source": "JTBC"
         }
       ],
       "fear_articles": []
     }
   },
   "volatility": {
-    "vix": 16.05,
-    "vvix": 78.61,
+    "vix": 15.62,
+    "vvix": 80.84,
     "skew": 153.73,
-    "move": 88.69
+    "move": 89.17
   },
   "korea_flow": {
     "foreign_inst_buy_krw": 0,
@@ -61,55 +43,55 @@
   },
   "indices": {
     "nasdaq": {
-      "current": 25090.63,
+      "current": 24918.56,
       "high_52w": 27722.75,
-      "drop_pct": -9.49,
-      "intraday_low_drop_pct": -10.26,
-      "sma_200": 25333.68
+      "drop_pct": -10.12,
+      "intraday_low_drop_pct": -10.25,
+      "sma_200": 25347.74
     },
     "kospi": {
-      "current": 5238.44,
+      "current": 5139.09,
       "high_52w": 9385.59,
-      "drop_pct": -44.19,
-      "intraday_low_drop_pct": -44.89,
-      "sma_200": 6479.35
+      "drop_pct": -45.24,
+      "intraday_low_drop_pct": -45.39,
+      "sma_200": 6479.42
     },
     "kosdaq": {
-      "current": 761.8,
+      "current": 737.7,
       "high_52w": 1229.42,
-      "drop_pct": -38.04,
-      "intraday_low_drop_pct": -39.7,
-      "sma_200": 898.43
+      "drop_pct": -40.0,
+      "intraday_low_drop_pct": -40.99,
+      "sma_200": 900.13
     },
     "sp500": {
-      "current": 7418.97,
+      "current": 7391.37,
       "high_52w": 7844.52,
-      "drop_pct": -5.42,
-      "intraday_low_drop_pct": -5.93,
-      "sma_200": 7395.06
+      "drop_pct": -5.78,
+      "intraday_low_drop_pct": -5.96,
+      "sma_200": 7398.86
     },
     "russell2k": {
-      "current": 2692.19,
+      "current": 2682.65,
       "high_52w": 3069.71,
-      "drop_pct": -12.3,
-      "intraday_low_drop_pct": -12.47,
-      "sma_200": 2822.12
+      "drop_pct": -12.61,
+      "intraday_low_drop_pct": -12.75,
+      "sma_200": 2823.13
     },
     "soxx": {
-      "current": 142.61,
+      "current": 139.83,
       "high_52w": 655.95,
-      "drop_pct": -78.26,
-      "intraday_low_drop_pct": -78.84,
-      "sma_200": 163.22
+      "drop_pct": -78.68,
+      "intraday_low_drop_pct": -78.72,
+      "sma_200": 163.37
     }
   },
   "sector_rs": {
-    "XLK": 0.889,
-    "SMH": 0.77,
+    "XLK": 0.886,
+    "SMH": 0.759,
     "BOTZ": 0.921,
-    "IGV": 1.021,
-    "XLF": 1.073,
-    "XLE": 1.051
+    "IGV": 1.028,
+    "XLF": 1.077,
+    "XLE": 1.069
   },
   "signals": {
     "cnn_under_10": true,
@@ -147,19 +129,19 @@
     }
   },
   "leverage_profit": {
-    "tqqq_profit_pct": 22.83,
+    "tqqq_profit_pct": 20.3,
     "tqqq_avg_used": 43.97,
     "tqqq_avg_theoretical": 43.97,
     "tqqq_avg_manual": 59.31,
     "tqqq_avg_source": "theoretical_locked",
     "tqqq_avg_locked_date": "2026-04-24",
-    "soxl_profit_pct": -25.91,
+    "soxl_profit_pct": -30.77,
     "soxl_avg_used": 53.5,
     "soxl_avg_theoretical": 53.5,
     "soxl_avg_manual": 131.98,
     "soxl_avg_source": "theoretical_locked",
     "soxl_avg_locked_date": "2026-04-24",
-    "koru_profit_pct": -98.28,
+    "koru_profit_pct": -98.37,
     "koru_avg_used": 367.77,
     "koru_avg_theoretical": 367.77,
     "koru_avg_manual": 946497.0,
