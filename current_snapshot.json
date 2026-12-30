@@ -1,74 +1,30 @@
 {
-  "timestamp": "2026-12-30T17:06:49.488672+09:00",
+  "timestamp": "2026-12-31T00:59:44.177438+09:00",
   "sentiment": {
-    "cnn_fng": 49.1428571428572,
+    "cnn_fng": 49.0285714285714,
     "cnn_components": {
-      "momentum": 17.6,
-      "strength": 52.2,
-      "breadth": 73.6,
-      "put_call": 83.6,
-      "junk_bond": 16.4,
+      "momentum": 16.6,
+      "strength": 52.4,
+      "breadth": 76.6,
+      "put_call": 87.2,
+      "junk_bond": 14.2,
       "volatility": 50.0,
-      "safe_haven": 50.6
+      "safe_haven": 46.2
     },
     "put_call_ratio": null,
     "aaii_bull_bear_spread": null,
     "news_sentiment": {
-      "greed_count": 5,
-      "fear_count": 2,
-      "greed_articles": [
-        {
-          "title": "롤러코스터 탄 올해 코스피…고점 대비 급락에도 연간 상승률 G20 1위 - 전자신문",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxd1dXalMxUXdlY1d2a0hielZLSG13d1FqSlByYjB0bDdjMlBVSzVYVzU2S1puVDhRSXR6OHdiRm9GLXg3bWVRVTlKVGdVQQ?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 08:04:04 GMT",
-          "source": "전자신문"
-        },
-        {
-          "title": "'1만피' 바라봤는데...코스피, 고점 대비 45% 폭락한 5,100선으로 올해 마감 - KBC광주방송",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04emZ4U3ZZRXZjMDRob1o0NzRkRms2NEdJdEt0QlZCbEVfcEUzYTZCeXROVjF3TXZQOXhDaXVSZkhSZ3NxcDh0YkJoaGV4X2lRbTlMZUQ5QTktMUMxXzk4cQ?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 06:48:24 GMT",
-          "source": "KBC광주방송"
-        },
-        {
-          "title": "연초보다 20% 올랐는데 고점보단 43% 빠졌다 … 코스피, 올해 마지막 5177선 마감 - 뉴데일리 경제",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42OTlQZWRIU3ptM0xrZElxNHVEOWhEclFVVGNFdWdtQ3I4dmU1aVB6ZFNYWWI0YzI1eWRxbXMxS0tyekNWV2tuRkw3RmNHUmlsQVExQlMtd3NaMzhvVklnRVFKZkJKWWRjU1Nuakw0djA3T2tjS0h6cmxKVdIBgAFBVV95cUxNa3JnT05Td0dDZmN3WDBhRm4tWWJOV0EwamZZZ1Nva2I1MWowNDFybWdTWDg4WDdLbTdFX3NkVjJSMWZhczNObW5famdLOVFsbWExLXpEQUo3ajZrbjVzbmxUUmdjR1NmaGVqTDY3SktDbEhvRk5BSjdYUHZrVTkzUA?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 07:00:10 GMT",
-          "source": "뉴데일리 경제"
-        },
-        {
-          "title": "`9000피` 찍었던 코스피, 5177로 올해 마감…고점 대비 45% 급락 - 매일신문",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nOHJXWVRaalU2SkhTMkVuckhlRjBLcmlvQUVWT3RScHZYbGtqaWMwQl8zTW90em5WRWNISm1FaE9ZNFhHY3lxbnZjdWEwc2hLTGNvLUlCM2lsaDRqU2xuaXNR?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 07:24:33 GMT",
-          "source": "매일신문"
-        },
-        {
-          "title": "‘9000피’ 찍었던 코스피, 5177로 올해 마감…고점 대비 43% ‘뚝’ - 뉴시안",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GMTBoemkyaDVnbTh3TXJ3OEg4blQyWGdGSjcybXlqQk5QanJOczRRTlJvUktiOW1GVjl6aWxIaUVTZWo1c3pCelFReTAydkw5QTY4ck82MDBDUi1lT2pVVkF1ZDJkeVZuYTZfdQ?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 07:44:57 GMT",
-          "source": "뉴시안"
-        }
-      ],
-      "fear_articles": [
-        {
-          "title": "[경제읽기] 증시 ’마지막 거래일’…美 반도체주 급락에 긴장 - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WVmdsYjlIVy1FdjVLSGc1bVVWNGphLWJDQnJtb0w5dmxyMC1lTThnR3JGYVF4OU5YcHBpY09nLUFHcFVwc0dvZTQxbUpXU2NkLWxuQlg1S3FKaEd6UGFGZXVnUUxWVzQ?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 04:31:00 GMT",
-          "source": "연합뉴스TV"
-        },
-        {
-          "title": "[2026 산업계 HOT 6 ④]9,000선 넘었던 코스피, 5,000선 위태…급등과 급락 반복한 증시 - 산업일보",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9zV3hwYXM0QkQ3YkNZVGdEZnE4VXB3MExQaDAwek12TzFVUnFmSHFLYW44dlZxN1VSaTY1WHpfeFd3TXB4?oc=5",
-          "pub_date": "Wed, 30 Dec 2026 07:28:23 GMT",
-          "source": "산업일보"
-        }
-      ]
+      "greed_count": 0,
+      "fear_count": 0,
+      "greed_articles": [],
+      "fear_articles": []
     }
   },
   "volatility": {
-    "vix": 15.55,
-    "vvix": 81.0,
+    "vix": 16.2,
+    "vvix": 81.77,
     "skew": 149.95,
-    "move": 89.14
+    "move": 89.64
   },
   "korea_flow": {
     "foreign_inst_buy_krw": 0,
@@ -80,55 +36,55 @@
   },
   "indices": {
     "nasdaq": {
-      "current": 24936.33,
+      "current": 24810.53,
       "high_52w": 27722.75,
-      "drop_pct": -10.05,
-      "intraday_low_drop_pct": -10.25,
-      "sma_200": 25347.83
+      "drop_pct": -10.5,
+      "intraday_low_drop_pct": -10.56,
+      "sma_200": 25360.01
     },
     "kospi": {
-      "current": 5177.8,
+      "current": 5238.44,
       "high_52w": 9385.59,
-      "drop_pct": -44.83,
-      "intraday_low_drop_pct": -45.26,
-      "sma_200": 6477.58
+      "drop_pct": -44.19,
+      "intraday_low_drop_pct": -44.89,
+      "sma_200": 6479.35
     },
     "kosdaq": {
-      "current": 779.11,
+      "current": 761.8,
       "high_52w": 1229.42,
-      "drop_pct": -36.63,
-      "intraday_low_drop_pct": -38.29,
-      "sma_200": 896.64
+      "drop_pct": -38.04,
+      "intraday_low_drop_pct": -39.7,
+      "sma_200": 898.43
     },
     "sp500": {
-      "current": 7393.4,
+      "current": 7365.28,
       "high_52w": 7844.52,
-      "drop_pct": -5.75,
-      "intraday_low_drop_pct": -5.96,
-      "sma_200": 7398.87
+      "drop_pct": -6.11,
+      "intraday_low_drop_pct": -6.16,
+      "sma_200": 7402.2
     },
     "russell2k": {
-      "current": 2686.33,
+      "current": 2659.74,
       "high_52w": 3069.71,
-      "drop_pct": -12.49,
-      "intraday_low_drop_pct": -12.75,
-      "sma_200": 2823.15
+      "drop_pct": -13.36,
+      "intraday_low_drop_pct": -13.36,
+      "sma_200": 2823.93
     },
     "soxx": {
-      "current": 139.97,
+      "current": 138.8,
       "high_52w": 655.95,
-      "drop_pct": -78.66,
-      "intraday_low_drop_pct": -78.75,
-      "sma_200": 163.37
+      "drop_pct": -78.84,
+      "intraday_low_drop_pct": -78.91,
+      "sma_200": 163.5
     }
   },
   "sector_rs": {
-    "XLK": 0.878,
-    "SMH": 0.755,
-    "BOTZ": 0.919,
-    "IGV": 1.015,
+    "XLK": 0.883,
+    "SMH": 0.751,
+    "BOTZ": 0.912,
+    "IGV": 1.042,
     "XLF": 1.086,
-    "XLE": 1.067
+    "XLE": 1.066
   },
   "signals": {
     "cnn_under_10": true,
@@ -166,19 +122,19 @@
     }
   },
   "leverage_profit": {
-    "tqqq_profit_pct": 20.56,
+    "tqqq_profit_pct": 19.44,
     "tqqq_avg_used": 43.97,
     "tqqq_avg_theoretical": 43.97,
     "tqqq_avg_manual": 59.31,
     "tqqq_avg_source": "theoretical_locked",
     "tqqq_avg_locked_date": "2026-04-24",
-    "soxl_profit_pct": -30.47,
+    "soxl_profit_pct": -32.35,
     "soxl_avg_used": 53.5,
     "soxl_avg_theoretical": 53.5,
     "soxl_avg_manual": 131.98,
     "soxl_avg_source": "theoretical_locked",
     "soxl_avg_locked_date": "2026-04-24",
-    "koru_profit_pct": -98.38,
+    "koru_profit_pct": -98.4,
     "koru_avg_used": 367.77,
     "koru_avg_theoretical": 367.77,
     "koru_avg_manual": 946497.0,
@@ -251,7 +207,7 @@
     "prompt_version": "v4-api-1.2.4"
   },
   "ytd_returns": {
-    "strategy_pct": 877.992,
+    "strategy_pct": 90.643,
     "daily_series": [
       {
         "date": "2026-01-02",
@@ -1279,7 +1235,7 @@
       },
       {
         "date": "2026-12-30",
-        "ret_pct": 877.992
+        "ret_pct": 90.643
       }
     ],
     "monthly_breakdown": [
@@ -1351,8 +1307,8 @@
       },
       {
         "month": "2026-12",
-        "return_pct": 788.79,
-        "end_ret_pct": 877.99,
+        "return_pct": 1.44,
+        "end_ret_pct": 90.64,
         "max_dd_pct": 804.44
       }
     ],
