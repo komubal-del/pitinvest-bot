@@ -1,30 +1,37 @@
 {
-  "timestamp": "2026-12-31T00:59:44.177438+09:00",
+  "timestamp": "2026-12-31T06:58:14.736434+09:00",
   "sentiment": {
-    "cnn_fng": 49.0285714285714,
+    "cnn_fng": 44.4285714285714,
     "cnn_components": {
-      "momentum": 16.6,
-      "strength": 52.4,
-      "breadth": 76.6,
-      "put_call": 87.2,
-      "junk_bond": 14.2,
+      "momentum": 15.0,
+      "strength": 51.2,
+      "breadth": 74.0,
+      "put_call": 67.4,
+      "junk_bond": 13.2,
       "volatility": 50.0,
-      "safe_haven": 46.2
+      "safe_haven": 40.2
     },
     "put_call_ratio": null,
     "aaii_bull_bear_spread": null,
     "news_sentiment": {
-      "greed_count": 0,
+      "greed_count": 1,
       "fear_count": 0,
-      "greed_articles": [],
+      "greed_articles": [
+        {
+          "title": "코스피 23% 뛰었는데 내 계좌는 왜…삼성전자·SK하이닉스 고점에 산 개미들의 눈물 - 세계일보",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MLW4tOWtoU3NtZ1VJNlRYNXRXZWRXTGhRUHNvellkN3BIVHpneVJReVpCcHktR0xxNnpaY2J1NmVYMXZjWkw3Z2JPNHVsUU9FcFdqcGdSd9IBV0FVX3lxTE5MLW4tOWtoU3NtZ1VJNlRYNXRXZWRXTGhRUHNvellkN3BIVHpneVJReVpCcHktR0xxNnpaY2J1NmVYMXZjWkw3Z2JPNHVsUU9FcFdqcGdSdw?oc=5",
+          "pub_date": "Wed, 30 Dec 2026 20:05:00 GMT",
+          "source": "세계일보"
+        }
+      ],
       "fear_articles": []
     }
   },
   "volatility": {
-    "vix": 16.2,
-    "vvix": 81.77,
+    "vix": 16.82,
+    "vvix": 85.18,
     "skew": 149.95,
-    "move": 89.64
+    "move": 88.64
   },
   "korea_flow": {
     "foreign_inst_buy_krw": 0,
@@ -36,11 +43,11 @@
   },
   "indices": {
     "nasdaq": {
-      "current": 24810.53,
+      "current": 24729.82,
       "high_52w": 27722.75,
-      "drop_pct": -10.5,
-      "intraday_low_drop_pct": -10.56,
-      "sma_200": 25360.01
+      "drop_pct": -10.8,
+      "intraday_low_drop_pct": -11.39,
+      "sma_200": 25359.61
     },
     "kospi": {
       "current": 5238.44,
@@ -57,34 +64,34 @@
       "sma_200": 898.43
     },
     "sp500": {
-      "current": 7365.28,
+      "current": 7331.44,
       "high_52w": 7844.52,
-      "drop_pct": -6.11,
-      "intraday_low_drop_pct": -6.16,
-      "sma_200": 7402.2
+      "drop_pct": -6.54,
+      "intraday_low_drop_pct": -6.93,
+      "sma_200": 7402.03
     },
     "russell2k": {
-      "current": 2659.74,
+      "current": 2645.17,
       "high_52w": 3069.71,
-      "drop_pct": -13.36,
-      "intraday_low_drop_pct": -13.36,
-      "sma_200": 2823.93
+      "drop_pct": -13.83,
+      "intraday_low_drop_pct": -14.16,
+      "sma_200": 2823.86
     },
     "soxx": {
-      "current": 138.8,
+      "current": 137.82,
       "high_52w": 655.95,
-      "drop_pct": -78.84,
-      "intraday_low_drop_pct": -78.91,
-      "sma_200": 163.5
+      "drop_pct": -78.99,
+      "intraday_low_drop_pct": -79.16,
+      "sma_200": 163.49
     }
   },
   "sector_rs": {
-    "XLK": 0.883,
-    "SMH": 0.751,
-    "BOTZ": 0.912,
-    "IGV": 1.042,
+    "XLK": 0.881,
+    "SMH": 0.75,
+    "BOTZ": 0.914,
+    "IGV": 1.033,
     "XLF": 1.086,
-    "XLE": 1.066
+    "XLE": 1.069
   },
   "signals": {
     "cnn_under_10": true,
@@ -122,19 +129,19 @@
     }
   },
   "leverage_profit": {
-    "tqqq_profit_pct": 19.44,
+    "tqqq_profit_pct": 17.85,
     "tqqq_avg_used": 43.97,
     "tqqq_avg_theoretical": 43.97,
     "tqqq_avg_manual": 59.31,
     "tqqq_avg_source": "theoretical_locked",
     "tqqq_avg_locked_date": "2026-04-24",
-    "soxl_profit_pct": -32.35,
+    "soxl_profit_pct": -33.79,
     "soxl_avg_used": 53.5,
     "soxl_avg_theoretical": 53.5,
     "soxl_avg_manual": 131.98,
     "soxl_avg_source": "theoretical_locked",
     "soxl_avg_locked_date": "2026-04-24",
-    "koru_profit_pct": -98.4,
+    "koru_profit_pct": -98.42,
     "koru_avg_used": 367.77,
     "koru_avg_theoretical": 367.77,
     "koru_avg_manual": 946497.0,
@@ -207,7 +214,7 @@
     "prompt_version": "v4-api-1.2.4"
   },
   "ytd_returns": {
-    "strategy_pct": 90.643,
+    "strategy_pct": 88.96,
     "daily_series": [
       {
         "date": "2026-01-02",
@@ -1236,6 +1243,10 @@
       {
         "date": "2026-12-30",
         "ret_pct": 90.643
+      },
+      {
+        "date": "2026-12-31",
+        "ret_pct": 88.96
       }
     ],
     "monthly_breakdown": [
@@ -1307,8 +1318,8 @@
       },
       {
         "month": "2026-12",
-        "return_pct": 1.44,
-        "end_ret_pct": 90.64,
+        "return_pct": -0.24,
+        "end_ret_pct": 88.96,
         "max_dd_pct": 804.44
       }
     ],
