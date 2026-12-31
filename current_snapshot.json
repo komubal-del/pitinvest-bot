@@ -1,30 +1,50 @@
 {
-  "timestamp": "2027-01-01T02:31:02.731456+09:00",
+  "timestamp": "2027-01-01T07:51:31.386177+09:00",
   "sentiment": {
-    "cnn_fng": 39.5142857142857,
+    "cnn_fng": 40.7714285714286,
     "cnn_components": {
-      "momentum": 12.2,
-      "strength": 46.0,
-      "breadth": 70.6,
-      "put_call": 42.0,
-      "junk_bond": 19.8,
+      "momentum": 13.6,
+      "strength": 45.0,
+      "breadth": 71.2,
+      "put_call": 47.8,
+      "junk_bond": 16.8,
       "volatility": 50.0,
-      "safe_haven": 35.8
+      "safe_haven": 41.0
     },
     "put_call_ratio": null,
     "aaii_bull_bear_spread": null,
     "news_sentiment": {
-      "greed_count": 0,
-      "fear_count": 0,
-      "greed_articles": [],
-      "fear_articles": []
+      "greed_count": 1,
+      "fear_count": 2,
+      "greed_articles": [
+        {
+          "title": "美 증시 4년 연속 상승…2027년 ‘AI 거품론’ 시험대 - 경북매일",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aOUN5R3RZSTZ2QjZlOEE5VVVxR1RQY0lYdmJmNHdNLUVUdElIZjg3X1pjRnJ2Vy14dzIxck4xRFUyWlhlYW9DWU9xb29TSWUtOHhhWVRvczJxQQ?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 22:09:00 GMT",
+          "source": "경북매일"
+        }
+      ],
+      "fear_articles": [
+        {
+          "title": "올해 증시도 외국인 손에…연말 매도세 주춤, '사자' 전환 언제쯤? - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0VTh5QzhNOFNOVlBOMl9IOVlGZnFqbzNwUEU1d0Y4cFBnd2hUeE5Zei1rd2FFajJobDVqMDRJdFdGWGxGeG8tV0ptallsdkxsUHBFMUQ5WXlOXzTSAWBBVV95cUxPcVQzWDdya25XeWFkbk5uS2tDcnBkM3pkWDNUd2c0LXpvTWJqMUd2UmFkcjNWeVdyWk1kVnJQc00xV3kwTC1qSHVuOHBjTE95LW9DYVkxUWR1XzVjeWZrMnU?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 21:00:16 GMT",
+          "source": "연합뉴스"
+        },
+        {
+          "title": "올해 증시도 외국인 손에…연말 매도세 주춤, '사자' 전환 언제쯤? - 부산파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GQlh1bE9JRmFuenRaTGlpTDlJS2o3OUpIMlE0Tm9qUjZjTzM4bG1XUWxIaDVBNXFkNVVTMjJTT0Y1X0RPWGk3NHZSY3dmYnBWRGlvbEZHQ2dYeTFC?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 21:01:00 GMT",
+          "source": "부산파이낸셜뉴스"
+        }
+      ]
     }
   },
   "volatility": {
-    "vix": 18.76,
-    "vvix": 90.49,
-    "skew": 149.14,
-    "move": 96.05
+    "vix": 17.69,
+    "vvix": 88.19,
+    "skew": 148.2,
+    "move": 100.29
   },
   "korea_flow": {
     "foreign_inst_buy_krw": 0,
@@ -36,11 +56,11 @@
   },
   "indices": {
     "nasdaq": {
-      "current": 24350.73,
+      "current": 24493.17,
       "high_52w": 27722.75,
-      "drop_pct": -12.16,
-      "intraday_low_drop_pct": -12.22,
-      "sma_200": 25368.97
+      "drop_pct": -11.65,
+      "intraday_low_drop_pct": -12.41,
+      "sma_200": 25369.68
     },
     "kospi": {
       "current": 5177.8,
@@ -57,34 +77,34 @@
       "sma_200": 896.64
     },
     "sp500": {
-      "current": 7236.11,
+      "current": 7265.61,
       "high_52w": 7844.52,
-      "drop_pct": -7.76,
-      "intraday_low_drop_pct": -7.81,
-      "sma_200": 7404.63
+      "drop_pct": -7.38,
+      "intraday_low_drop_pct": -7.99,
+      "sma_200": 7404.78
     },
     "russell2k": {
-      "current": 2605.91,
+      "current": 2621.44,
       "high_52w": 3069.71,
-      "drop_pct": -15.11,
-      "intraday_low_drop_pct": -15.11,
-      "sma_200": 2824.29
+      "drop_pct": -14.6,
+      "intraday_low_drop_pct": -15.29,
+      "sma_200": 2824.36
     },
     "soxx": {
-      "current": 135.09,
+      "current": 135.67,
       "high_52w": 655.95,
-      "drop_pct": -79.41,
-      "intraday_low_drop_pct": -79.43,
-      "sma_200": 163.6
+      "drop_pct": -79.32,
+      "intraday_low_drop_pct": -79.52,
+      "sma_200": 163.61
     }
   },
   "sector_rs": {
-    "XLK": 0.876,
-    "SMH": 0.746,
-    "BOTZ": 0.919,
-    "IGV": 1.029,
-    "XLF": 1.087,
-    "XLE": 1.08
+    "XLK": 0.869,
+    "SMH": 0.737,
+    "BOTZ": 0.917,
+    "IGV": 1.019,
+    "XLF": 1.085,
+    "XLE": 1.06
   },
   "signals": {
     "cnn_under_10": true,
@@ -122,19 +142,19 @@
     }
   },
   "leverage_profit": {
-    "tqqq_profit_pct": 12.13,
+    "tqqq_profit_pct": 13.83,
     "tqqq_avg_used": 43.97,
     "tqqq_avg_theoretical": 43.97,
     "tqqq_avg_manual": 59.31,
     "tqqq_avg_source": "theoretical_locked",
     "tqqq_avg_locked_date": "2026-04-24",
-    "soxl_profit_pct": -37.82,
+    "soxl_profit_pct": -37.01,
     "soxl_avg_used": 53.5,
     "soxl_avg_theoretical": 53.5,
     "soxl_avg_manual": 131.98,
     "soxl_avg_source": "theoretical_locked",
     "soxl_avg_locked_date": "2026-04-24",
-    "koru_profit_pct": -98.45,
+    "koru_profit_pct": -98.44,
     "koru_avg_used": 367.77,
     "koru_avg_theoretical": 367.77,
     "koru_avg_manual": 946497.0,
@@ -207,7 +227,7 @@
     "prompt_version": "v4-api-1.2.4"
   },
   "ytd_returns": {
-    "strategy_pct": 87.132,
+    "strategy_pct": 82.557,
     "daily_series": [
       {
         "date": "2026-01-02",
@@ -1240,6 +1260,10 @@
       {
         "date": "2026-12-31",
         "ret_pct": 87.132
+      },
+      {
+        "date": "2027-01-01",
+        "ret_pct": 82.557
       }
     ],
     "monthly_breakdown": [
@@ -1314,6 +1338,12 @@
         "return_pct": -2.07,
         "end_ret_pct": 87.13,
         "max_dd_pct": 804.44
+      },
+      {
+        "month": "2027-01",
+        "return_pct": -4.58,
+        "end_ret_pct": 82.56,
+        "max_dd_pct": 0.0
       }
     ],
     "calc_note": "1/1 시작: 코어 60% / 위성 40% · 매수/매도 신호 발동 시 위성 ±33.33%p (균등). 일반 매도자금은 코어 균등 매수. 매도3종 충족 → 위성 전량 코어 매수. 매수3종 다 발동 → 카운터 리셋.",
