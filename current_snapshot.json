@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:25:43.964124+09:00",
+  "timestamp": "2026-12-31T18:41:18.249074+09:00",
   "sentiment": {
     "cnn_fng": 44.4285714285714,
     "cnn_components": {
@@ -14,10 +14,35 @@
     "put_call_ratio": null,
     "aaii_bull_bear_spread": null,
     "news_sentiment": {
-      "greed_count": 0,
-      "fear_count": 3,
-      "greed_articles": [],
+      "greed_count": 1,
+      "fear_count": 5,
+      "greed_articles": [
+        {
+          "title": "코스피 23% 올랐는데 개인은 28조 손실…\"고점에 반도체 83조원 샀다\" - 데일리팝",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CbmxrNnhTLUxYVWx6NW1CWVM5RXdOZkdqYUY2U2lyQUdFS0I5eUpwdDNmdGlCWGFEdDlrWDVjT1dYcW53WjdsWHZvUWMxLXdZTFJOdWs4Tm5JS21yS3d2azl1T2NnRnFs?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 06:59:00 GMT",
+          "source": "데일리팝"
+        }
+      ],
       "fear_articles": [
+        {
+          "title": "한동훈 “‘롤러코스피’과 ‘부동산 패닉’…李정부 1년 반에 국민 벌써 지쳐” - 시사저널",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TeW4wYUdHeElIQWkzWXVka1dOSVZnTUxXeWFzSlVFNjBpd0VFcEVLbzJIU3Z5UzdWU3N6bUFnZTFZbWFGTDJBdW9MYmdkR3c2YVFySnlCa1ExZEdiRUowVS1ldmtnemxpbE1xcTlTONIBc0FVX3lxTE1KbzR6T1cycVZKdFpNV0RQeTk5aUpRam1udmtvS1Vpbi1qOFloWEhKeUYzMFh6di1BOXFsdURTU0xpQU1ONU1GNDl3TW5pY0Q4b2hsVHRzdWtnaS1Dd2hCQmNFeS1hQVVHd21TQy1pQXlkYUk?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 06:15:32 GMT",
+          "source": "시사저널"
+        },
+        {
+          "title": "한동훈 “올해는 롤러코스피·부동산 패닉…새해 李·與 폭주 저지해야” - 중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHVWFUcjZFblJuZ240WWstdmIxMkZqQ0ctVllMaGRvbW92Z3UzZWI5ajhjM1pnOHRuUk8ydGdqWEdFNlEteGhYVlJYc3NjaDY1b0VZYk1R?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 05:46:09 GMT",
+          "source": "중앙일보"
+        },
+        {
+          "title": "[자본시장 10대 뉴스] 코스피 9000 돌파 뒤 급락 - 자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fTE8tZ0duUE5TdWdWd1N5ZnBOQnRncWxmcEcwYWp5U0h6aVVERnR6MXZFUTBvNzBpRUd5eWNOTDluWjU3X3lvdndDb0RqdVpVR3FwWkhOOGpXMHZYTTNKREdiYll1S3ct?oc=5",
+          "pub_date": "Thu, 31 Dec 2026 03:00:00 GMT",
+          "source": "자본시장뉴스"
+        },
         {
           "title": "상반기엔 ‘중복상장 규제’, 하반기엔 ‘증시 급락’…코스피 상장 1곳뿐[2026 IPO 결산] - 에너지경제신문",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHMGdZNXhwN05zSk4ySnl3Vm85ZnpqdGtJSmI2WnIwVm9BWGd1NjBHVjRpT1JvMHRIeTdVblhwUGJRSWxiM2NPSC1sVlJDWGdoWWhpWi1PNXFFY00?oc=5",
@@ -29,18 +54,12 @@
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VQmNjRHFjalRNWkdvSEtzUUNvQ2pCMDc3WE5BLXVjLVdvbGZnQ0xubDJZeFZ5VjlLWnhCeHZfbzhKYnpINFNac3I0aDVMTTBiWWJ3UEwxbTNBdHhrSjlGVGE3dTJrUlpIQWI4alpsSFBqRk1fbXF5QWZqMNIBgAFBVV95cUxPZHppVkMwTWhhYU91QTJpd25KbEwxdzA5cHBmN3hIWGdjTHFSLWwxSUpuckc1Tk1TZVNfNnNSUFp4amlYWE5uNG52ajBLT2ZDVWpROW5VeWZJZmFIVlVKakp2Z2RlRUIxSmM2dzJUNldueEMwOW5oaVJsZjliYzluTg?oc=5",
           "pub_date": "Thu, 31 Dec 2026 01:34:45 GMT",
           "source": "뉴데일리 경제"
-        },
-        {
-          "title": "[모닝 리포트] 코스피 23% 오를 때 인터넷株 40% 급락…게임株도 부진 - 뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51bjFrVklhZDUyaS1QdzJIWk9PaGJiMW9lMDNrMi1rVURRU2RvQnp0NnVoWWh5ZERVMEF3ZDAxSkhaRENJTUU4Zi1tRVY3Z1lLbmNiYjJLM0ZwdUtW?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 00:24:00 GMT",
-          "source": "뉴스핌"
         }
       ]
     }
   },
   "volatility": {
-    "vix": 16.82,
+    "vix": 17.79,
     "vvix": 85.18,
     "skew": 149.14,
     "move": 88.64
@@ -62,18 +81,18 @@
       "sma_200": 25359.61
     },
     "kospi": {
-      "current": 5238.44,
+      "current": 5177.8,
       "high_52w": 9385.59,
-      "drop_pct": -44.19,
-      "intraday_low_drop_pct": -44.89,
-      "sma_200": 6479.35
+      "drop_pct": -44.83,
+      "intraday_low_drop_pct": -45.26,
+      "sma_200": 6477.58
     },
     "kosdaq": {
-      "current": 761.8,
+      "current": 779.11,
       "high_52w": 1229.42,
-      "drop_pct": -38.04,
-      "intraday_low_drop_pct": -39.7,
-      "sma_200": 898.43
+      "drop_pct": -36.63,
+      "intraday_low_drop_pct": -38.29,
+      "sma_200": 896.64
     },
     "sp500": {
       "current": 7331.44,
@@ -83,27 +102,27 @@
       "sma_200": 7402.03
     },
     "russell2k": {
-      "current": 2645.17,
+      "current": 2645.18,
       "high_52w": 3069.71,
       "drop_pct": -13.83,
       "intraday_low_drop_pct": -14.16,
       "sma_200": 2823.86
     },
     "soxx": {
-      "current": 139.97,
+      "current": 137.82,
       "high_52w": 655.95,
-      "drop_pct": -78.66,
-      "intraday_low_drop_pct": -78.75,
-      "sma_200": 163.37
+      "drop_pct": -78.99,
+      "intraday_low_drop_pct": -79.16,
+      "sma_200": 163.49
     }
   },
   "sector_rs": {
-    "XLK": null,
-    "SMH": null,
-    "BOTZ": null,
-    "IGV": null,
-    "XLF": null,
-    "XLE": null
+    "XLK": 0.881,
+    "SMH": 0.75,
+    "BOTZ": 0.914,
+    "IGV": 1.033,
+    "XLF": 1.086,
+    "XLE": 1.069
   },
   "signals": {
     "cnn_under_10": true,
@@ -141,19 +160,19 @@
     }
   },
   "leverage_profit": {
-    "tqqq_profit_pct": null,
+    "tqqq_profit_pct": 17.85,
     "tqqq_avg_used": 43.97,
     "tqqq_avg_theoretical": 43.97,
     "tqqq_avg_manual": 59.31,
     "tqqq_avg_source": "theoretical_locked",
     "tqqq_avg_locked_date": "2026-04-24",
-    "soxl_profit_pct": null,
+    "soxl_profit_pct": -33.79,
     "soxl_avg_used": 53.5,
     "soxl_avg_theoretical": 53.5,
     "soxl_avg_manual": 131.98,
     "soxl_avg_source": "theoretical_locked",
     "soxl_avg_locked_date": "2026-04-24",
-    "koru_profit_pct": null,
+    "koru_profit_pct": -98.42,
     "koru_avg_used": 367.77,
     "koru_avg_theoretical": 367.77,
     "koru_avg_manual": 946497.0,
@@ -226,7 +245,7 @@
     "prompt_version": "v4-api-1.2.4"
   },
   "ytd_returns": {
-    "strategy_pct": 87.132,
+    "strategy_pct": 877.688,
     "daily_series": [
       {
         "date": "2026-01-02",
@@ -1258,7 +1277,7 @@
       },
       {
         "date": "2026-12-31",
-        "ret_pct": 87.132
+        "ret_pct": 877.688
       }
     ],
     "monthly_breakdown": [
@@ -1330,8 +1349,8 @@
       },
       {
         "month": "2026-12",
-        "return_pct": -2.07,
-        "end_ret_pct": 87.13,
+        "return_pct": 788.49,
+        "end_ret_pct": 877.69,
         "max_dd_pct": 804.44
       }
     ],
