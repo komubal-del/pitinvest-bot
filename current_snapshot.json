@@ -1,68 +1,30 @@
 {
-  "timestamp": "2026-12-31T18:41:18.249074+09:00",
+  "timestamp": "2027-01-01T02:31:02.731456+09:00",
   "sentiment": {
-    "cnn_fng": 44.4285714285714,
+    "cnn_fng": 39.5142857142857,
     "cnn_components": {
-      "momentum": 15.0,
-      "strength": 51.2,
-      "breadth": 74.0,
-      "put_call": 67.4,
-      "junk_bond": 13.2,
+      "momentum": 12.2,
+      "strength": 46.0,
+      "breadth": 70.6,
+      "put_call": 42.0,
+      "junk_bond": 19.8,
       "volatility": 50.0,
-      "safe_haven": 40.2
+      "safe_haven": 35.8
     },
     "put_call_ratio": null,
     "aaii_bull_bear_spread": null,
     "news_sentiment": {
-      "greed_count": 1,
-      "fear_count": 5,
-      "greed_articles": [
-        {
-          "title": "코스피 23% 올랐는데 개인은 28조 손실…\"고점에 반도체 83조원 샀다\" - 데일리팝",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CbmxrNnhTLUxYVWx6NW1CWVM5RXdOZkdqYUY2U2lyQUdFS0I5eUpwdDNmdGlCWGFEdDlrWDVjT1dYcW53WjdsWHZvUWMxLXdZTFJOdWs4Tm5JS21yS3d2azl1T2NnRnFs?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 06:59:00 GMT",
-          "source": "데일리팝"
-        }
-      ],
-      "fear_articles": [
-        {
-          "title": "한동훈 “‘롤러코스피’과 ‘부동산 패닉’…李정부 1년 반에 국민 벌써 지쳐” - 시사저널",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TeW4wYUdHeElIQWkzWXVka1dOSVZnTUxXeWFzSlVFNjBpd0VFcEVLbzJIU3Z5UzdWU3N6bUFnZTFZbWFGTDJBdW9MYmdkR3c2YVFySnlCa1ExZEdiRUowVS1ldmtnemxpbE1xcTlTONIBc0FVX3lxTE1KbzR6T1cycVZKdFpNV0RQeTk5aUpRam1udmtvS1Vpbi1qOFloWEhKeUYzMFh6di1BOXFsdURTU0xpQU1ONU1GNDl3TW5pY0Q4b2hsVHRzdWtnaS1Dd2hCQmNFeS1hQVVHd21TQy1pQXlkYUk?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 06:15:32 GMT",
-          "source": "시사저널"
-        },
-        {
-          "title": "한동훈 “올해는 롤러코스피·부동산 패닉…새해 李·與 폭주 저지해야” - 중앙일보",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHVWFUcjZFblJuZ240WWstdmIxMkZqQ0ctVllMaGRvbW92Z3UzZWI5ajhjM1pnOHRuUk8ydGdqWEdFNlEteGhYVlJYc3NjaDY1b0VZYk1R?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 05:46:09 GMT",
-          "source": "중앙일보"
-        },
-        {
-          "title": "[자본시장 10대 뉴스] 코스피 9000 돌파 뒤 급락 - 자본시장뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fTE8tZ0duUE5TdWdWd1N5ZnBOQnRncWxmcEcwYWp5U0h6aVVERnR6MXZFUTBvNzBpRUd5eWNOTDluWjU3X3lvdndDb0RqdVpVR3FwWkhOOGpXMHZYTTNKREdiYll1S3ct?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 03:00:00 GMT",
-          "source": "자본시장뉴스"
-        },
-        {
-          "title": "상반기엔 ‘중복상장 규제’, 하반기엔 ‘증시 급락’…코스피 상장 1곳뿐[2026 IPO 결산] - 에너지경제신문",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHMGdZNXhwN05zSk4ySnl3Vm85ZnpqdGtJSmI2WnIwVm9BWGd1NjBHVjRpT1JvMHRIeTdVblhwUGJRSWxiM2NPSC1sVlJDWGdoWWhpWi1PNXFFY00?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 00:22:32 GMT",
-          "source": "에너지경제신문"
-        },
-        {
-          "title": "코스피 43%·코스닥 36% 폭락 … 외국인 '266조' 팔아치운 2026년 - 뉴데일리 경제",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VQmNjRHFjalRNWkdvSEtzUUNvQ2pCMDc3WE5BLXVjLVdvbGZnQ0xubDJZeFZ5VjlLWnhCeHZfbzhKYnpINFNac3I0aDVMTTBiWWJ3UEwxbTNBdHhrSjlGVGE3dTJrUlpIQWI4alpsSFBqRk1fbXF5QWZqMNIBgAFBVV95cUxPZHppVkMwTWhhYU91QTJpd25KbEwxdzA5cHBmN3hIWGdjTHFSLWwxSUpuckc1Tk1TZVNfNnNSUFp4amlYWE5uNG52ajBLT2ZDVWpROW5VeWZJZmFIVlVKakp2Z2RlRUIxSmM2dzJUNldueEMwOW5oaVJsZjliYzluTg?oc=5",
-          "pub_date": "Thu, 31 Dec 2026 01:34:45 GMT",
-          "source": "뉴데일리 경제"
-        }
-      ]
+      "greed_count": 0,
+      "fear_count": 0,
+      "greed_articles": [],
+      "fear_articles": []
     }
   },
   "volatility": {
-    "vix": 17.79,
-    "vvix": 85.18,
+    "vix": 18.76,
+    "vvix": 90.49,
     "skew": 149.14,
-    "move": 88.64
+    "move": 96.05
   },
   "korea_flow": {
     "foreign_inst_buy_krw": 0,
@@ -74,11 +36,11 @@
   },
   "indices": {
     "nasdaq": {
-      "current": 24729.82,
+      "current": 24350.73,
       "high_52w": 27722.75,
-      "drop_pct": -10.8,
-      "intraday_low_drop_pct": -11.39,
-      "sma_200": 25359.61
+      "drop_pct": -12.16,
+      "intraday_low_drop_pct": -12.22,
+      "sma_200": 25368.97
     },
     "kospi": {
       "current": 5177.8,
@@ -95,34 +57,34 @@
       "sma_200": 896.64
     },
     "sp500": {
-      "current": 7331.44,
+      "current": 7236.11,
       "high_52w": 7844.52,
-      "drop_pct": -6.54,
-      "intraday_low_drop_pct": -6.93,
-      "sma_200": 7402.03
+      "drop_pct": -7.76,
+      "intraday_low_drop_pct": -7.81,
+      "sma_200": 7404.63
     },
     "russell2k": {
-      "current": 2645.18,
+      "current": 2605.91,
       "high_52w": 3069.71,
-      "drop_pct": -13.83,
-      "intraday_low_drop_pct": -14.16,
-      "sma_200": 2823.86
+      "drop_pct": -15.11,
+      "intraday_low_drop_pct": -15.11,
+      "sma_200": 2824.29
     },
     "soxx": {
-      "current": 137.82,
+      "current": 135.09,
       "high_52w": 655.95,
-      "drop_pct": -78.99,
-      "intraday_low_drop_pct": -79.16,
-      "sma_200": 163.49
+      "drop_pct": -79.41,
+      "intraday_low_drop_pct": -79.43,
+      "sma_200": 163.6
     }
   },
   "sector_rs": {
-    "XLK": 0.881,
-    "SMH": 0.75,
-    "BOTZ": 0.914,
-    "IGV": 1.033,
-    "XLF": 1.086,
-    "XLE": 1.069
+    "XLK": 0.876,
+    "SMH": 0.746,
+    "BOTZ": 0.919,
+    "IGV": 1.029,
+    "XLF": 1.087,
+    "XLE": 1.08
   },
   "signals": {
     "cnn_under_10": true,
@@ -160,19 +122,19 @@
     }
   },
   "leverage_profit": {
-    "tqqq_profit_pct": 17.85,
+    "tqqq_profit_pct": 12.13,
     "tqqq_avg_used": 43.97,
     "tqqq_avg_theoretical": 43.97,
     "tqqq_avg_manual": 59.31,
     "tqqq_avg_source": "theoretical_locked",
     "tqqq_avg_locked_date": "2026-04-24",
-    "soxl_profit_pct": -33.79,
+    "soxl_profit_pct": -37.82,
     "soxl_avg_used": 53.5,
     "soxl_avg_theoretical": 53.5,
     "soxl_avg_manual": 131.98,
     "soxl_avg_source": "theoretical_locked",
     "soxl_avg_locked_date": "2026-04-24",
-    "koru_profit_pct": -98.42,
+    "koru_profit_pct": -98.45,
     "koru_avg_used": 367.77,
     "koru_avg_theoretical": 367.77,
     "koru_avg_manual": 946497.0,
@@ -245,7 +207,7 @@
     "prompt_version": "v4-api-1.2.4"
   },
   "ytd_returns": {
-    "strategy_pct": 877.688,
+    "strategy_pct": 87.132,
     "daily_series": [
       {
         "date": "2026-01-02",
@@ -1277,7 +1239,7 @@
       },
       {
         "date": "2026-12-31",
-        "ret_pct": 877.688
+        "ret_pct": 87.132
       }
     ],
     "monthly_breakdown": [
@@ -1349,8 +1311,8 @@
       },
       {
         "month": "2026-12",
-        "return_pct": 788.49,
-        "end_ret_pct": 877.69,
+        "return_pct": -2.07,
+        "end_ret_pct": 87.13,
         "max_dd_pct": 804.44
       }
     ],
