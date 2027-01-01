@@ -1,13 +1,13 @@
 {
-  "timestamp": "2027-01-01T12:43:24.815065+09:00",
+  "timestamp": "2027-01-01T20:52:36.484654+09:00",
   "sentiment": {
-    "cnn_fng": 40.7714285714286,
+    "cnn_fng": 40.6857142857143,
     "cnn_components": {
       "momentum": 13.6,
       "strength": 45.0,
       "breadth": 71.2,
       "put_call": 47.8,
-      "junk_bond": 16.8,
+      "junk_bond": 16.2,
       "volatility": 50.0,
       "safe_haven": 41.0
     },
@@ -15,7 +15,7 @@
     "aaii_bull_bear_spread": null,
     "news_sentiment": {
       "greed_count": 3,
-      "fear_count": 2,
+      "fear_count": 4,
       "greed_articles": [
         {
           "title": "[2026년 금융시장 결산] 코스피 1년간 22.87% 올랐는데…고점 투자자는 43% 손실 - 기호일보",
@@ -42,6 +42,18 @@
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0VTh5QzhNOFNOVlBOMl9IOVlGZnFqbzNwUEU1d0Y4cFBnd2hUeE5Zei1rd2FFajJobDVqMDRJdFdGWGxGeG8tV0ptallsdkxsUHBFMUQ5WXlOXzTSAWBBVV95cUxPcVQzWDdya25XeWFkbk5uS2tDcnBkM3pkWDNUd2c0LXpvTWJqMUd2UmFkcjNWeVdyWk1kVnJQc00xV3kwTC1qSHVuOHBjTE95LW9DYVkxUWR1XzVjeWZrMnU?oc=5",
           "pub_date": "Thu, 31 Dec 2026 21:00:16 GMT",
           "source": "연합뉴스"
+        },
+        {
+          "title": "외국인 232조원 매도에도 수급 변화…매도세 완화에 코스피 반등 기대 - 산경투데이",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIdUxXUzZENTktVzBaby1vaWpsaWNOOG50ZXFHSDhBTmhlaGxvWDhDNmt3eWxhT1NfRFE1Zkx1OTluZnp6cVFFTVdNMFZwaHlvbV9HYk5QU2M5czhqR1NNb1VsM0ZHNk40VlprYUpNeE_SAXRBVV95cUxNTmtlVjdDZUljTXZKN1U2QVYzaVNCbTVHN1dYU3pNM0FBc3VkNm1nQnZPc19VU0ZZOGxQWlVBVllUOU9vU1NzSmQ5M2twR1BmMW5YWXZybzBkdGRYcTFuSktXWWMtd3lmRzVKR0lXeThRVWlxdw?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 06:43:09 GMT",
+          "source": "산경투데이"
+        },
+        {
+          "title": "지난해 외국인 코스피 232조 순매도…연말엔 매도세 주춤 - 공감신문",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJUGNZX2lvM0JMckZFaDJfeVYydGh0VW93Rk1VNTcwemdmSm1FdWV6anNsMUk3dkx0Zl9rdG5CeGxQSXRUUnI5dHJUX2xPLTN6YTZEQnYxTDFkMGJUd1NHZ1BjN3VyR01y?oc=5",
+          "pub_date": "Fri, 01 Jan 2027 10:49:43 GMT",
+          "source": "공감신문"
         },
         {
           "title": "AI 유동성 위기에 코스피 5% 급락, 항공·조선 선방 - 네이버페이 머니스토리",
